@@ -1,0 +1,14 @@
+- [← Back to Home](/)
+- [All Languages](/languages/)
+- **Sicilian (`scn`)**
+  - [Overview](/languages/scn/)
+- **Features (1)**
+  - [Features Index](/languages/scn/feat/)
+  - [`Clitic`](/languages/scn/feat/Clitic)
+- **Dependencies (5)**
+  - [Dependencies Index](/languages/scn/dep/)
+  - [`acl:relcl`](/languages/scn/dep/acl-relcl)
+  - [`aux:pass`](/languages/scn/dep/aux-pass)
+  - [`ccomp:reported`](/languages/scn/dep/ccomp-reported)
+  - [`det:poss`](/languages/scn/dep/det-poss)
+  - [`det:predet`](/languages/scn/dep/det-predet)

@@ -1,0 +1,23 @@
+// 15. MWEs & inconsistently used relations (`fixed`, `flat`, `compound`, `appos`, `list`, `dislocated`)
+// Audits relations flagged as inconsistently used across Romance treebanks (`fixed`, `flat` vs. `flat:name`, `compound`, `appos`, `list`, `dislocated`).
+
+// `fixed` (cluster by X.upos)
+pattern { X -[fixed]-> Y }
+
+// Bare `flat` (cluster by X.upos)
+pattern { X -[flat]-> Y }
+
+// `flat:name` (cluster by X.upos)
+pattern { X -[flat:name]-> Y }
+
+// `compound` (cluster by X.upos)
+pattern { X -[compound]-> Y }
+
+// `appos` (cluster by Y.upos)
+pattern { X -[appos]-> Y }
+
+// `list` (cluster by X.upos)
+pattern { X -[list]-> Y }
+
+// `dislocated` (cluster by Y.upos)
+pattern { X -[dislocated]-> Y }

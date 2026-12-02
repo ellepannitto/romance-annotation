@@ -1,0 +1,11 @@
+- [← Back to Home](/)
+- [All Languages](/languages/)
+- **Catalan (`ca`)**
+  - [Overview](/languages/ca/)
+- **POS Tags (5)**
+  - [POS Tags Index](/languages/ca/pos/)
+  - [`ADJ`](/languages/ca/pos/ADJ)
+  - [`ADV`](/languages/ca/pos/ADV)
+  - [`INTJ`](/languages/ca/pos/INTJ)
+  - [`NOUN`](/languages/ca/pos/NOUN)
+  - [`PUNCT`](/languages/ca/pos/PUNCT)

@@ -1,0 +1,28 @@
+<!-- Editable language-specific texts for `feat/PartType` -->
+<!-- Add inline team notes on their own line using: @NoteYourName: comment -->
+
+## Romanian (`ro`)
+
+*Shortdef: particle type* · [Open original page](/languages/ro/feat/PartType)
+
+<table class="typeindex" border="1">
+<tr>
+  <td style="background-color:cornflowerblue;color:white"><strong>Values:</strong> </td>
+  <td><a href="#Inf">Inf</a></td>
+  <td><a href="#Sub">Sub</a></td>
+</tr>
+</table>
+
+**<a name="Inf">`Inf`</a>: infinitive marker**
+
+**Examples**
+
+* _La cal alerga, începea <b>a</b> plîngea._ “The horse runs, starts crying.”
+
+**<a name="Sub">`Sub`</a>: subjunctive marker**
+
+**Examples**
+
+* _Sculați-vă, <b>să</b> meargem._ “Get up, let's go.”
+
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:55 CET -->

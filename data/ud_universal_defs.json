@@ -1,0 +1,1362 @@
+{
+  "pos": {
+    "ADJ": {
+      "title": "ADJ",
+      "shortdef": "adjective",
+      "values": [],
+      "definition": "Adjectives are words that typically modify nouns and specify their\nproperties or attributes:\n\n_The **oldest French** bridge_\n\nThey may also function as predicates, as in:\n\n_The car is **green**._\n\nSome words that could be seen as adjectives (and are tagged as such\nin other annotation schemes) have a different tag in UD: See `DET`\nfor determiners and `NUM` for (cardinal) numbers.\n\n`ADJ` is also used for “proper adjectives” such as *European*\n(“proper” as in proper nouns, i.e., words that are derived from names\nbut are adjectives rather than nouns).\n\n**Numbers vs. Adjectives:** In general, cardinal numbers receive the\npart of speech `NUM`, while _ordinal numbers_ (more\nprecisely _adjectival_ ordinal numerals) receive the tag `ADJ`.\n\nThere are words that may traditionally be called numerals in\nsome languages (e.g., Czech) but which are treated as adjectives in our\nuniversal tagging scheme. In particular, the _adjectival_ ordinal numerals\n(note: Czech also has adverbial ones) behave both morphologically and syntactically as\nadjectives and are tagged `ADJ`.",
+      "url": "https://universaldependencies.org/u/pos/ADJ.html"
+    },
+    "ADP": {
+      "title": "ADP",
+      "shortdef": "adposition",
+      "values": [],
+      "definition": "An adposition is a word that links a nominal to its head. Adpositions are often subdivided into prepositions and postpositions depending on whether they precede or succeed the nominal. (In addition, there exist circumpositions, which are discontiguous expressions that enclose the nominal.)\n\nClarifications on how to distinguish `ADP` from `SCONJ`, `PART` and `VERB`, and on fixed expressions:\n\n* In many languages, words that function as adpositions may also be used to mark adverbial clauses, like [en] _before_ and _after_. \nIf one of the functions is clearly dominant, the tag corresponding to that function (`ADP` or `SCONJ`) should be used for all occurrences,\nand the difference in syntactic function be marked only by the syntactic relation (`case` vs. `mark`).\nIf both functions are equally regular, then the tag may alternate with the syntactic relation (`case`/`ADP` vs. `mark`/`SCONJ`).\n\n* Note that in Germanic languages, some prepositions may also function\nas verbal particles, as in _give <b>in</b>_ or _hold <b>on</b>_. They\nare still tagged `ADP` and not `PART`.",
+      "url": "https://universaldependencies.org/u/pos/ADP.html"
+    },
+    "ADV": {
+      "title": "ADV",
+      "shortdef": "adverb",
+      "values": [],
+      "definition": "Adverbs are words that typically modify [verbs](VERB) for such\ncategories as time, place, direction or manner. They may also modify\n[adjectives](ADJ) and other adverbs, as in _<b>very briefly</b>_ or\n_<b>arguably</b> wrong_.\n\nThere is a closed subclass of _pronominal adverbs_ that refer to\ncircumstances in context, rather than naming them directly; similarly\nto pronouns, these can be categorized as interrogative, relative,\ndemonstrative etc. Pronominal adverbs also get the `ADV`\npart-of-speech tag but they are differentiated by additional features.\n\nNote that in Germanic languages, some adverbs may also function as\nverbal particles, as in _write <b>down</b>_ or _end <b>up</b>_.  They\nare still tagged `ADV` and not `PART`.\n\nNote that there are words that may be traditionally called numerals in\nsome languages (e.g. Czech) but they are treated as adverbs in our\nuniversal tagging scheme. In particular, _adverbial ordinal numerals_\n([cs] _poprvé_ \"for the first time\") and _multiplicative numerals_\n(e.g. _once, twice_) behave syntactically as adverbs and are tagged\n`ADV`.",
+      "url": "https://universaldependencies.org/u/pos/ADV.html"
+    },
+    "AUX_": {
+      "title": "AUX",
+      "shortdef": "auxiliary",
+      "values": [],
+      "definition": "An auxiliary is a function word that accompanies the lexical verb of a\nverb phrase and expresses grammatical distinctions not carried by the\nlexical verb, such as person, number, tense, mood, aspect, voice or evidentiality.\nIt is often a verb (which may have non-auxiliary uses as well) but many languages\nhave nonverbal TAMVE markers and these should also be tagged `AUX`. The class `AUX`\nalso include copulas (in the narrow sense of pure linking words for nonverbal predication).",
+      "url": "https://universaldependencies.org/u/pos/AUX_.html"
+    },
+    "CCONJ": {
+      "title": "CCONJ",
+      "shortdef": "coordinating conjunction",
+      "values": [],
+      "definition": "A coordinating conjunction is a word that links words or larger\nconstituents without syntactically subordinating one to the other and\nexpresses a semantic relationship between them.\n\nFor _subordinating conjunctions,_ see `SCONJ`.",
+      "url": "https://universaldependencies.org/u/pos/CCONJ.html"
+    },
+    "DET": {
+      "title": "DET",
+      "shortdef": "determiner",
+      "values": [],
+      "definition": "Determiners are words that modify [nouns](NOUN) or noun phrases and\nexpress the reference of the noun phrase in context. That is, a\ndeterminer may indicate whether the noun is referring to a definite or\nindefinite element of a class, to a closer or more distant element, to\nan element belonging to a specified person or thing, to a particular\nnumber or quantity, etc.\n\nDeterminers under this definition include both _articles_\nand _pro-adjectives (pronominal adjectives)_, which is a slightly broader\nsense than what is usually regarded as determiners in English.\nIn particular, there is no general requirement that a nominal can be\nmodified by at most one determiner, although some languages may show\na strong tendency towards such a constraint.\n(For example, an English nominal usually allows only one `DET` modifier,\nbut there are occasional cases of _addeterminers_, which appear outside\nthe usual determiner, such as [en] _all_ in _<b>all</b> the children survived_.\nIn such cases, both _all_ and _the_ are given the POS `DET`.)",
+      "url": "https://universaldependencies.org/u/pos/DET.html"
+    },
+    "INTJ": {
+      "title": "INTJ",
+      "shortdef": "interjection",
+      "values": [],
+      "definition": "An interjection is a word that is used most often as an exclamation or\npart of an exclamation. It typically expresses an emotional reaction,\nis not syntactically related to other accompanying expressions, and\nmay include a combination of sounds not otherwise found in the\nlanguage.\n\nIn keeping with the general [tagging principles](/u/overview/morphology.html#tagging-principles),\na word used to signal an exclamation in a particular context does not\nautomatically qualify as `INTJ`. For example, nouns and adjectives with\nemotionally valenced semantics should only be tagged `INTJ` in exclamations\nif such usage is considered to be lexicalized as a separate sense.\n\nAs a special case of interjections, we recognize feedback particles\nsuch as _yes_, _no_, _uhuh_, etc.",
+      "url": "https://universaldependencies.org/u/pos/INTJ.html"
+    },
+    "NOUN": {
+      "title": "NOUN",
+      "shortdef": "noun",
+      "values": [],
+      "definition": "Nouns are a part of speech typically denoting a person, place, thing,\nanimal or idea.\n\nThe `NOUN` tag is intended for common nouns only. See `PROPN` for\nproper nouns and `PRON` for pronouns.\n\nNote that some verb forms such as _gerunds_ and _infinitives_ may\nshare properties and usage of nouns and verbs. Depending on language\nand context, they may be classified as either `VERB` or `NOUN`.",
+      "url": "https://universaldependencies.org/u/pos/NOUN.html"
+    },
+    "NUM": {
+      "title": "NUM",
+      "shortdef": "numeral",
+      "values": [],
+      "definition": "A numeral is a word, functioning most typically as a determiner,\nadjective or pronoun, that expresses a number and a relation to the\nnumber, such as quantity, sequence, frequency or fraction.\n\nNote that cardinal numerals are covered by `NUM` whether they are used\nas determiners or not (as in _Windows <b>Seven</b>_) and whether they\nare expressed as words _(four)_, digits _(4)_ or Roman numerals\n_(IV)_. Other words functioning as determiners (including quantifiers\nsuch as _many_ and _few_) are tagged `DET`.\n\nNote that there are words that may be traditionally called numerals in\nsome languages (e.g. Czech) but which are not tagged `NUM`. Such\nnon-cardinal numerals belong to other parts of speech in our universal\ntagging scheme, based mainly on syntactic criteria: ordinal numerals\nare [adjectives](ADJ) _(first, second, third)_ or [adverbs](ADV) ([cs]\n_poprvé_ \"for the first time\"), multiplicative numerals are adverbs\n_(once, twice)_ etc.",
+      "url": "https://universaldependencies.org/u/pos/NUM.html"
+    },
+    "PART": {
+      "title": "PART",
+      "shortdef": "particle",
+      "values": [],
+      "definition": "Particles are function words that must be associated with another word\nor phrase to impart meaning and that do not satisfy definitions of\nother universal parts of speech (e.g. [adpositions](ADP),\n[coordinating conjunctions](CCONJ), [subordinating conjunctions](SCONJ)\nor [auxiliary verbs](AUX)). Particles may encode grammatical\ncategories such as negation. Particles are normally\nnot inflected, although exceptions may occur.\n\nNote that the `PART` tag does not cover so-called _verbal particles_\nin Germanic languages, as in _give <b>in</b>_ or _end <b>up</b>_.\nThese are adpositions or adverbs by origin and are tagged accordingly\n`ADP` or `ADV`.  Separable verb prefixes in German are treated\nanalogically.\n\nNote that not all function words that are traditionally called\nparticles in Japanese automatically qualify for the `PART` tag.  Some\nof them do, e.g. the question particle か / _ka._ Others (e.g. に /\n_ni,_ の / _no_) are parallel to adpositions in other languages and\nshould thus be tagged `ADP`.",
+      "url": "https://universaldependencies.org/u/pos/PART.html"
+    },
+    "PRON": {
+      "title": "PRON",
+      "shortdef": "pronoun",
+      "values": [],
+      "definition": "Pronouns are words that substitute for [nouns](NOUN) or noun phrases,\nwhose meaning is recoverable from the linguistic or extralinguistic\ncontext.\n\nPronouns under this definition function like nouns. Note that some\nlanguages traditionally extend the term _pronoun_ to words that\nsubstitute for [adjectives](ADJ). Such words are not tagged `PRON`\nunder our universal scheme. They are tagged as [determiners](DET) in\norder to annotate the same thing the same way across languages.\n\nIt is not always crystal clear where pronouns end and determiners start.\nUnlike in UD v1 it is no longer required that they are told apart solely on\nthe base of the context. The words can be pre-classified in the dictionary\nas either `PRON` or `DET`, based on their _typical_ syntactic distribution\n(and morphology, when applicable).\nLanguage-specific documentation should list all pronouns (it is a closed class)\nand point out ambiguities, if any.\n\nSee also [general principles on pronominal words](https://universaldependencies.org/u/../overview/morphology.html#pronominal-words)\nfor more tips on how to define pronouns.\nIn particular:",
+      "url": "https://universaldependencies.org/u/pos/PRON.html"
+    },
+    "PROPN": {
+      "title": "PROPN",
+      "shortdef": "proper noun",
+      "values": [],
+      "definition": "A proper noun is a noun (or nominal content word) that is the name (or\npart of the name) of a specific individual, place, or object.\n\nNote that `PROPN` is only used for the subclass of nouns that are used\nas names and that often exhibit special syntactic properties (such as\noccurring without an article in the singular in English). When other\nphrases or sentences are used as names, the component words retain\ntheir original tags. For example, in _Cat on a Hot Tin Roof_, _Cat_ is\n`NOUN`, _on_ is `ADP`, _a_ is `DET`, etc.",
+      "url": "https://universaldependencies.org/u/pos/PROPN.html"
+    },
+    "PUNCT": {
+      "title": "PUNCT",
+      "shortdef": "punctuation",
+      "values": [],
+      "definition": "Punctuation marks are non-alphabetical characters and character groups\nused in many languages to delimit linguistic units in printed text.\n\nPunctuation is not taken to include logograms such as _$_, _%_, and\n_§_, which are instead tagged as `SYM`. (Hint: if it corresponds\nto a word that you pronounce, such as _dollar_ or _percent_,\nit is `SYM` and not `PUNCT`.)\n\nSpoken corpora contain symbols representing pauses, laughter and other\nsounds; we treat them as punctuation, too. In these cases it is even\nnot required that all characters of the token are non-alphabetical.\nOne can represent a pause using a special character such as _#_,\nor using some more descriptive coding such as _[:pause]_.",
+      "url": "https://universaldependencies.org/u/pos/PUNCT.html"
+    },
+    "SCONJ": {
+      "title": "SCONJ",
+      "shortdef": "subordinating conjunction",
+      "values": [],
+      "definition": "A subordinating conjunction is a word that links a subordinate clause to its head.\n\nCommon subtypes of subordinating conjunctions are:\n\n* Conjunctions that mark complement clauses, like [en] _that_ or _whether_\n* Conjunctions that mark adverbial clauses of different types, like [en] _because_ (causal) or _although_ (concessive)\n* Non-pronominal relativizers, like [he] _še_.\n\nClarifications on how to distinguish the second type from `ADP`/`CCONJ` and the third type from `PRON`:",
+      "url": "https://universaldependencies.org/u/pos/SCONJ.html"
+    },
+    "SYM": {
+      "title": "SYM",
+      "shortdef": "symbol",
+      "values": [],
+      "definition": "A symbol is a word-like entity that differs from ordinary words by\nform, function, or both.\n\nMany symbols are or contain special non-alphanumeric characters,\nsimilarly to [punctuation](PUNCT).  What makes them different from\npunctuation is that they can be substituted by normal words.  This\ninvolves all currency symbols, e.g. _$ 75_ is identical to\n_seventy-five dollars_.\n\nMathematical operators form another group of symbols.\n\nAnother group of symbols is emoticons and emoji.\n\nStrings that consists entirely of alphanumeric characters are not\nsymbols but they may be [proper nouns](PROPN): _130XE_, _DC10_; others\nmay be tagged `PROPN` (rather than `SYM`) even if they contain special\ncharacters: _DC-10_. Similarly, abbreviations for single words are not symbols but are assigned the part of speech of the full form. For example, _Mr._ (mister), _kg_ (kilogram), _km_ (kilometer), _Dr_ (Doctor) should be tagged [nouns](NOUN). Acronyms for proper names such as _UN_ and _NATO_ should be tagged as [proper nouns](PROPN).\n\nCharacters used as bullets in itemized lists _(•, ‣)_ are not symbols,\nthey are punctuation.",
+      "url": "https://universaldependencies.org/u/pos/SYM.html"
+    },
+    "VERB": {
+      "title": "VERB",
+      "shortdef": "verb",
+      "values": [],
+      "definition": "A verb is a member of the syntactic class of words that typically\nsignal events and actions, can constitute a minimal predicate in a\nclause, and govern the number and types of other constituents which\nmay occur in the clause. Verbs are often associated with grammatical\ncategories like tense, mood, aspect and voice, which can either be\nexpressed inflectionally or using auxilliary verbs or particles.\n\nNote that the `VERB` tag covers main verbs _(content verbs)_\nbut it does not cover _auxiliary verbs_ and verbal _copulas_\n(in the narrow sense), for which there is\nthe `AUX` tag. _Modal verbs_ may be considered `VERB` or `AUX`,\ndepending on their behavior in the given language. Language-specific\ndocumentation should specify which verbs are tagged `AUX` in which\ncontexts.\n\nNote that _participles_ are word forms that may share properties and\nusage of adjectives and verbs. Depending on language and context, they\nmay be classified as either `VERB` or `ADJ`.\n\nNote that some verb forms such as _gerunds_ and _infinitives_ may\nshare properties and usage of nouns and verbs. Depending on language\nand context, they may be classified as either `VERB` or `NOUN`.",
+      "url": "https://universaldependencies.org/u/pos/VERB.html"
+    },
+    "X": {
+      "title": "X",
+      "shortdef": "other",
+      "values": [],
+      "definition": "The tag `X` is used for words that for some reason cannot be assigned\na real part-of-speech category. It should be used very restrictively.\nCases include:\n\n- __Unintelligible material:__ For example, gibberish or words that cannot\nbe fully transcribed.\n\n- __Word fragments:__ This includes truncated words (as in speech) as well as\nnon-initial parts of a `goeswith` sequence.\nDepending on a language's tokenization practices, it may also apply to\nnormally bound affixes that have been split off.\n\n- __Unanalyzed foreign words:__ Cases of code-switching where it is not possible \n(or meaningful) to analyze the intervening language grammatically. \nSee the page on [Foreign Expressions and Code-Switching](/foreign.html).\nNote that this usage does not extend to ordinary loan words:\ne.g., in _he put on a large sombrero_, _sombrero_ is an ordinary `NOUN`.",
+      "url": "https://universaldependencies.org/u/pos/X.html"
+    }
+  },
+  "feat": {
+    "Abbr": {
+      "title": "Abbr",
+      "shortdef": "abbreviation",
+      "values": [
+        "Yes"
+      ],
+      "definition": "Boolean feature. Is this an abbreviation? Note that the abbreviated\nword(s) typically belongs to a part of speech other than `u-pos/X`.\n\nNote: This feature is new in UD version 2. It was used as a language-specific addition in several treebanks in version 1.",
+      "url": "https://universaldependencies.org/u/feat/Abbr.html"
+    },
+    "AdpType": {
+      "title": "AdpType",
+      "shortdef": "adposition type",
+      "values": [
+        "Circ",
+        "Post",
+        "Prep",
+        "Voc"
+      ],
+      "definition": "### <a name=\"Prep\">`Prep`</a>: preposition",
+      "url": "https://universaldependencies.org/u/feat/AdpType.html"
+    },
+    "AdvType": {
+      "title": "AdvType",
+      "shortdef": "adverb type",
+      "values": [],
+      "definition": "Semantic subclasses of adverbs. They are annotated in some tagsets\n(e.g. Bulgarian, Czech, Hindi, Japanese) and would probably apply to\nmany other languages if their tagsets cared to cover them. Note that\nthe \"prontype\" feature also applies to some adverbs and is orthogonal\nto \"AdvType\".",
+      "url": "https://universaldependencies.org/u/feat/AdvType.html"
+    },
+    "Animacy": {
+      "title": "Animacy",
+      "shortdef": "animacy",
+      "values": [
+        "Anim",
+        "Hum",
+        "Inan",
+        "Nhum"
+      ],
+      "definition": "Similarly to `Gender` (and to the African noun classes), animacy is\nusually a lexical feature of [nouns](https://universaldependencies.org/u/pos/NOUN.html) and inflectional feature\nof other parts of speech ([pronouns](https://universaldependencies.org/u/pos/PRON.html),\n[adjectives](https://universaldependencies.org/u/pos/ADJ.html), [determiners](https://universaldependencies.org/u/pos/DET.html), [numerals](https://universaldependencies.org/u/pos/NUM.html),\n[verbs](https://universaldependencies.org/u/pos/VERB.html)) that mark agreement with\nnouns. Some languages distinguish only gender, some only animacy,\nand in some languages both gender and animacy play a role in the grammar.\n(Some non-UD tagsets then combine the two features into an extended system\nof genders; however, in UD the two features are annotated separately.)\n\nSimilarly to gender, the values of animacy refer to semantic properties of the\nnoun, but this is only an approximation, referring to the prototypical members\nof the categroy. There are nouns that are treated as grammatically animate,\nalthough semantically the are inanimate.\n\nThe following table is an example of a three-way animacy distinction\n(human – animate nonhuman – inanimate) in the declension of the masculine\ndeterminer _który_ \"which\" in Polish (boldface forms in the upper and lower\nrows differ from the middle row):",
+      "url": "https://universaldependencies.org/u/feat/Animacy.html"
+    },
+    "Aspect": {
+      "title": "Aspect",
+      "shortdef": "aspect",
+      "values": [
+        "Hab",
+        "Imp",
+        "Iter",
+        "Perf",
+        "Prog",
+        "Prosp"
+      ],
+      "definition": "Aspect is typically a feature of [verbs](https://universaldependencies.org/u/pos/VERB.html).\nIt may also occur with other parts of speech\n([nouns](https://universaldependencies.org/u/pos/NOUN.html), [adjectives](https://universaldependencies.org/u/pos/ADJ.html), [adverbs](https://universaldependencies.org/u/pos/ADV.html)),\ndepending on whether borderline word forms such as gerunds and participles\nare classified as verbs or as the other category.\n\nAspect is a feature that specifies duration of the action in time,\nwhether the action has been completed etc. In some languages\n(e.g. English), some [tenses](Tense) are actually combinations of\ntense and aspect. In other languages (e.g. Czech), aspect and tense\nare separate, although not completely independent of each other.\n\nIn Czech and other Slavic languages, aspect is a lexical feature.\nPairs of imperfective and perfective verbs exist and are often\nmorphologically related but the space is highly irregular and the\nverbs are considered to belong to separate lemmas.\n\nSince we proceed bottom-up, the current standard covers only a few\naspect values found in corpora.  See Wikipedia\n(<http://en.wikipedia.org/wiki/Grammatical_aspect>) for a long list of\nother possible aspects.",
+      "url": "https://universaldependencies.org/u/feat/Aspect.html"
+    },
+    "Case": {
+      "title": "Case",
+      "shortdef": "case",
+      "values": [
+        "Abs",
+        "Acc",
+        "Erg",
+        "Nom",
+        "Abe",
+        "Ben",
+        "Cau",
+        "Cmp",
+        "Cns",
+        "Com",
+        "Dat",
+        "Dis",
+        "Equ",
+        "Gen",
+        "Ins",
+        "Par",
+        "Tem",
+        "Tra",
+        "Voc",
+        "Abl",
+        "Add",
+        "Ade",
+        "All",
+        "Del",
+        "Ela",
+        "Ess",
+        "Ill",
+        "Ine",
+        "Lat",
+        "Loc",
+        "Per",
+        "Sbe",
+        "Sbl",
+        "Spl",
+        "Sub",
+        "Sup",
+        "Ter"
+      ],
+      "definition": "`Case` is usually an inflectional feature of [nouns](https://universaldependencies.org/u/pos/NOUN.html) and,\ndepending on language, other parts of speech ([pronouns](https://universaldependencies.org/u/pos/PRON.html),\n[adjectives](https://universaldependencies.org/u/pos/ADJ.html), [determiners](https://universaldependencies.org/u/pos/DET.html), [numerals](https://universaldependencies.org/u/pos/NUM.html),\n[verbs](https://universaldependencies.org/u/pos/VERB.html)) that mark agreement with nouns.\n\n`Case` can also be a lexical feature of [adpositions](https://universaldependencies.org/u/pos/ADP.html) and\ndescribe the case meaning that the adposition contributes to the nominal\nin which it appears. (This usage of the feature is typical for languages\nthat do not have case morphology on nouns. For languages that have both\nadpositions and morphological case, the traditional set of cases is\ndetermined by the nominal forms and it does not cover adpositional\nmeanings.) In some non-UD tagsets, case of adpositions is\nused as a valency feature (saying that the adposition requires its\nnominal argument to be in that morphological case); however, annotating\nadposition valency case in UD treebanks would be superfluous because the\nsame case feature can be found at the nominal to which the adposition\nbelongs.",
+      "url": "https://universaldependencies.org/u/feat/Case.html"
+    },
+    "Clusivity-obj": {
+      "title": "Clusivity[obj]",
+      "shortdef": "clusivity agreement with object",
+      "values": [
+        "Ex",
+        "In"
+      ],
+      "definition": "Clusivity is a feature of first-person plural personal [pronouns](https://universaldependencies.org/u/pos/PRON.html).\nAs such, it can also be reflected by inflection of [verbs](https://universaldependencies.org/u/pos/VERB.html), e.g. in Mbyá Guaraní.\n\nSome languages are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments, not just the subject. If the cross-reference involves the `Clusivity` of the argument,\nwe have two layers of `Clusivity` on the verb: `Clusivity[subj]`, and (for transitive verbs) `Clusivity[obj]`.\nWhile it would be possible to make the subject layer the default and use just `Clusivity` for it,\nthe explicit labeling of both layers is probably more helpful in such languages, as it can reduce confusion.",
+      "url": "https://universaldependencies.org/u/feat/Clusivity-obj.html"
+    },
+    "Clusivity-psor": {
+      "title": "Clusivity[psor]",
+      "shortdef": "possessor’s clusivity",
+      "values": [
+        "Ex",
+        "In"
+      ],
+      "definition": "Clusivity is a feature of first-person plural personal [pronouns](https://universaldependencies.org/u/pos/PRON.html).\nClusivity[psor] is possessor's clusivity, marked e.g. on [nouns](https://universaldependencies.org/u/pos/NOUN.html) in Mbyá Guaraní.\nThese noun forms would be translated to English as possessive pronoun + noun.\n\nThis layered feature is conveniently used for possessive inflections\nof nouns, although nouns normally do not have a `Clusivity` feature,\nmeaning that no other layers are needed. Nevertheless, the possessive\nmorphology typically also includes `Number`, which could be confused\nwith the number of the noun, and we thus have `Person[psor]` together with `Number[psor]`.\n\nThis layered feature is normally not used with possessive pronouns.\nThey traditionally have just simple `Clusivity`.\n(And in some languages, possessive pronouns are actually identical to\npersonal pronouns in the genitive case.)",
+      "url": "https://universaldependencies.org/u/feat/Clusivity-psor.html"
+    },
+    "Clusivity-subj": {
+      "title": "Clusivity[subj]",
+      "shortdef": "clusivity agreement with subject",
+      "values": [
+        "Ex",
+        "In"
+      ],
+      "definition": "Clusivity is a feature of first-person plural personal [pronouns](https://universaldependencies.org/u/pos/PRON.html).\nAs such, it can also be reflected by inflection of [verbs](https://universaldependencies.org/u/pos/VERB.html), e.g. in Mbyá Guaraní.\n\nSome languages are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments, not just the subject. If the cross-reference involves the `Clusivity` of the argument,\nwe have two layers of `Clusivity` on the verb: `Clusivity[subj]`, and (for transitive verbs) `Clusivity[obj]`.\nWhile it would be possible to make the subject layer the default and use just `Clusivity` for it,\nthe explicit labeling of both layers is probably more helpful in such languages, as it can reduce confusion.",
+      "url": "https://universaldependencies.org/u/feat/Clusivity-subj.html"
+    },
+    "Clusivity": {
+      "title": "Clusivity",
+      "shortdef": "clusivity",
+      "values": [
+        "Ex",
+        "In"
+      ],
+      "definition": "Clusivity is a feature of first-person plural personal [pronouns](https://universaldependencies.org/u/pos/PRON.html).\nAs such, it can also be reflected by inflection of [verbs](https://universaldependencies.org/u/pos/VERB.html), e.g. in Plains Cree (Wolvengrey 2011 p. 66).",
+      "url": "https://universaldependencies.org/u/feat/Clusivity.html"
+    },
+    "ConjType": {
+      "title": "ConjType",
+      "shortdef": "conjunction type",
+      "values": [
+        "Comp",
+        "Oper",
+        "Pred"
+      ],
+      "definition": "We already distinguished the two main types, coordinating and\nsubordinating conjunctions, at the level of POS tags. However, there\nare other subtypes that are not yet accounted for.",
+      "url": "https://universaldependencies.org/u/feat/ConjType.html"
+    },
+    "Definite": {
+      "title": "Definite",
+      "shortdef": "definiteness or state",
+      "values": [
+        "Com",
+        "Cons",
+        "Def",
+        "Ind",
+        "Spec"
+      ],
+      "definition": "Definiteness is typically a feature of nouns, adjectives and\narticles. Its value distinguishes whether we are talking about\nsomething known and concrete, or something general or unknown. It can\nbe marked on definite and indefinite [articles](https://universaldependencies.org/u/pos/DET.html), or\ndirectly on [nouns](https://universaldependencies.org/u/pos/NOUN.html), [adjectives](https://universaldependencies.org/u/pos/ADJ.html) etc.  In\nArabic, definiteness is also called the \"state\".",
+      "url": "https://universaldependencies.org/u/feat/Definite.html"
+    },
+    "Degree": {
+      "title": "Degree",
+      "shortdef": "degree",
+      "values": [
+        "Abs",
+        "Aug",
+        "Cmp",
+        "Dim",
+        "Equ",
+        "Pos",
+        "Sup"
+      ],
+      "definition": "Degree of comparison is typically an inflectional feature of some\n[adjectives](https://universaldependencies.org/u/pos/ADJ.html) and [adverbs](https://universaldependencies.org/u/pos/ADV.html). A different flavor of degree\nis diminutives and augmentatives, which often apply to [nouns](https://universaldependencies.org/u/pos/NOUN.html)\nbut are not restricted to them.",
+      "url": "https://universaldependencies.org/u/feat/Degree.html"
+    },
+    "Deixis": {
+      "title": "Deixis",
+      "shortdef": "relative location encoded in demonstratives",
+      "values": [
+        "Abv",
+        "Bel",
+        "Even",
+        "Med",
+        "Nvis",
+        "Prox",
+        "Remt"
+      ],
+      "definition": "Deixis is typically a feature of demonstrative [pronouns](https://universaldependencies.org/u/pos/PRON.html), [determiners](https://universaldependencies.org/u/pos/DET.html), and [adverbs](https://universaldependencies.org/u/pos/ADV.html).\nIts value classifies the location of the referred entity with respect to the location\nof the speaker or of the hearer. The common distinction is distance (proximate vs.\nremote entities); in some languages, elevation is distinguished as well (e.g., the\nentity is located higher or lower than the speaker).\n\nIf it is necessary to distinguish the person whose location is the reference point (speaker or hearer),\nthe feature `DeixisRef` can be used in addition to `Deixis`. See also the Wolof examples below.\n`DeixisRef` is not needed if all deictic expressions in the language are relative to the same person\n(probably the speaker).",
+      "url": "https://universaldependencies.org/u/feat/Deixis.html"
+    },
+    "DeixisRef": {
+      "title": "DeixisRef",
+      "shortdef": "person to which deixis is relative",
+      "values": [
+        "1",
+        "2"
+      ],
+      "definition": "DeixisRef is a feature of demonstrative [pronouns](https://universaldependencies.org/u/pos/PRON.html), [determiners](https://universaldependencies.org/u/pos/DET.html),\nand [adverbs](https://universaldependencies.org/u/pos/ADV.html), accompanying `Deixis` when necessary. `Deixis` encodes position of\nan entity relative to either the speaker or the hearer. If it is necessary to distinguish\nthe person whose location is the reference point (speaker or hearer), `DeixisRef` is used.\n`DeixisRef` is not needed if all deictic expressions in the language are relative to the same\nperson (probably the speaker), or if they do not distinguish the reference point.",
+      "url": "https://universaldependencies.org/u/feat/DeixisRef.html"
+    },
+    "Echo": {
+      "title": "Echo",
+      "shortdef": "is this an echo word or a reduplicative?",
+      "values": [],
+      "definition": "Is this a reduplicative or echo word? Such words occur in Hindi and\nother Indian languages. In Hyderabad Dependency Treebank they get\ntheir own part-of-speech tags RDP and ECH, respectively. We do not\nwant to treat them as separate parts of speech because they could be\nassigned a POS independent of their RDP or ECH status (same as the\nword that they echo). Perhaps we should merge this also with the\n\"hyph\" feature to something called \"compound\"?",
+      "url": "https://universaldependencies.org/u/feat/Echo.html"
+    },
+    "Evident": {
+      "title": "Evident",
+      "shortdef": "evidentiality",
+      "values": [
+        "Fh",
+        "Nfh"
+      ],
+      "definition": "Evidentiality is the morphological marking of a speaker's source of information\n(Aikhenvald, 2004). It is sometimes viewed as a category of mood and modality.\n\nMany different values are attested in the world's languages. At present we only\ncover the firsthand vs. non-firsthand distinction, needed in Turkish.\nIt distinguishes there the normal past tense (firsthand, also definite past tense,\nseen past tense) from the so-called _miş_-past (non-firsthand, renarrative,\nindefinite, heard past tense).\n\nAikhenvald also distinguishes _reported_ evidentiality, occurring in Estonian\nand Latvian, among others. We currently use the quotative `Mood` for this.\n\nNote: `Evident` is a new universal feature in UD version 2. It was used as\na language-specific feature (under the name `Evidentiality`) in UD v1 for Turkish.",
+      "url": "https://universaldependencies.org/u/feat/Evident.html"
+    },
+    "ExtPos": {
+      "title": "ExtPos",
+      "shortdef": "external part of speech",
+      "values": [
+        "ADJ",
+        "ADP",
+        "ADV",
+        "AUX",
+        "CCONJ",
+        "DET",
+        "INTJ",
+        "NOUN",
+        "NUM",
+        "PRON",
+        "PROPN",
+        "SCONJ",
+        "VERB"
+      ],
+      "definition": "This feature differs significantly from all other features: It describes neither the lexical category,\nnor the inflectional paradigm slot of the token it appears on. Rather than to the individual token,\nit pertains to a multiword expression and indicates the part of speech that the expression would get\nif it were analyzed as a single word. `ExtPos` is annotated at the head node of the multiword\nexpression. The possible values are taken from the defined [UPOS tags](/u/pos/index.html) and no other\nvalues are allowed (not even at the language-specific level). The main motivation for `ExtPos` is that\nthe multiword expression may behave like a part of speech different from the UPOS of the head node;\nhowever, `ExtPos` is sometimes used even if it is identical to the UPOS of the head node. Also, it is\nnot strictly necessary that the expression is multiword – if one of the words of the expression is\nomitted by mistake, or if a single word has been coerced into a part of speech different from its\nlexical one, `ExtPos` may be used to signal it.",
+      "url": "https://universaldependencies.org/u/feat/ExtPos.html"
+    },
+    "Foreign": {
+      "title": "Foreign",
+      "shortdef": "is this a foreign word?",
+      "values": [
+        "Yes"
+      ],
+      "definition": "Boolean feature. Is this a foreign word? Not a loan word and not a\nforeign name but a genuinely foreign word appearing inside native\ntext, e.g. inside direct speech, titles of books etc. This feature\nwould apply either to the `u-pos/X` part of speech (unanalyzable token), or\nto other parts of speech if we know and are willing to annotate the\nclass to which the word belongs in its original language.\n\nSee discussion at [Foreign Expressions and Code-Switching](/foreign.html).\n\n**Historical Note:** This feature is new in UD version 2. It was used as a language-specific addition in several treebanks in version 1 but it was not considered boolean and three values were foreseen. Since the additional values were used extremely rarely, they are not part of the universal definition of this feature in UD v2.",
+      "url": "https://universaldependencies.org/u/feat/Foreign.html"
+    },
+    "Gender-dat": {
+      "title": "Gender[dat]",
+      "shortdef": "gender agreement with the dative argument",
+      "values": [],
+      "definition": "## Gender[dat]\n\nFinite verbs in many Indo-European languages agree in person and number with their subject.\nSome languages in other families are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\nIn the informal register, there are also separate forms for masculine and feminine arguments,\nalthough [gender](https://universaldependencies.org/u/feat/Gender.html) is otherwise not distinguished in Basque.\n\n* `Gender[erg]` is the gender of the ergative argument of the verb.\n* `Gender[dat]` is the gender of the dative argument of the verb.",
+      "url": "https://universaldependencies.org/u/feat/Gender-dat.html"
+    },
+    "Gender-erg": {
+      "title": "Gender[erg]",
+      "shortdef": "gender agreement with the ergative argument",
+      "values": [],
+      "definition": "## Gender[erg]\n\nFinite verbs in many Indo-European languages agree in person and number with their subject.\nSome languages in other families are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\nIn the informal register, there are also separate forms for masculine and feminine arguments,\nalthough [gender](https://universaldependencies.org/u/feat/Gender.html) is otherwise not distinguished in Basque.\n\n* `Gender[erg]` is the gender of the ergative argument of the verb.\n* `Gender[dat]` is the gender of the dative argument of the verb.",
+      "url": "https://universaldependencies.org/u/feat/Gender-erg.html"
+    },
+    "Gender-obj": {
+      "title": "Gender[obj]",
+      "shortdef": "gender agreement with object",
+      "values": [],
+      "definition": "## Gender[obj]\n\nFinite verbs in many Indo-European languages agree in person and number with their subject.\nSome languages in other families are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments, not just the subject. If the cross-reference involves the `Gender` of the argument,\nwe have two layers of `Gender` on the verb: `Gender[subj]`, and (for transitive verbs) `Gender[obj]`.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\nIn the informal register, there are also separate forms for masculine and feminine arguments,\nalthough [gender](https://universaldependencies.org/u/feat/Gender.html) is otherwise not distinguished in Basque.",
+      "url": "https://universaldependencies.org/u/feat/Gender-obj.html"
+    },
+    "Gender-psor": {
+      "title": "Gender[psor]",
+      "shortdef": "possessor’s gender",
+      "values": [
+        "Fem",
+        "Masc",
+        "Neut"
+      ],
+      "definition": "Possessive\nadjectives and pronouns may have two different genders: that of the\npossessed object (gender agreement with modified noun) and that of\nthe possessor (lexical feature, inherent gender). The `Gender[psor]`\nfeature captures the possessor's gender.\n\nIn\nthe Czech examples below, the masculine `Gender[psor]` implies using one\nof the suffixes <I>-</I><I>ův, -ova, -ovo,</I>\nand the feminine `Gender[psor]` implies using one of <I>-</I><I>in,\n-ina, -ino</I>.",
+      "url": "https://universaldependencies.org/u/feat/Gender-psor.html"
+    },
+    "Gender-subj": {
+      "title": "Gender[subj]",
+      "shortdef": "gender agreement with subject",
+      "values": [],
+      "definition": "## Gender[subj]\n\nFinite verbs in many Indo-European languages agree in person and number with their subject.\nSome languages in other families are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments, not just the subject. If the cross-reference involves the `Gender` of the argument,\nwe have two layers of `Gender` on the verb: `Gender[subj]`, and (for transitive verbs) `Gender[obj]`.\nWhile it would be possible to make the subject layer the default and use just `Gender` for it,\nthe explicit labeling of both layers is probably more helpful in such languages, as it can reduce confusion.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).",
+      "url": "https://universaldependencies.org/u/feat/Gender-subj.html"
+    },
+    "Gender": {
+      "title": "Gender",
+      "shortdef": "gender",
+      "values": [
+        "Com",
+        "Fem",
+        "Masc",
+        "Neut"
+      ],
+      "definition": "`Gender` is usually a lexical feature of [nouns](https://universaldependencies.org/u/pos/NOUN.html) and inflectional feature\nof other parts of speech ([pronouns](https://universaldependencies.org/u/pos/PRON.html),\n[adjectives](https://universaldependencies.org/u/pos/ADJ.html), [determiners](https://universaldependencies.org/u/pos/DET.html), [numerals](https://universaldependencies.org/u/pos/NUM.html),\n[verbs](https://universaldependencies.org/u/pos/VERB.html)) that mark agreement with\nnouns. In English gender affects only the choice of the personal\npronoun _(he / she / it)_ and the feature is usually not encoded in\nEnglish tagsets.\n\nSee also the related feature of `Animacy`.\n\nAfrican languages have an analogous feature of [noun classes](NounClass): there\nmight be separate grammatical categories for flat objects, long thin\nobjects etc.",
+      "url": "https://universaldependencies.org/u/feat/Gender.html"
+    },
+    "Hyph": {
+      "title": "Hyph",
+      "shortdef": "hyphenated compound or part of it",
+      "values": [],
+      "definition": "Boolean feature. Is this part of a hyphenated compound? Depending on\ntokenization, the compound may be one token or be split to several\ntokens; then the tokens need tags.\n\nThese are words corresponding to prefixes such `inter-` (inter disciplinary), `post-` (post traumatic), `un-` (un avoidable), `di-` (di transitive) and so on in English, but which are\nrelized as distinct tokens (without the hyphen) in different languages.",
+      "url": "https://universaldependencies.org/u/feat/Hyph.html"
+    },
+    "Mood": {
+      "title": "Mood",
+      "shortdef": "mood",
+      "values": [
+        "Adm",
+        "Cnd",
+        "Des",
+        "Imp",
+        "Ind",
+        "Int",
+        "Irr",
+        "Jus",
+        "Nec",
+        "Opt",
+        "Pot",
+        "Prp",
+        "Qot",
+        "Sub"
+      ],
+      "definition": "Mood is a feature that expresses modality and subclassifies finite\nverb forms.",
+      "url": "https://universaldependencies.org/u/feat/Mood.html"
+    },
+    "NameType": {
+      "title": "NameType",
+      "shortdef": "type of named entity",
+      "values": [
+        "Com",
+        "Geo",
+        "Giv",
+        "Nat",
+        "Oth",
+        "Pat",
+        "Pro",
+        "Prs",
+        "Sur"
+      ],
+      "definition": "Classification of named entities (token-based, no nesting of entities etc.)\nThe feature applies mainly to the `PROPN` tag;\nin multi-word foreign names, [adjectives](cs-pos/ADJ) may also have this feature\n(they preserve the `ADJ` tag but at the same time they would not exist in the\nhost language otherwise than in the named entity).",
+      "url": "https://universaldependencies.org/u/feat/NameType.html"
+    },
+    "NounClass": {
+      "title": "NounClass",
+      "shortdef": "noun class",
+      "values": [
+        "Bantu1",
+        "Bantu2",
+        "Bantu3",
+        "Bantu4",
+        "Bantu5",
+        "Bantu6",
+        "Bantu7",
+        "Bantu8",
+        "Bantu9",
+        "Bantu10",
+        "Bantu11",
+        "Bantu12",
+        "Bantu13",
+        "Bantu14",
+        "Bantu15",
+        "Bantu16",
+        "Bantu17",
+        "Bantu18",
+        "Bantu19",
+        "Bantu20",
+        "Bantu21",
+        "Bantu22",
+        "Bantu23",
+        "Wol1",
+        "Wol2",
+        "Wol3",
+        "Wol4",
+        "Wol5",
+        "Wol6",
+        "Wol7",
+        "Wol8",
+        "Wol9",
+        "Wol10",
+        "Wol11",
+        "Wol12"
+      ],
+      "definition": "`NounClass` is similar to `Gender` and `Animacy` because it is to a large part\na lexical category of [nouns](https://universaldependencies.org/u/pos/NOUN.html) and other parts of speech inflect for it\nto show agreement ([pronouns](https://universaldependencies.org/u/pos/PRON.html), [adjectives](https://universaldependencies.org/u/pos/ADJ.html),\n[determiners](https://universaldependencies.org/u/pos/DET.html), [numerals](https://universaldependencies.org/u/pos/NUM.html), [verbs](https://universaldependencies.org/u/pos/VERB.html)).\n\nThe distinction between gender and noun class is not sharp and is partially\nconditioned by the traditional terminology of a given language family. In general,\nthe feature is called gender if the number of possible values is relatively low\n(typically 2-4) and the partition correlates with sex of people and animals.\nIn language families where the number of categories is high (10-20), the feature\nis usually called noun class. No language family uses both the features.\n\nIn Bantu languages, the noun class also encodes `Number`; therefore it is\na lexical-inflectional feature of nouns. The words should be annotated with\nthe `Number` feature in addition to `NounClass`, despite the fact that people\nwho know Bantu could infer the number from the noun class. The lemma of the\nnoun should be its singular form.",
+      "url": "https://universaldependencies.org/u/feat/NounClass.html"
+    },
+    "NounType": {
+      "title": "NounType",
+      "shortdef": "noun type",
+      "values": [
+        "Clf"
+      ],
+      "definition": "We already split common and proper nouns at the level of UPOS tags but some tagsets mark\nother distinctions.",
+      "url": "https://universaldependencies.org/u/feat/NounType.html"
+    },
+    "NumForm": {
+      "title": "NumForm",
+      "shortdef": "numeral form",
+      "values": [
+        "Combi",
+        "Digit",
+        "Roman",
+        "Word"
+      ],
+      "definition": "Feature of cardinal and ordinal numbers. Is the number expressed by\ndigits or as a word? This feature appears in a number of tagsets.\nNote that it is currently a bit Euro-centric because it distinguishes\n(Euro)Arabic digits and Roman numerals, but what\nabout digits in various other scripts? In texts in many Indian scripts\nand in the Arabic script both native digits and Euro-Arabic digits can\nappear (e.g. 2014 vs. २०१४ in Devanagari).",
+      "url": "https://universaldependencies.org/u/feat/NumForm.html"
+    },
+    "NumType": {
+      "title": "NumType",
+      "shortdef": "numeral type",
+      "values": [
+        "Card",
+        "Dist",
+        "Frac",
+        "Mult",
+        "Ord",
+        "Range",
+        "Sets"
+      ],
+      "definition": "Some languages (especially Slavic) have a complex system of\n[numerals](https://universaldependencies.org/u/pos/NUM.html). For example, in the school grammar of Czech,\nthe main part of speech is \"numeral\", it includes almost everything\nwhere counting is involved and there are various subtypes. It also\nincludes interrogative, relative, indefinite and demonstrative words\nreferring to numbers (words like _kolik / how many, tolik / so many,\nněkolik / some, a few),_ so at the same time we may have a non-empty\nvalue of `PronType`.  (In English, these words are called\nquantifiers and they are considered a subgroup of\n[determiners](https://universaldependencies.org/u/pos/DET.html).)\n\nFrom the syntactic point of view, some numtypes behave like adjectives\nand some behave like adverbs. We tag them `u-pos/ADJ` and\n`u-pos/ADV` respectively. Thus the `NumType` feature applies to\nseveral different parts of speech:\n\n* `u-pos/NUM`: cardinal numerals\n* `u-pos/DET`: quantifiers\n* `u-pos/ADJ`: definite adjectival, e.g. ordinal numerals\n* `u-pos/ADV`: adverbial (e.g. ordinal and multiplicative) numerals, both definite and pronominal",
+      "url": "https://universaldependencies.org/u/feat/NumType.html"
+    },
+    "Number-abs": {
+      "title": "Number[abs]",
+      "shortdef": "number agreement with absolutive argument",
+      "values": [],
+      "definition": "## Number[abs]\n\nFinite verbs in many Indo-European languages agree in person and [number](https://universaldependencies.org/u/feat/Number.html) with their subject.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Number[abs]` is the number of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `absnumber`.\n* `Number[erg]` is the number of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergnumber`.\n* `Number[dat]` is the number of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datnumber`.",
+      "url": "https://universaldependencies.org/u/feat/Number-abs.html"
+    },
+    "Number-dat": {
+      "title": "Number[dat]",
+      "shortdef": "number agreement with dative argument",
+      "values": [],
+      "definition": "## Number[dat]\n\nFinite verbs in many Indo-European languages agree in person and [number](https://universaldependencies.org/u/feat/Number.html) with their subject.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Number[abs]` is the number of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `absnumber`.\n* `Number[erg]` is the number of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergnumber`.\n* `Number[dat]` is the number of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datnumber`.",
+      "url": "https://universaldependencies.org/u/feat/Number-dat.html"
+    },
+    "Number-erg": {
+      "title": "Number[erg]",
+      "shortdef": "number agreement with ergative argument",
+      "values": [],
+      "definition": "## Number[erg]\n\nFinite verbs in many Indo-European languages agree in person and [number](https://universaldependencies.org/u/feat/Number.html) with their subject.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Number[abs]` is the number of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `absnumber`.\n* `Number[erg]` is the number of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergnumber`.\n* `Number[dat]` is the number of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datnumber`.",
+      "url": "https://universaldependencies.org/u/feat/Number-erg.html"
+    },
+    "Number-obj": {
+      "title": "Number[obj]",
+      "shortdef": "number agreement with object",
+      "values": [],
+      "definition": "## Number[obj]\n\nFinite verbs in many Indo-European languages agree in person and [number](https://universaldependencies.org/u/feat/Number.html) with their subject.\nSome languages in other families are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments, not just the subject. If the cross-reference involves the `Number` of the argument,\nwe have two layers of `Number` on the verb: `Number[subj]`, and (for transitive verbs) `Number[obj]`.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).",
+      "url": "https://universaldependencies.org/u/feat/Number-obj.html"
+    },
+    "Number-psed": {
+      "title": "Number[psed]",
+      "shortdef": "possessed object’s number",
+      "values": [],
+      "definition": "## Number[psed]\n\n`Number[psed]`\nis the possessee's (possessed, owned noun phrase's) number. In\nHungarian, possession can be marked on the possessor or on the\npossessed. It is possible, though rare, that a noun has three\ndistinct number features: its own grammatical number, number of its\npossessor and number of its possession. Examples from the\nMultext-East Hungarian lexicon:",
+      "url": "https://universaldependencies.org/u/feat/Number-psed.html"
+    },
+    "Number-psor": {
+      "title": "Number[psor]",
+      "shortdef": "possessor’s number",
+      "values": [],
+      "definition": "Possessives may have two different numbers: that of the possessed object (number agreement with\nmodified noun) and that of the possessor. The `Number[psor]` feature captures the possessor's number.",
+      "url": "https://universaldependencies.org/u/feat/Number-psor.html"
+    },
+    "Number-subj": {
+      "title": "Number[subj]",
+      "shortdef": "number agreement with subject",
+      "values": [],
+      "definition": "## Number[subj]\n\nFinite verbs in many Indo-European languages agree in person and [number](https://universaldependencies.org/u/feat/Number.html) with their subject.\nSome languages in other families are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments, not just the subject. If the cross-reference involves the `Number` of the argument,\nwe have two layers of `Number` on the verb: `Number[subj]`, and (for transitive verbs) `Number[obj]`.\nWhile it would be possible to make the subject layer the default and use just `Number` for it,\nthe explicit labeling of both layers is probably more helpful in such languages, as it can reduce confusion.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).",
+      "url": "https://universaldependencies.org/u/feat/Number-subj.html"
+    },
+    "Number": {
+      "title": "Number",
+      "shortdef": "number",
+      "values": [
+        "Coll",
+        "Count",
+        "Dual",
+        "Grpa",
+        "Grpl",
+        "Inv",
+        "Pauc",
+        "Plur",
+        "Ptan",
+        "Sing",
+        "Tri"
+      ],
+      "definition": "`Number` is usually an inflectional feature of [nouns](https://universaldependencies.org/u/pos/NOUN.html) and,\ndepending on language, other parts of speech ([pronouns](https://universaldependencies.org/u/pos/PRON.html),\n[adjectives](https://universaldependencies.org/u/pos/ADJ.html), [determiners](https://universaldependencies.org/u/pos/DET.html), [numerals](https://universaldependencies.org/u/pos/NUM.html),\n[verbs](https://universaldependencies.org/u/pos/VERB.html)) that mark agreement with nouns.\n\nIn languages where noun phrases are pluralized using a specific function\nword (pluralizer), this function word is tagged `DET` and `Number=Plur`\nis its lexical feature.",
+      "url": "https://universaldependencies.org/u/feat/Number.html"
+    },
+    "PartType": {
+      "title": "PartType",
+      "shortdef": "particle type",
+      "values": [
+        "Emp",
+        "Inf",
+        "Int",
+        "Mod",
+        "Neg",
+        "Vbp"
+      ],
+      "definition": "Types of particles are found in various tagsets and are highly language-specific. The list here\nis not exhaustive. Language-specific documentation should provide a version of this page tailored\nto the given language.",
+      "url": "https://universaldependencies.org/u/feat/PartType.html"
+    },
+    "Person-abs": {
+      "title": "Person[abs]",
+      "shortdef": "person agreement with the absolutive argument",
+      "values": [],
+      "definition": "## Person[abs]\n\nFinite verbs in many Indo-European languages agree in [person](https://universaldependencies.org/u/feat/Person.html) and number with their subject.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Person[abs]` is the person of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `absperson`.\n* `Person[erg]` is the person of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergperson`.\n* `Person[dat]` is the person of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datperson`.",
+      "url": "https://universaldependencies.org/u/feat/Person-abs.html"
+    },
+    "Person-dat": {
+      "title": "Person[dat]",
+      "shortdef": "person agreement with the dative argument",
+      "values": [],
+      "definition": "## Person[dat]\n\nFinite verbs in many Indo-European languages agree in [person](https://universaldependencies.org/u/feat/Person.html) and number with their subject.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Person[abs]` is the person of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `absperson`.\n* `Person[erg]` is the person of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergperson`.\n* `Person[dat]` is the person of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datperson`.",
+      "url": "https://universaldependencies.org/u/feat/Person-dat.html"
+    },
+    "Person-erg": {
+      "title": "Person[erg]",
+      "shortdef": "person agreement with the ergative argument",
+      "values": [],
+      "definition": "## Person[erg]\n\nFinite verbs in many Indo-European languages agree in [person](https://universaldependencies.org/u/feat/Person.html) and number with their subject.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Person[abs]` is the person of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `absperson`.\n* `Person[erg]` is the person of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergperson`.\n* `Person[dat]` is the person of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datperson`.",
+      "url": "https://universaldependencies.org/u/feat/Person-erg.html"
+    },
+    "Person-obj": {
+      "title": "Person[obj]",
+      "shortdef": "person agreement with object",
+      "values": [],
+      "definition": "## Person[obj]\n\nFinite verbs in many Indo-European languages agree in [person](https://universaldependencies.org/u/feat/Person.html) and number with their subject.\nSome languages in other families are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments, not just the subject. If the cross-reference involves the `Person` of the argument,\nwe have two layers of `Person` on the verb: `Person[subj]`, and (for transitive verbs) `Person[obj]`.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).",
+      "url": "https://universaldependencies.org/u/feat/Person-obj.html"
+    },
+    "Person-psor": {
+      "title": "Person[psor]",
+      "shortdef": "possessor’s person",
+      "values": [],
+      "definition": "Person[psor]\nis possessor's person, marked e.g. on Hungarian nouns. These noun\nforms would be translated to English as possessive pronoun + noun.\n\nThis layered feature is conveniently used for possessive inflections\nof nouns, although nouns normally do not have a `Person` feature,\nmeaning that no other layers are needed. Nevertheless, the possessive\nmorphology typically also includes `Number`, which must be multi-layered\non nouns, and we thus have `Person[psor]` together with `Number[psor]`.\n\nThis layered feature is normally not used with possessive pronouns.\nThey traditionally have just simple `Person`.\n(And in some languages, possessive pronouns are actually identical to\npersonal pronouns in the genitive case.)",
+      "url": "https://universaldependencies.org/u/feat/Person-psor.html"
+    },
+    "Person-subj": {
+      "title": "Person[subj]",
+      "shortdef": "person agreement with subject",
+      "values": [],
+      "definition": "## Person[subj]\n\nFinite verbs in many Indo-European languages agree in [person](https://universaldependencies.org/u/feat/Person.html) and number with their subject.\nSome languages in other families are head-marking, which means that the verbal morphology can cross-reference\nmultiple core arguments, not just the subject. If the cross-reference involves the `Person` of the argument,\nwe have two layers of `Person` on the verb: `Person[subj]`, and (for transitive verbs) `Person[obj]`.\nWhile it would be possible to make the subject layer the default and use just `Person` for it,\nthe explicit labeling of both layers is probably more helpful in such languages, as it can reduce confusion.\n\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).",
+      "url": "https://universaldependencies.org/u/feat/Person-subj.html"
+    },
+    "Person": {
+      "title": "Person",
+      "shortdef": "person",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "definition": "Person is typically feature of personal and possessive\n[pronouns](https://universaldependencies.org/u/pos/PRON.html) / [determiners](https://universaldependencies.org/u/pos/DET.html), and of [verbs](https://universaldependencies.org/u/pos/VERB.html). On verbs it is in\nfact an agreement feature that marks the person of the verb's subject\n(some languages, e.g. Basque, can also mark person of objects). Person\nmarked on verbs makes it unnecessary to always add a personal pronoun\nas subject and thus subjects are sometimes dropped (pro-drop\nlanguages).",
+      "url": "https://universaldependencies.org/u/feat/Person.html"
+    },
+    "Polarity": {
+      "title": "Polarity",
+      "shortdef": "polarity",
+      "values": [
+        "Neg",
+        "Pos"
+      ],
+      "definition": "Polarity is typically a feature of [verbs](https://universaldependencies.org/u/pos/VERB.html),\n[adjectives](https://universaldependencies.org/u/pos/ADJ.html), sometimes also [adverbs](https://universaldependencies.org/u/pos/ADV.html) and\n[nouns](https://universaldependencies.org/u/pos/NOUN.html) in languages that negate using bound\nmorphemes.\nIn languages that negate using a function word, `Polarity` is used to mark\nthat function word, unless it is a pro-form already marked with\n`PronType=Neg` (see below).\n\nPositive polarity (affirmativeness) is rarely, if at all, encoded using overt\nmorphology. The feature value `Polarity=Pos` is usually used to signal that a lemma\nhas negative forms but this particular form is not negative. Using the feature\nin such cases is somewhat optional for words that can be negated but rarely are.\nLanguage-specific documentation should define under which\ncircumstances the positive polarity is annotated.\n\nIn Czech, for instance, all verbs and adjectives can be negated using the prefix\n_ne-_.",
+      "url": "https://universaldependencies.org/u/feat/Polarity.html"
+    },
+    "Polite-abs": {
+      "title": "Polite[abs]",
+      "shortdef": "politeness agreement with absolutive argument",
+      "values": [],
+      "definition": "## Polite[abs]\n\nFinite verbs in many Indo-European languages agree in person and number with their subject;\nfor the second person this also affects the politeness register.\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Polite[abs]` is the politeness of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `abspoliteness`.\n* `Polite[erg]` is the politeness of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergpoliteness`.\n* `Polite[dat]` is the politeness of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datpoliteness`.",
+      "url": "https://universaldependencies.org/u/feat/Polite-abs.html"
+    },
+    "Polite-dat": {
+      "title": "Polite[dat]",
+      "shortdef": "politeness agreement with dative argument",
+      "values": [],
+      "definition": "## Polite[dat]\n\nFinite verbs in many Indo-European languages agree in person and number with their subject;\nfor the second person this also affects the politeness register.\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Polite[abs]` is the politeness of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `abspoliteness`.\n* `Polite[erg]` is the politeness of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergpoliteness`.\n* `Polite[dat]` is the politeness of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datpoliteness`.",
+      "url": "https://universaldependencies.org/u/feat/Polite-dat.html"
+    },
+    "Polite-erg": {
+      "title": "Polite[erg]",
+      "shortdef": "politeness agreement with ergative argument",
+      "values": [],
+      "definition": "## Polite[erg]\n\nFinite verbs in many Indo-European languages agree in person and number with their subject;\nfor the second person this also affects the politeness register.\nIn Basque (a <a href=\"http://en.wikipedia.org/wiki/Polypersonal_agreement\">polypersonal language</a>),\ncertain verbs overtly mark agreement with up to three arguments:\none in the absolutive [case](https://universaldependencies.org/u/feat/Case.html),\none in ergative and\none in dative.\nThus in _dakarkiogu_ “we bring it to him/her”,\n_akar_ is the stem (_ekarri_ = “bring”),\n_d_ stands for “it” (absolutive argument is the direct object of transitive verbs),\n_ki_ stands for the dative case,\n_o_ stands for “he” and\n_gu_ stands for “we” (ergative argument is the subject of transitive verbs).\n\n* `Polite[abs]` is the politeness of the absolutive argument of the verb. The corresponding feature in Interset 2.041 is called `abspoliteness`.\n* `Polite[erg]` is the politeness of the ergative argument of the verb. The corresponding feature in Interset 2.041 is called `ergpoliteness`.\n* `Polite[dat]` is the politeness of the dative argument of the verb. The corresponding feature in Interset 2.041 is called `datpoliteness`.",
+      "url": "https://universaldependencies.org/u/feat/Polite-erg.html"
+    },
+    "Polite": {
+      "title": "Polite",
+      "shortdef": "politeness",
+      "values": [
+        "Elev",
+        "Form",
+        "Humb",
+        "Infm"
+      ],
+      "definition": "Various languages have various means to express politeness or respect; some\nof the means are morphological. Three to four dimensions of politeness are\ndistinguished in linguistic literature. The `Polite` feature currently covers\n(and mixes) two of them; a more elaborate system of feature values may be\ndevised in future versions of UD if needed. The two axes covered are:\n\n* speaker-referent axis (meant to include the addressee when he happens to be the referent)\n* speaker-addressee axis (word forms depend on who is the addressee, although the addressee is not referred to)\n\nChanging pronouns and/or person and/or number of the verb forms when respectable\npersons are addressed in Indo-European languages belongs to the speaker-referent\naxis because the honorific pronouns are used to refer to the addressee.\n\nIn Czech, formal second person has the same form for singular and plural, and\nis identical to informal second person plural. This involves both the pronoun\nand the finite verb but not a participle, which has no special formal form\n(that is, formal singular is identical to informal singular, not to informal plural).",
+      "url": "https://universaldependencies.org/u/feat/Polite.html"
+    },
+    "Poss": {
+      "title": "Poss",
+      "shortdef": "possessive",
+      "values": [
+        "Yes"
+      ],
+      "definition": "Boolean feature of pronouns, determiners or adjectives.  It tells\nwhether the word is possessive.\n\nWhile many tagsets would have \"possessive\" as one of the various\npronoun types, this feature is intentionally separate from\n`PronType`, as it is orthogonal to pronominal types. Several of the\npronominal types can be optionally possessive, and adjectives can too.",
+      "url": "https://universaldependencies.org/u/feat/Poss.html"
+    },
+    "PrepCase": {
+      "title": "PrepCase",
+      "shortdef": "case form sensitive to prepositions",
+      "values": [],
+      "definition": "Personal pronouns in some languages\nhave different forms depending on whether they are objects of\nprepositions or not. For instance, Czech <I>on</I>\n(he) without prepositions has the forms <I>jemu</I>/DAT, <I>jeho</I>/ACC,\n<I>jím</I>/INS, while with a preposition it is <I>němu</I>/DAT,\n<I>něho</I>/ACC, <I>ním</I>/INS. Similarly, Portuguese pronouns in\nprepositional oblique case take forms different from oblique pronouns\nserving as direct objects of verbs: <I>eu</I>/NOM (I), <I>me</I>/ACC\n(give me that), <I>mim</I>/PREP-ACC (come to me).\n\nDefault empty value means that the word form is neutral w.r.t.\nprepositions.",
+      "url": "https://universaldependencies.org/u/feat/PrepCase.html"
+    },
+    "PronType": {
+      "title": "PronType",
+      "shortdef": "pronominal type",
+      "values": [
+        "Art",
+        "Dem",
+        "Emp",
+        "Exc",
+        "Ind",
+        "Int",
+        "Neg",
+        "Prs",
+        "Rcp",
+        "Rel",
+        "Tot"
+      ],
+      "definition": "This feature typically applies to\n[pronouns](https://universaldependencies.org/u/pos/PRON.html),\npronominal adjectives ([determiners](https://universaldependencies.org/u/pos/DET.html)),\npronominal [numerals](https://universaldependencies.org/u/pos/NUM.html) (quantifiers) and\npronominal [adverbs](https://universaldependencies.org/u/pos/ADV.html).",
+      "url": "https://universaldependencies.org/u/feat/PronType.html"
+    },
+    "PunctSide": {
+      "title": "PunctSide",
+      "shortdef": "which side of paired punctuation is this?",
+      "values": [],
+      "definition": "Distinguishes between initial and final form of pairwise punctuation\n(brackets, quotation marks, question and exclamation in Spanish). Note\nthat \"initial\" and \"final\" are better terms than \"left\" and\n\"right\". The latter would be confusing in languages writing from right\nto left, like Arabic.",
+      "url": "https://universaldependencies.org/u/feat/PunctSide.html"
+    },
+    "PunctType": {
+      "title": "PunctType",
+      "shortdef": "punctuation type",
+      "values": [
+        "Brck",
+        "Colo",
+        "Comm",
+        "Dash",
+        "Elip",
+        "Excl",
+        "Peri",
+        "Qest",
+        "Quot",
+        "Semi",
+        "Slsh"
+      ],
+      "definition": "Many tagsets have just one tag for punctuation. Others classify punctuation in\nmore detail.",
+      "url": "https://universaldependencies.org/u/feat/PunctType.html"
+    },
+    "Reflex": {
+      "title": "Reflex",
+      "shortdef": "reflexive",
+      "values": [
+        "Yes"
+      ],
+      "definition": "Boolean feature, typically of [pronouns](https://universaldependencies.org/u/pos/PRON.html) or\n[determiners](https://universaldependencies.org/u/pos/DET.html). It tells whether the word is reflexive,\ni.e. refers to the subject of its clause.\n\nWhile many tagsets would have \"reflexive\" as one of the various\npronoun types, this feature is intentionally separate from\n`PronType`.\nWhen used with pronouns and determiners, it should be combined\nwith `PronType=Prs`, regardless whether they really distinguish\nthe `Person` feature (in some languages they do, in others they\ndo not).\n\nNote that forms that are canonically reflexive sometimes have other functions in the\nlanguage, too. The feature `Reflex=Yes` denotes the word type, not its actual function\nin context (which can be distinguished by dependency relation types). Hence the feature\nis not restricted to situations where the word is used truly reflexively.",
+      "url": "https://universaldependencies.org/u/feat/Reflex.html"
+    },
+    "Style": {
+      "title": "Style",
+      "shortdef": "style or sublanguage to which this word form belongs",
+      "values": [
+        "Arch",
+        "Coll",
+        "Expr",
+        "Form",
+        "Rare",
+        "Slng",
+        "Vrnc",
+        "Vulg"
+      ],
+      "definition": "This may be a lexical feature (some words-lemmas are archaic, some are colloquial) or a morphological feature\n(inflectional patterns may systematically change between dialects or styles).\nEnglish pronouns offer a useful case study: _<b>thou</b>_ is archaic;\n_<b>whom</b>_ is often somewhat formal; _<b>ya</b>_ is colloquial, used in a casual/familiar way (_See <b>ya</b>!_);\n_<b>y'all</b>_ is vernacular (especially associated with certain regions);\nand <b>wtf</b> is arguably an expressive variant of the pronoun _what_ in contexts where a nominal is required\n(_<b>Wtf</b> are you doing?!_).\n\nBesides real morphology, the choices that make a particular word form\nbelong to a different style may also be orthographic.\n\nThis feature could be used in many languages but only a few choose to actually annotate it.\nSeen in Bulgarian, Czech, Danish, English, Finnish and Hungarian.",
+      "url": "https://universaldependencies.org/u/feat/Style.html"
+    },
+    "Subcat": {
+      "title": "Subcat",
+      "shortdef": "subcategorization",
+      "values": [
+        "Ditr",
+        "Indir",
+        "Intr",
+        "Tran"
+      ],
+      "definition": "Lexical feature of verbs.\nSome tagsets distinguish intransitive and transitive verbs.\nIn many languages however, subcategorization of verbs is much more complex than this.",
+      "url": "https://universaldependencies.org/u/feat/Subcat.html"
+    },
+    "Tense": {
+      "title": "Tense",
+      "shortdef": "tense",
+      "values": [
+        "Fut",
+        "Imp",
+        "Past",
+        "Pqp",
+        "Pres"
+      ],
+      "definition": "Tense is typically a feature of [verbs](https://universaldependencies.org/u/pos/VERB.html).\nIt may also occur with other parts of speech\n([nouns](https://universaldependencies.org/u/pos/NOUN.html), [adjectives](https://universaldependencies.org/u/pos/ADJ.html), [adverbs](https://universaldependencies.org/u/pos/ADV.html)),\ndepending on whether borderline word forms such as participles\nare classified as verbs or as the other category.\n\nTense is a feature that specifies the time when the action took /\ntakes / will take place, in relation to a reference point.\nThe reference is often the moment of producing the sentence,\nbut it can be also another event in the context.\nIn some languages (e.g. English),\nsome tenses are actually combinations of tense and\n[aspect](Aspect). In other languages (e.g. Czech), aspect and tense\nare separate, although not completely independent of each other.",
+      "url": "https://universaldependencies.org/u/feat/Tense.html"
+    },
+    "Typo": {
+      "title": "Typo",
+      "shortdef": "is this a misspelled word?",
+      "values": [
+        "Yes"
+      ],
+      "definition": "Indicates an erroneous or typographically unexpected word form.\n\nMost unexpected spellings are typographical errors (inadvertent on the part of the author). Also unexpected: creatively using special characters or spaces for visual effect; or unusual character encoding.\nFor transcribed speech, no distinction is made between the original speaker and the transcriber, so a mispronunciation like _shilly_ for _silly_ is also treated like a typo.\nThis feature can also encompass clear errors in word choice, such as learner errors and dysfluencies (e.g. _lesser_ where _fewer_ is appropriate, or _eats_ instead of _eat_).\n\nNote that \"typographically unexpected\" is interpreted in the context of the genre. Abbreviations or popular informal spellings are not necessarily unexpected. See `Abbr`.\n\nSuperfluous word-internal spaces are addressed using the `goeswith` relation to connect parts of the word.\n`Typo``=Yes` should be used with the `goeswith` head (and this is enforced by validation for treebanks that use features).",
+      "url": "https://universaldependencies.org/u/feat/Typo.html"
+    },
+    "VerbForm": {
+      "title": "VerbForm",
+      "shortdef": "form of verb or deverbative",
+      "values": [
+        "Conv",
+        "Fin",
+        "Gdv",
+        "Ger",
+        "Inf",
+        "Part",
+        "Sup",
+        "Vnoun"
+      ],
+      "definition": "Even though the name of the feature seems to suggest that it is used\nexclusively with [verbs](https://universaldependencies.org/u/pos/VERB.html), it is not the case. Some verb\nforms in some languages actually form a gray zone between verbs and\nother parts of speech ([nouns](https://universaldependencies.org/u/pos/NOUN.html), [adjectives](https://universaldependencies.org/u/pos/ADJ.html)\nand [adverbs](https://universaldependencies.org/u/pos/ADV.html)). For instance, participles may be either\nclassified as verbs or as adjectives, depending on language and\ncontext. In both cases `VerbForm=Part` may be used to separate them\nfrom other verb forms or other types of adjectives.",
+      "url": "https://universaldependencies.org/u/feat/VerbForm.html"
+    },
+    "VerbType": {
+      "title": "VerbType",
+      "shortdef": "verb type",
+      "values": [
+        "Aux",
+        "Cop",
+        "Mod",
+        "Light",
+        "Quasi"
+      ],
+      "definition": "We already split auxiliary and non-auxiliary verbs at the level of UPOS tags.\nThe `VerbType` feature may be used to capture finer distinctions that some\ntagsets make.",
+      "url": "https://universaldependencies.org/u/feat/VerbType.html"
+    },
+    "Voice": {
+      "title": "Voice",
+      "shortdef": "voice",
+      "values": [
+        "Act",
+        "Antip",
+        "Bfoc",
+        "Cau",
+        "Dir",
+        "Inv",
+        "Lfoc",
+        "Mid",
+        "Pass",
+        "Rcp"
+      ],
+      "definition": "Voice is typically a feature of [verbs](https://universaldependencies.org/u/pos/VERB.html).\nIt may also occur with other parts of speech\n([nouns](https://universaldependencies.org/u/pos/NOUN.html), [adjectives](https://universaldependencies.org/u/pos/ADJ.html), [adverbs](https://universaldependencies.org/u/pos/ADV.html)),\ndepending on whether borderline word forms such as gerunds and participles\nare classified as verbs or as the other category.\n\nFor Indo-European speakers, voice means mainly the active-passive\ndistinction. In other languages, other shades of verb meaning are\ncategorized as voice.",
+      "url": "https://universaldependencies.org/u/feat/Voice.html"
+    }
+  },
+  "dep": {
+    "acl-relcl": {
+      "title": "acl:relcl",
+      "shortdef": "relative clause modifier",
+      "values": [],
+      "definition": "A relative clause modifier of a nominal is a clause that modifies the nominal,\nwhereas the nominal is coreferential with a constituent inside the relative\nclause (here the constituent may be realized as a relative pronoun, another\nrelative word, or it may not be overtly realized at all). The `acl:relcl`\nrelation points from the head of the modified nominal to the head of the\nrelative clause.\n\nDepending on language, it may be required that relative clauses are finite.\nFor example, English non-finite clauses are traditionally not termed relative;\ntherefore, _the girl <b>that was born today</b>_ is a relative clause because\nit is finite, while _the girl <b>born today</b>_ is non-finite (the participle\nis not accompanied by a finite auxiliary) and it uses the plain `acl`\nrelation. In other languages however, the distinction between finite and\nnon-finite clauses may not exist or may not be used as a criterion for relative\nclauses.",
+      "url": "https://universaldependencies.org/u/dep/acl-relcl.html"
+    },
+    "acl": {
+      "title": "acl",
+      "shortdef": "clausal modifier of noun (adnominal clause)",
+      "values": [],
+      "definition": "`acl` stands for finite and non-finite clauses that modify a nominal.  The `acl` relation \ncontrasts with the `advcl` relation, which is used for adverbial clauses\nthat modify a predicate. The head of the `acl` relation is the noun\nthat is modified, and the dependent is the head of the clause that\nmodifies the noun.",
+      "url": "https://universaldependencies.org/u/dep/acl.html"
+    },
+    "advcl-relcl": {
+      "title": "advcl:relcl",
+      "shortdef": "adverbial relative clause modifier",
+      "values": [],
+      "definition": "This relation applies to a relative clause that modifies a clause (as opposed to typical relative clauses, which are adnominal and use `acl:relcl`).\n\nFor example, the antecedent is a clause in:",
+      "url": "https://universaldependencies.org/u/dep/advcl-relcl.html"
+    },
+    "advcl": {
+      "title": "advcl",
+      "shortdef": "adverbial clause modifier",
+      "values": [],
+      "definition": "An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.),\nas a modifier not as a core complement. This includes things such as a temporal clause, consequence, conditional clause, purpose\nclause, etc. The dependent must be clausal (or else it is an `advmod`) and the dependent is the main predicate of the clause.",
+      "url": "https://universaldependencies.org/u/dep/advcl.html"
+    },
+    "advmod-emph": {
+      "title": "advmod:emph",
+      "shortdef": "emphasizing word, intensifier",
+      "values": [],
+      "definition": "This is a special class of [adverbial modifiers](advmod).\nIt corresponds to the words that are attached in the analytical layer of PDT with the label `AuxZ`.\nIn the tectogrammatical layer they often get the label (functor) `RHEM` (rhematizers).\n\nWhile other adverbial modifiers usually modify verbs, adjectives or adverbs, these emphasizers often modify noun phrases,\nincluding prepositional phrases.",
+      "url": "https://universaldependencies.org/u/dep/advmod-emph.html"
+    },
+    "advmod-lmod": {
+      "title": "advmod:lmod",
+      "shortdef": "locative adverbial modifier",
+      "values": [],
+      "definition": "A locative adverbial modifier is a subtype of the `advmod` relation: if the modifier is specifying a location, it is labeled as `lmod`.\n\nDanish:",
+      "url": "https://universaldependencies.org/u/dep/advmod-lmod.html"
+    },
+    "advmod": {
+      "title": "advmod",
+      "shortdef": "adverbial modifier",
+      "values": [],
+      "definition": "An adverbial modifier of a word is a (non-clausal) [adverb](https://universaldependencies.org/u/pos/ADV.html)\nor adverbial phrase that serves to modify a predicate or a modifier word.\n\nIn some situations in some languages, a limited set of adverbs can also\nmodify nominals (e.g., _<b>only</b> on Monday_). The `advmod` relation or\nits subtype has to be used in such cases, too (see also `advmod:emph`).\n\n\nNote that in some grammatical traditions, the term _adverbial modifier_ covers\nconstituents that function like adverbs regardless whether they are realized\nby adverbs, adpositional phrases, or nouns in particular morphological\n[cases](https://universaldependencies.org/u/feat/Case.html).\nWe differentiate adverbials realized as adverbs _(advmod)_ and\nadverbials realized by noun phrases or adpositional phrases\n(`obl`). However, we do not differentiate between modifiers of predicates\n(adverbials in a narrow sense) and modifiers of other modifier words like\nadjectives or adverbs (sometime called qualifiers). These functions are all\nsubsumed under `advmod`.",
+      "url": "https://universaldependencies.org/u/dep/advmod.html"
+    },
+    "amod": {
+      "title": "amod",
+      "shortdef": "adjectival modifier",
+      "values": [],
+      "definition": "An adjectival modifier of a noun (or pronoun) is any adjectival phrase that serves\nto modify the noun (or pronoun). The relation applies whether the meaning of the noun \nis modified in a compositional way (e.g., _large house_) or an idiomatic way (_hot dogs_).\n\nAn `amod` dependent may have its own modifiers (e.g., _very large house_) but the dependent should not be a clause. If it is a clause, then `acl` should be used.",
+      "url": "https://universaldependencies.org/u/dep/amod.html"
+    },
+    "appos": {
+      "title": "appos",
+      "shortdef": "appositional modifier",
+      "values": [],
+      "definition": "An appositional modifier of a noun is a nominal immediately following\nthe first noun that serves to define, modify, name, or describe that noun. It includes\nparenthesized examples, as well as defining abbreviations in one of\nthese structures.",
+      "url": "https://universaldependencies.org/u/dep/appos.html"
+    },
+    "aux-pass": {
+      "title": "aux:pass",
+      "shortdef": "passive auxiliary",
+      "values": [],
+      "definition": "A passive auxiliary of a clause is a form of the [auxiliary verb](cs-pos/AUX) _být_ “to be”\nused to construct the periphrastic passive voice (in any tense or in the infinitive).",
+      "url": "https://universaldependencies.org/u/dep/aux-pass.html"
+    },
+    "aux_": {
+      "title": "aux",
+      "shortdef": "auxiliary",
+      "values": [],
+      "definition": "An `aux` (auxiliary) of a clause is a function word associated with a verbal predicate that\nexpresses categories such as tense, mood, aspect, voice or evidentiality. It is often a verb \n(which may have non-auxiliary uses as well) but many languages have nonverbal TAME markers and these\nare also treated as instances of `aux`.\n\n**New from v2:** Auxiliaries used to construct the passive [voice](https://universaldependencies.org/u/feat/Voice.html) are now also labeled `aux`,\nalthough we strongly encourage the use of the subtype `aux:pass` in languages that have a grammaticalized (periphrastic)\npassive.",
+      "url": "https://universaldependencies.org/u/dep/aux_.html"
+    },
+    "case": {
+      "title": "case",
+      "shortdef": "case marking",
+      "values": [],
+      "definition": "The `case` relation is used for any case-marking element which is treated as a separate syntactic word (including prepositions, postpositions, and clitic case markers). Case-marking elements are treated as dependents of the noun they attach to or introduce. (Thus, contrary to SD, UD abandons treating a preposition as a mediator between a modified word and its object.) The `case` relation aims at providing a more uniform analysis of nominal elements, prepositions and case in morphologically rich languages: a nominal in an oblique case will receive the same dependency structure as a nominal introduced by an adposition.",
+      "url": "https://universaldependencies.org/u/dep/case.html"
+    },
+    "cc-preconj": {
+      "title": "cc:preconj",
+      "shortdef": "preconjunct",
+      "values": [],
+      "definition": "A preconjunct is the relation between the head of coordination and the word that appears at the\nbeginning of the coordination (which could be seen as the first part of a multi-word coordinating\nconjunction). English examples include _<b>either</b> ... or_, _<b>neither</b> ... nor_,\n_<b>both</b> ... and_.",
+      "url": "https://universaldependencies.org/u/dep/cc-preconj.html"
+    },
+    "cc": {
+      "title": "cc",
+      "shortdef": "coordinating conjunction",
+      "values": [],
+      "definition": "A `cc` is the relation between a conjunct and\nan associated [coordinating conjunction](../pos/CCONJ).",
+      "url": "https://universaldependencies.org/u/dep/cc.html"
+    },
+    "ccomp": {
+      "title": "ccomp",
+      "shortdef": "clausal complement",
+      "values": [],
+      "definition": "A clausal complement of a verb or adjective is a dependent clause \nwhich is a core argument. That is, it functions like an object of the verb, or\nadjective.",
+      "url": "https://universaldependencies.org/u/dep/ccomp.html"
+    },
+    "clf": {
+      "title": "clf",
+      "shortdef": "classifier",
+      "values": [],
+      "definition": "A `clf` (classifier) is a word which accompanies a noun in certain grammatical contexts.\nThe most canonical use is numeral classifiers, where the word is used with a number for counting objects.\nA classifier generally reflects some kind of\nconceptual classification of nouns, based principally on features of their referents.\nEtymologically, classifiers are normally historically nouns, and the words may still also be used as independent nouns,\nbut in their classifier use they have scant semantics left.\nIn most cases, the most appropriate UPOS to give classifiers will still be NOUN, though you may wish to give the words a feature\nindicating their special status as a classifier. (There is at present no Universal feature for classifiers, but `NounType=Clf`\nmight be apt.)\nThe `clf` function is intended for languages which have highly grammaticalized systems of classifiers.\nThe greatest density of such languages is in Asia.\nAs well as core classifiers, there are often also other words, sometimes called \"massifiers\" that are used in counting with\nsimilar behavior to classifiers. These typically include words for containers (\"cup\", \"box\") and units (\"month\", \"inch\"),\nsuch as Chinese 袋 ‘bag’ in 一袋米 [one bag rice] ‘a bag of rice’.\nIn a classifier language, it is usually most appropriate to also analyze these words as classifiers.\nMost other languages also count things with units, however, for these languages, such as English, `clf` is not used and rather\nstandard noun phrase relations are still used (despite there also being incipient grammaticalization in many cases, including English).\nSee the examples for English at the end.",
+      "url": "https://universaldependencies.org/u/dep/clf.html"
+    },
+    "compound-lvc": {
+      "title": "compound:lvc",
+      "shortdef": "light verb construction",
+      "values": [],
+      "definition": "This subtype of `compound` covers light verbs.\nIn a  light-verb construction the verb does not have much semantic content.\nThe semantics of the construction are determined by the non-head word,\noften a noun or adjective.",
+      "url": "https://universaldependencies.org/u/dep/compound-lvc.html"
+    },
+    "compound-prt": {
+      "title": "compound:prt",
+      "shortdef": "phrasal verb particle",
+      "values": [],
+      "definition": "The phrasal verb particle relation identifies an idiomatic phrasal verb, and\nholds between the verb and its particle (tagged as `ADP`). It is a subtype of the\n`compound` relation.",
+      "url": "https://universaldependencies.org/u/dep/compound-prt.html"
+    },
+    "compound-redup": {
+      "title": "compound:redup",
+      "shortdef": "reduplicated compounds",
+      "values": [],
+      "definition": "This subtype of `compound` covers a range of reduplicated forms in Turkish.\nReduplication is a common process especially for [adverbs](tr-pos/ADV) and [adjectives](tr-pos/ADJ).\nExcept for m-reduplication (see below),\nthe head is the last word.\n\nThe reduplication typically involves two identical words,\nbut some morpho-phonological alternations (as in m-reduplication in example 3 below) are possible.",
+      "url": "https://universaldependencies.org/u/dep/compound-redup.html"
+    },
+    "compound-svc": {
+      "title": "compound:svc",
+      "shortdef": "serial verb compounds",
+      "values": [],
+      "definition": "The relation `compound:svc` is used for serial verb constructions. In this type of construction, several verbs are combined to describe the same action.",
+      "url": "https://universaldependencies.org/u/dep/compound-svc.html"
+    },
+    "compound": {
+      "title": "compound",
+      "shortdef": "compound",
+      "values": [],
+      "definition": "The `compound` relation is used to analyze compounds, that is, combinations of lexemes that morphosyntactically behave as single words. Commonly occurring cases are:\n\n- Nominal compounds written as separate words, for example English _<b>apple juice</b>_.\n- Particle verbs where the particle is realized as a separate word (which may alternate with affixed particles), for example Swedish _<b>byta ut</b>_ ('exchange'; cf. _<b>utbytt</b>_, 'exchanged'). The subtype `compound:prt` is commonly used in this case.\n- Serial verbs, for which the subtype `compound:svc` is commonly used, as in this Nupe example [(Tallerman 2014)](https://doi.org/10.4324/9780429243592):",
+      "url": "https://universaldependencies.org/u/dep/compound.html"
+    },
+    "conj": {
+      "title": "conj",
+      "shortdef": "conjunct",
+      "values": [],
+      "definition": "A conjunct is the relation between two elements connected by a\ncoordinating conjunction, such as _and, or,_ etc. Coordinate structures \nare in principle symmetrical, but the first conjunction is by convention \ntreated as the parent (or “technical head”) of all subsequent coordinated clauses \nvia the `conj` relation.",
+      "url": "https://universaldependencies.org/u/dep/conj.html"
+    },
+    "cop": {
+      "title": "cop",
+      "shortdef": "copula",
+      "values": [],
+      "definition": "A `cop` (copula) is the relation of a function word used to link a subject to a [nonverbal predicate](/u/overview/simple-syntax.html#nonverbal-clauses), including the expression of identity predication (e.g. sentences like \"Kim is the President\").\nIt is often a verb but nonverbal (pronominal) copulas are also frequent in the world's languages.\nVerbal copulas are tagged `AUX`, not `VERB`. Pronominal copulas are tagged `PRON` or `DET`.\n\nThe `cop` relation\nshould only be used for pure copulas that add at most TAME categories to the meaning of the predicate,\nwhich means that most languages have at most one copula, and only when the nonverbal predicate is treated\nas the head of the clause.",
+      "url": "https://universaldependencies.org/u/dep/cop.html"
+    },
+    "csubj-outer": {
+      "title": "csubj:outer",
+      "shortdef": "outer clause clausal subject",
+      "values": [],
+      "definition": "This relation specifies a clausal subject of a copular clause whose predicate is itself a clause, \nto signal that it is not the subject of the nested clause.\nSee discussion of [Predicate Clauses](https://universaldependencies.org/u/../overview/complex-syntax.html#predicate-clauses).",
+      "url": "https://universaldependencies.org/u/dep/csubj-outer.html"
+    },
+    "csubj-pass": {
+      "title": "csubj:pass",
+      "shortdef": "clausal passive subject",
+      "values": [],
+      "definition": "A clausal passive subject is a clausal syntactic subject of a passive clause.",
+      "url": "https://universaldependencies.org/u/dep/csubj-pass.html"
+    },
+    "csubj": {
+      "title": "csubj",
+      "shortdef": "clausal subject",
+      "values": [],
+      "definition": "A clausal subject is a clausal syntactic subject of a clause, i.e.,\nthe subject is itself a clause. The governor of this relation might\nnot always be a verb: when the verb is a copular verb, the root of the\nclause is the complement of the copular verb. The dependent is the main lexical verb or other \npredicate of the subject clause.",
+      "url": "https://universaldependencies.org/u/dep/csubj.html"
+    },
+    "dep": {
+      "title": "dep",
+      "shortdef": "unspecified dependency",
+      "values": [],
+      "definition": "A dependency can be labeled as `dep` when it is impossible to determine a more precise relation.\nThis may be because of a weird grammatical construction, or a limitation in conversion or parsing software.\nThe use of `dep` should be avoided as much as possible.",
+      "url": "https://universaldependencies.org/u/dep/dep.html"
+    },
+    "det-numgov": {
+      "title": "det:numgov",
+      "shortdef": "pronominal quantifier governing the case of the noun",
+      "values": [],
+      "definition": "Pronominal quantifiers in Slavic languages are labeled `det:numgov` instead of `det`\nbecause they normally do not agree with the quantified noun in case\n(unlike non-quantifying determiners).\n\nThe quantifier requires the counted noun to be in its genitive form.\nThe whole phrase (quantifier + noun) is treated as a singular neuter noun phrase\nand it can fill roles where nominative, accusative or vocative noun phrases are expected.\n\nTo increase parallelism across languages (and also across morphological cases within one language),\nthe quantifier is not annotated as the head of the nominal. However, the `det:numgov` label is used\nto preserve the information about case conditions.\n\nCzech:",
+      "url": "https://universaldependencies.org/u/dep/det-numgov.html"
+    },
+    "det-nummod": {
+      "title": "det:nummod",
+      "shortdef": "pronominal quantifier agreeing in case with the noun",
+      "values": [],
+      "definition": "Pronominal quantifiers in Slavic languages are labeled `det:nummod` or `det:numgov` instead of `det`\nbecause they normally do not agree with the quantified noun in case\n(unlike non-quantifying determiners).\nThey do agree only if the whole phrase (quantifier + noun) fills a role where\ngenitive, dative, locative or instrumental noun phrases are expected.\nIn these situations they are labeled `det:nummod`.\n\nCzech:",
+      "url": "https://universaldependencies.org/u/dep/det-nummod.html"
+    },
+    "det-poss": {
+      "title": "det:poss",
+      "shortdef": "possessive determiner",
+      "values": [],
+      "definition": "Whenever there is a possessive determiner, <code>det:poss</code> should be used instead of <code>det</code>. All possessive determiners have the feature <code>Possessive</code> defined as <code>Yes</code> and the only instances of the <code>det:poss</code> relation attested in the Italian Treebank appear with those elements.",
+      "url": "https://universaldependencies.org/u/dep/det-poss.html"
+    },
+    "det": {
+      "title": "det",
+      "shortdef": "determiner",
+      "values": [],
+      "definition": "The relation determiner (`det`) holds between a nominal head and its\n[determiner](https://universaldependencies.org/u/pos/DET.html). Most commonly, a word of POS `DET` will have the relation `det` and vice versa. The known exceptions at present are:\n\n* In some of the datasets, a possessive determiner like [en] _my_ is currently given the POS tag `DET` but the relation `nmod`, so that it is parallel with other possessive constructions. This is not yet completely parallel across languages; in some languages, it is much more clear than in English how possessive determiners relate to adjectives, and the `nmod` relation is out of question.",
+      "url": "https://universaldependencies.org/u/dep/det.html"
+    },
+    "discourse": {
+      "title": "discourse",
+      "shortdef": "discourse element",
+      "values": [],
+      "definition": "The `discourse` relation is used for discourse expressions and markers with grammatical properties\nthat distinguish them from expressions appearing in typical syntagmatic relations\n(like `advmod`, `obl`, `advcl`, `parataxis`, `vocative`, etc.).\nMost centrally this includes:\n\n* [interjections](https://universaldependencies.org/u/pos/INTJ.html): expressive words (_oh_, _Welcome_), feedback markers (_yes_, _uh-huh_), fillers (_um_)\n  * [particles](https://universaldependencies.org/u/pos/PART.html) that cannot be classified as adverbs, adpositions, etc. in the language.\n    Such particles may carry a range of pragmatic meanings, including:\n      - question particles (Kʼicheʼ _la_, Mandarin _ne_)\n      - vocative particles (Arabic _ya_, Coptic/Greek _ō_)\n  * list enumerators (e.g. _1._, _(a)_ marking an item in a sequence)\n  * emojis/emoticons with an extra-syntactic expressive function\n\n[^1]: Bullets, by contrast, are considered [punctuation](https://universaldependencies.org/u/pos/PUNCT.html) and attach as `punct`.\n\nThese discourse elements are attached to the head of the most relevant nearby unit, often a clause.",
+      "url": "https://universaldependencies.org/u/dep/discourse.html"
+    },
+    "dislocated": {
+      "title": "dislocated",
+      "shortdef": "dislocated elements",
+      "values": [],
+      "definition": "The `dislocated` relation is used for fronted or postposed elements\nthat do not fulfill the usual core grammatical relations of a\nsentence. These elements often appear to be in the periphery of the sentence, and may be separated off with a comma intonation.\n\nIt is used for fronted elements that introduce the topic of a sentence, as in the following Japanese and Greek examples. The dislocated element attaches to the head of the clause to which it belongs:",
+      "url": "https://universaldependencies.org/u/dep/dislocated.html"
+    },
+    "expl-impers": {
+      "title": "expl:impers",
+      "shortdef": "impersonal expletive",
+      "values": [],
+      "definition": "The relation <code>expl:impers</code> is a sub-class of `expl`, specific for the impersonal use of the reflexive clitic pronoun.\nWhile the default function of a reflexive pronoun is to signal that the subject applies a transitive action to itself (i.e., the\nreflexive pronoun is an object coreferential with the subject), the impersonal construction can be used with any verb, transitive\nor intransitive. The clitic is formally identical with a reflexive object but it does not fill the object slot in these constructions\nand if the verb is transitive, its real object still occurs in the clause and fills the slot. The reflexive clitic is not a subject\neither; in fact there is no subject at all, which is the defining property of impersonal constructions. If the verb must express\nsubject agreement, it will take a default form (this depends on the language, a typical example would be 3rd person singular).",
+      "url": "https://universaldependencies.org/u/dep/expl-impers.html"
+    },
+    "expl-pass": {
+      "title": "expl:pass",
+      "shortdef": "reflexive pronoun used in reflexive passive",
+      "values": [],
+      "definition": "Reflexive pronouns (see the feature `Reflex`) are used in various constructions in Slavic, Romance and Germanic languages,\nincluding so-called _reflexive passive,_ which in UD uses the relation subtype `expl:pass`.\n\nFor example, in Czech:",
+      "url": "https://universaldependencies.org/u/dep/expl-pass.html"
+    },
+    "expl-pv": {
+      "title": "expl:pv",
+      "shortdef": "reflexive clitic with an inherently reflexive verb",
+      "values": [],
+      "definition": "Reflexive pronouns (see the feature `Reflex`) usually replace objects of verbs.\nHowever, some verbs are inherently reflexive (also called pronominal verbs in some grammatical traditions),\ni.e. the verb always occurs with a reflexive prounoun, and the pronoun cannot be replaced\nby a non-reflexive pronoun.\n\nWith these verbs, the reflexive pronoun is attached as `expl:pv` instead of `obj`.\n\nFor example, in Czech:",
+      "url": "https://universaldependencies.org/u/dep/expl-pv.html"
+    },
+    "expl": {
+      "title": "expl",
+      "shortdef": "expletive",
+      "values": [],
+      "definition": "This relation captures expletive or pleonastic nominals. These are nominals that appear in an argument position of a predicate but which do not themselves satisfy any of the semantic roles of the predicate. The main predicate of the clause (the verb or predicate adjective or noun) is the governor. In English, this is the case for some uses of *it* and *there*: the existential *there*, and *it* when used in extraposition constructions.  (Note that both *it* and *there* also have non-expletive uses.)",
+      "url": "https://universaldependencies.org/u/dep/expl.html"
+    },
+    "fixed": {
+      "title": "fixed",
+      "shortdef": "fixed multiword expression",
+      "values": [],
+      "definition": "The `fixed` relation is used for certain fixed grammaticized expressions. Such expressions tend to behave like function words. For example, _<b>in spite of</b>_ is a fixed expression functioning as a preposition in English; _<b>bien que</b>_ ('although', lit. 'well that') functions as a subordinating conjunction in French; and _<b>vare sig</b>_ ('either', lit. 'be itself') functions as a (pre)conjunction in Swedish.\nThe scope of `fixed` MWEs corresponds roughly to the *fixed expressions* category of [Sag et al.](https://dr.ntu.edu.sg/bitstream/10356/79581/1/2002-cicling-mwe.pdf) and should not be used for multiword expressions that are morphosyntactically flexible.",
+      "url": "https://universaldependencies.org/u/dep/fixed.html"
+    },
+    "flat-foreign": {
+      "title": "flat:foreign",
+      "shortdef": "foreign words",
+      "values": [],
+      "definition": "Some treebanks use `flat:foreign` to label sequences of foreign words. These are given\na linear analysis: the head is the first token in the foreign phrase.\n\n`flat:foreign` does not apply to loanwords or to foreign [names](flat).\nIt applies to quoted foreign text incorporated in a sentence/discourse\nof the host language (unless we want to and know how to annotate the\ninternal structure according to the syntax of the foreign language).",
+      "url": "https://universaldependencies.org/u/dep/flat-foreign.html"
+    },
+    "flat-name": {
+      "title": "flat:name",
+      "shortdef": "names",
+      "values": [],
+      "definition": "The `flat:name` relation is a specialization of `flat` used for names.",
+      "url": "https://universaldependencies.org/u/dep/flat-name.html"
+    },
+    "flat": {
+      "title": "flat",
+      "shortdef": "flat expression",
+      "values": [],
+      "definition": "The `flat` relation is used to combine the elements of an expression where none of the immediate components can be identified as the sole head using standard substitution tests.\nThis includes both cases where more than one component passes the head test – as in the name _<b>John Smith</b>_, where either _John_ or _Smith_ can replace the whole in most contexts – and cases where no component does – as in _<b>San Francisco</b>_ (in English).\nNote also that the `flat` relation is appropriate in such cases only when no more specific relation applies.\nFor example, in coordination structures annotated with the `conj` relation, any of the conjuncts can usually replace the whole.",
+      "url": "https://universaldependencies.org/u/dep/flat.html"
+    },
+    "goeswith": {
+      "title": "goeswith",
+      "shortdef": "goes with",
+      "values": [],
+      "definition": "This relation links two or more parts of a word that are separated in text that is not well edited.\nThese parts should be written together as one word according to the orthographic rules of a given language.\nThe head is always the first part, the other parts are attached to it with the `goeswith` relation\n(for consistency, similarly as in `flat`, `fixed` and `conj`).\n\nThe first part of the word is given the part of speech that the word would have been given if written together,\nwhile the later parts of the word are given the POS `X`. Similarly, only the first part can have a lemma\nand morphological features. And while the annotation of morphological features is optional, if the treebank\ndoes have features, then `Typo``=Yes` must be used with the `goeswith` head.\n\nNote also that only the last word part may be annotated with `SpaceAfter=No`.",
+      "url": "https://universaldependencies.org/u/dep/goeswith.html"
+    },
+    "iobj": {
+      "title": "iobj",
+      "shortdef": "indirect object",
+      "values": [],
+      "definition": "| | WARNING |\n|-----------|--------|\n| ⚠️ | The traditional term \"indirect object\", associated with morphosyntactic encoding of certain types of arguments (especially datives/recipients) in a clause, has a wide range of interpretations across languages and linguistic frameworks. In UD, universal-level relations do not distinguish arguments and adjuncts; rather, the distinction is between [core arguments and oblique modifiers](/u/overview/syntax.html#core-arguments-vs-oblique-modifiers). `iobj` must only be used for core arguments, never for obliques, as described below. The naming of this relation may be changed in the next major revision of the UD guidelines. |\n\nIn UD, the indirect object of a verb is any nominal phrase that is a core\nargument of the verb but is not its subject or (direct) [object](obj).\nThe prototypical example is the recipient of ditransitive verbs of\nexchange:",
+      "url": "https://universaldependencies.org/u/dep/iobj.html"
+    },
+    "list": {
+      "title": "list",
+      "shortdef": "list",
+      "values": [],
+      "definition": "The `list` relation is used for chains of comparable items. In lists with more than two items, all\nitems of the list should modify the first one. If a list is something like a list of paragraphs\n(for example, describing items in a catalogue), then each item will be one or more sentences and\nno list relations appear, as we do not have relations between sentences.\nHowever, informal and web text often contains passages which are meant to be interpreted as lists\nbut are parsed as single sentences. For example, email signatures often contain these structures,\nin the form of contact information: the different contact information items are labeled as `list`.",
+      "url": "https://universaldependencies.org/u/dep/list.html"
+    },
+    "mark": {
+      "title": "mark",
+      "shortdef": "marker",
+      "values": [],
+      "definition": "A marker is the word marking a clause as subordinate to\nanother clause. For a [complement clause](ccomp), this is words like [en] _that_\nor _whether._ For an [adverbial clause](advcl), the marker is typically a\n[subordinating conjunction](../pos/SCONJ) like [en] _while_ or _although._ The marker is a dependent of the\nsubordinate clause head. In a [relative clause](https://universaldependencies.org/u/../overview/complex-syntax.html), it is a normally uninflected word, which simply introduces a relative clause, such as [he] _še_. (In this last use, one needs to distinguish between relative clause markers, which are `mark`, from relative pronouns such as [en] _who_ or _that_, which fill a regular verbal argument or modifier grammatical relation.)",
+      "url": "https://universaldependencies.org/u/dep/mark.html"
+    },
+    "nmod-poss": {
+      "title": "nmod:poss",
+      "shortdef": "possessive nominal modifier",
+      "values": [],
+      "definition": "`nmod:poss` is used for a possessive nominal modifier. In English, for example, it is marked with the genitive `case` clitic _'s_ or one of its variant forms.",
+      "url": "https://universaldependencies.org/u/dep/nmod-poss.html"
+    },
+    "nmod-tmod": {
+      "title": "nmod:tmod",
+      "shortdef": "temporal modifier",
+      "values": [],
+      "definition": "A temporal nominal modifier of another nominal is a subtype of the `nmod` relation:\nif the modifier is specifying a time, it is labeled as `tmod`.",
+      "url": "https://universaldependencies.org/u/dep/nmod-tmod.html"
+    },
+    "nmod": {
+      "title": "nmod",
+      "shortdef": "nominal modifier",
+      "values": [],
+      "definition": "The `nmod` relation is used for a nominal dependent of another nominal, except in cases where the dependent modifies a predication. (A nominal is any expression headed by a word tagged `NOUN`, `PRON` or `PROPN`, or some elliptical version of such an expression.)",
+      "url": "https://universaldependencies.org/u/dep/nmod.html"
+    },
+    "nsubj-outer": {
+      "title": "nsubj:outer",
+      "shortdef": "outer clause nominal subject",
+      "values": [],
+      "definition": "This relation specifies a nominal subject of a copular clause whose predicate is itself a clause, \nto signal that it is not the subject of the nested clause.\nSee discussion of [Predicate Clauses](https://universaldependencies.org/u/../overview/complex-syntax.html#predicate-clauses).",
+      "url": "https://universaldependencies.org/u/dep/nsubj-outer.html"
+    },
+    "nsubj-pass": {
+      "title": "nsubj:pass",
+      "shortdef": "passive nominal subject",
+      "values": [],
+      "definition": "A passive nominal subject is a noun phrase which is the syntactic\nsubject of a passive clause.",
+      "url": "https://universaldependencies.org/u/dep/nsubj-pass.html"
+    },
+    "nsubj": {
+      "title": "nsubj",
+      "shortdef": "nominal subject",
+      "values": [],
+      "definition": "A nominal subject (`nsubj`) is a nominal which is the syntactic subject and the proto-agent of a clause.\nThat is, it is in the position that passes typical grammatical test for subjecthood, and this argument is the more agentive,\nthe do-er, or the proto-agent of the clause. This nominal may be headed by a noun, \nor it may be a pronoun or relative pronoun or, in ellipsis contexts, other things such as an adjective.\n\n**New from v2:** The `nsubj` relation is also used for the nominal subject of a passive verb or verb group, even\nthough the subject is then not typically the proto-agent argument due to valency changing operations. For languages\nthat have a grammaticalized passive transformation, it is strongly recommended to use the subtype `nsubj:pass` in \nsuch cases. If the subject is of a copular clause whose predicate is itself a clause, `nsubj:outer` may be used.\n\nThe governor of the `nsubj` relation might not always be a verb: when\nthe verb is a copular verb, the root of the clause is the complement\nof the copular verb, which can be an adjective or noun, including a noun marked by a preposition,\nas in the examples below.",
+      "url": "https://universaldependencies.org/u/dep/nsubj.html"
+    },
+    "nummod-gov": {
+      "title": "nummod:gov",
+      "shortdef": "numeric modifier governing the case of the noun",
+      "values": [],
+      "definition": "`nummod:gov` differs from `nummod`\nin that the numeral requires the counted noun to be in its genitive form.\nThe whole phrase (numeral + noun) is treated as a singular neuter noun phrase\nand it can fill roles where nominative, accusative or vocative noun phrases are expected.\nThis construction occurs in many Slavic languages.\n\nTo increase parallelism across languages (and also across morphological cases within one language),\nthe numeral is not annotated as the head of the nominal. However, the `nummod:gov` label is used\nto preserve the information about case conditions.\n\nCzech:",
+      "url": "https://universaldependencies.org/u/dep/nummod-gov.html"
+    },
+    "nummod": {
+      "title": "nummod",
+      "shortdef": "numeric modifier",
+      "values": [],
+      "definition": "A numeric modifier of a noun is any [number](https://universaldependencies.org/u/pos/NUM.html) phrase\nthat serves to modify the meaning of the noun with a quantity.",
+      "url": "https://universaldependencies.org/u/dep/nummod.html"
+    },
+    "obj": {
+      "title": "obj",
+      "shortdef": "object",
+      "values": [],
+      "definition": "The object of a verb is the second most core argument of a verb after the subject.\nTypically, it is the noun phrase that denotes the entity acted upon or which undergoes a change of state or motion (the proto-patient).",
+      "url": "https://universaldependencies.org/u/dep/obj.html"
+    },
+    "obl-agent": {
+      "title": "obl:agent",
+      "shortdef": "oblique agent in passive construction",
+      "values": [],
+      "definition": "The relation `obl:agent` is used for agents of passive verbs. It is a subtype of `obl`, which covers all oblique nominals.\n`obl:agent` is a [semi-mandatory subtype](/u/dep/), i.e. it should be used if the language has passives with oblique agents.\n\nIn English, the agent is marked by the preposition *by*:",
+      "url": "https://universaldependencies.org/u/dep/obl-agent.html"
+    },
+    "obl-arg": {
+      "title": "obl:arg",
+      "shortdef": "oblique argument",
+      "values": [],
+      "definition": "The relation `obl:arg` is used for oblique arguments and distinguishes them from\nadjuncts, which use the plain `obl` relation. It is thus possible to preserve\nthe notion of _object_ as it is defined in the traditional grammar of some\nlanguages, where it essentially follows the distinction between arguments and\nadjuncts (which is otherwise not reflected in the main UD relation types — see the\ndiscussion [here](https://universaldependencies.org/u/../../u/overview/syntax.html#avoiding-an-argumentadjunct-distinction)).\nA Czech example:",
+      "url": "https://universaldependencies.org/u/dep/obl-arg.html"
+    },
+    "obl-lmod": {
+      "title": "obl:lmod",
+      "shortdef": "locative modifier",
+      "values": [],
+      "definition": "A locative modifier is a subtype of the `obl` relation: if the modifier is specifying a location, it is labeled as `lmod`.\n\nDanish: Drive the road you are told.",
+      "url": "https://universaldependencies.org/u/dep/obl-lmod.html"
+    },
+    "obl-tmod": {
+      "title": "obl:tmod",
+      "shortdef": "temporal modifier",
+      "values": [],
+      "definition": "A temporal modifier is a subtype of the `obl` relation: if the modifier is specifying a time, it is labeled as `tmod`.\n\n**⚠️ Beginning with the version 2.15 release, most English corpora use the new `obl:unmarked` relation instead.\nSo the examples below do not reflect current practice for English. ⚠️**",
+      "url": "https://universaldependencies.org/u/dep/obl-tmod.html"
+    },
+    "obl": {
+      "title": "obl",
+      "shortdef": "oblique nominal",
+      "values": [],
+      "definition": "The `obl` relation is used for a nominal dependent of a verbal, adjectival or adverbial expression or a nominal predication, with the nominal dependent functioning as a non-core (oblique) argument or modifier. (A nominal is any expression headed by a word tagged `NOUN`, `PRON` or `PROPN`, or some elliptical version of such an expression.)",
+      "url": "https://universaldependencies.org/u/dep/obl.html"
+    },
+    "orphan": {
+      "title": "orphan",
+      "shortdef": "orphan",
+      "values": [],
+      "definition": "The 'orphan' relation is used in cases of head [ellipsis](http://universaldependencies.org/u/overview/specific-syntax.html#ellipsis) where simple promotion would result in an unnatural \nand misleading dependency relation. The typical case is predicate ellipsis where one of the core arguments\nhas to be promoted to clausal head.",
+      "url": "https://universaldependencies.org/u/dep/orphan.html"
+    },
+    "parataxis": {
+      "title": "parataxis",
+      "shortdef": "parataxis",
+      "values": [],
+      "definition": "The parataxis relation (from Greek for \"place side by side\") is a\nrelation between a word (often the main predicate of a sentence) and other\nelements, such as a sentential parenthetical or a clause after a “:” or\na “;”, placed side by side without any explicit\ncoordination, subordination, or argument relation with the head word. Parataxis is a discourse-like equivalent of coordination, and so usually obeys an iconic ordering. Hence it is normal for the first part of a sentence to be the head and the second part to be the parataxis dependent, regardless of the headedness properties of the language.  But things do get more complicated, such as cases of parentheticals, which appear medially.",
+      "url": "https://universaldependencies.org/u/dep/parataxis.html"
+    },
+    "punct": {
+      "title": "punct",
+      "shortdef": "punctuation",
+      "values": [],
+      "definition": "This is used for any piece of [punctuation](/u/pos/PUNCT.html) in a clause, if punctuation\nis being retained in the typed dependencies. Note that symbols tagged [SYM](/u/pos/SYM.html)\nare not punctuation and cannot be attached via the `punct` relation.",
+      "url": "https://universaldependencies.org/u/dep/punct.html"
+    },
+    "reparandum": {
+      "title": "reparandum",
+      "shortdef": "overridden disfluency",
+      "values": [],
+      "definition": "We use `reparandum` to indicate disfluencies overridden in a speech\nrepair. The disfluency is the dependent of the repair.",
+      "url": "https://universaldependencies.org/u/dep/reparandum.html"
+    },
+    "root": {
+      "title": "root",
+      "shortdef": "root",
+      "values": [],
+      "definition": "The `root` grammatical relation points to the root of the sentence. A fake node `ROOT` is used as the governor. The `ROOT` node is indexed with 0, since the indexing of real words in the sentence starts at 1. (The `ROOT` node is not represented\nexplicitly in CoNLL-U.)",
+      "url": "https://universaldependencies.org/u/dep/root.html"
+    },
+    "vocative": {
+      "title": "vocative",
+      "shortdef": "vocative",
+      "values": [],
+      "definition": "The *vocative* relation is used to mark a dialogue participant addressed in a text (common in conversations, dialogue, emails, newsgroup postings, etc.). The relation links the addressee's name to its host sentence. A vocative commonly co-occurs with a null subject, as in the first example below. If the nominal is clearly vocative in intent, the preference is to use the vocative relation.",
+      "url": "https://universaldependencies.org/u/dep/vocative.html"
+    },
+    "xcomp": {
+      "title": "xcomp",
+      "shortdef": "open clausal complement",
+      "values": [],
+      "definition": "An open clausal complement (`xcomp`) of a verb or an adjective is (i) a core argument of the verb, (ii) which is without its own subject and (iii) for which the \nreference of the subject is necessarily determined by an argument\nexternal to the `xcomp`. The third requirement is often referred to as *obligatory control*.\nAn `xcomp` can also be described as a predicative complement. The subject of the `xcomp` is normally, but not always, controlled by the object of the next higher\nclause, if there is one, or else by the subject of the next higher\nclause.\nThese clauses tend to be non-finite in many languages,\nbut they can be finite as well. The name `xcomp` is\nborrowed from Lexical-Functional Grammar (see Joan Bresnan, 2001, _Lexical-Functional Syntax_, chapter on “Predication Relations”).",
+      "url": "https://universaldependencies.org/u/dep/xcomp.html"
+    }
+  }
+}

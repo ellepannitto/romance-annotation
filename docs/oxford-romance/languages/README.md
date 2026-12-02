@@ -1,0 +1,22 @@
+# Language-by-Language Structural Overviews (Part III, 12 Chapters)
+
+[← Oxford Guide Overview](/oxford-romance/) · [Foundations & Typology](/oxford-romance/foundations) · [Comparative Phenomena](/oxford-romance/phenomena/)
+
+Structured summaries of all **12 chapters from Part III** (*Individual Structural Overviews*) in `oxford-romance/`, ordered geographically from East to West (Balkan Romance → Italo-Romance & Sardinian → Gallo-Romance → Ibero-Romance), cross-linked to our **14 curated UD v2.19 varieties**.
+
+## Index of the 12 Language & Area Profiles
+
+| Ch. | Language / Dialect Area | Author(s) | Linked UD Varieties | Key Morphosyntactic Highlights |
+|---:|---|---|---|---|
+| **8** | [**Romanian, Istro-Romanian, Megleno-Romanian, and Aromanian**](/oxford-romance/languages/08-romanian) | Martin Maiden | [`ro`](/languages/ro/) | Enclitic definite article, nominal case inflection (Nom-Acc / Gen-Dat + Voc), alternating (*ambigeneric*) gender, `pe`-DOM + clitic doubling, Balkan infinitive retreat / `să` subjunctive |
+| **13** | [**The dialects of northern Italy**](/oxford-romance/languages/13-northern-italian) | Paola Benincà, Mair Parry, Diego Pescarini | [`lij`](/languages/lij/) | Obligatory subject clitics (Poletto's classes), interrogative inversion, postverbal/discontinuous negation (Jespersen stages), *wh*-in-situ & doubly-filled Comp |
+| **14** | [**Italian, Tuscan, and Corsican**](/oxford-romance/languages/14-italian-tuscan-corsican) | Adam Ledgeway | [`it`](/languages/it/) | `essere`/`avere` auxiliary selection & participial agreement, passive/impersonal `si`, `ne`/`ci` clitics, Tuscan 3-way deixis & subject clitics, Corsican DOM |
+| **15** | [**The dialects of central Italy**](/oxford-romance/languages/15-central-italian) | Michele Loporcaro, Tania Paciaroni | — | Mass neuter (count vs. mass opposition), metaphony & final `-o`/`-u` contrast, person-driven/mixed auxiliary selection, enclitic possessives on kinship nouns |
+| **16** | [**The dialects of southern Italy**](/oxford-romance/languages/16-southern-italian) | Adam Ledgeway | [`scn`](/languages/scn/) | Dual complementizer systems (`ca` vs. `che`/`chi`/`mu`/`mi`/`cu`), infinitive retreat in the extreme South, `a`-DOM, person-split auxiliaries, enclitic possessives, synthetic preterite dominance in Sicilian |
+| **17** | [**Sardinian**](/oxford-romance/languages/17-sardinian) | Guido Mensching, Eva-Maria Remberger | [`sc`](/languages/sc/) | `IPSE`-derived definite articles (`su`/`sa`), sigmatic plural (`-s`), `HABERE`-future (`appo a`), `a`-DOM, focus fronting (verb-final order), inflected infinitive |
+| **18** | [**French and northern Gallo-Romance**](/oxford-romance/languages/18-french) | John Charles Smith | [`fr`](/languages/fr/), [`fro`](/languages/fro/), [`frm`](/languages/frm/) | Obligatory overt subjects (non-pro-drop) & expletives, Old French two-case declension, bipartite negation `ne … pas` → `pas`, aoristic drift of compound past, clefts |
+| **19** | [**Southern Gallo-Romance (Occitan)**](/oxford-romance/languages/19-occitan) | Michèle Oliviéri, Patrick Sauzet | [`oc`](/languages/oc/), [`pro`](/languages/pro/) | Null subjects (with northern isogloss), Gascon enunciative particles (`que`, `e`, `be`), medieval two-case system, periphrastic preterite (`anar` + inf.) |
+| **20** | [**Francoprovençal**](/oxford-romance/languages/20-francoprovencal) | Andres Kristol | — | Transitional position between *oïl* and *oc*, partial subject-clitic systems (person asymmetries), partitive articles, postverbal negation |
+| **21** | [**Catalan**](/oxford-romance/languages/21-catalan) | Alex Alsina | [`ca`](/languages/ca/) | Periphrastic preterite (`anar` + inf.), productive `en`/`hi` clitics, `ser`/`estar` contrast, personal articles (`en`/`na`), restricted DOM, `iobj` vs. `obl:arg` |
+| **22** | [**Spanish, Astur-Leonese, Navarro-Aragonese, Judaeo-Spanish**](/oxford-romance/languages/22-spanish-ibero) | Donald N. Tuten, Enrique Pato, Ora R. Schwarzwald | [`es`](/languages/es/) | Systematic `a`-DOM, `ser`/`estar`, single perfect auxiliary `haber`, dative clitic doubling, *leísmo*/*laísmo*/*loísmo*, Asturian mass neuter, 3-way demonstratives |
+| **23** | [**Galician and Portuguese**](/oxford-romance/languages/23-galician-portuguese) | Francisco Dubert, Charlotte Galves | [`gl`](/languages/gl/), [`pt`](/languages/pt/) | Inflected (personal) infinitive, future subjunctive, European enclisis/mesoclisis vs. Brazilian proclisis, `ter` auxiliary, Galician solidarity dative, null objects |

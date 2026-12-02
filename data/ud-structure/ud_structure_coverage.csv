@@ -1,0 +1,17 @@
+ud_group,ud_section,ud_url,slug,covered_count,ca,es,fr,gl,it,pt,ro,lij,oc,sc,scn,fro,frm,pro
+Basic principles,1.1. Tokenization and word segmentation,https://universaldependencies.org/u/overview/tokenization.html,01-tokenization,14,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+Basic principles,1.2. Morphology,https://universaldependencies.org/u/overview/morphology.html,02-morphology,14,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+Basic principles,1.3. Syntax,https://universaldependencies.org/u/overview/syntax.html,03-syntax,14,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+Basic principles,1.4. Enhanced dependencies,https://universaldependencies.org/u/overview/enhanced-syntax.html,04-enhanced-dependencies,1,NO,NO,NO,NO,NO,YES,NO,NO,NO,NO,NO,NO,NO,NO
+Basic principles,1.5. Typos and other errors in underlying text,https://universaldependencies.org/u/overview/typos.html,05-typos,5,NO,YES,YES,NO,YES,YES,NO,YES,NO,NO,NO,NO,NO,NO
+Annotation guidelines,2.1. Nominals,https://universaldependencies.org/u/overview/nominal-syntax.html,06-nominals,10,YES,YES,YES,NO,YES,YES,YES,YES,NO,NO,YES,YES,YES,NO
+Annotation guidelines,2.2. Simple clauses,https://universaldependencies.org/u/overview/simple-syntax.html,07-simple-clauses,13,YES,YES,YES,NO,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+Annotation guidelines,2.3. Complex clauses,https://universaldependencies.org/u/overview/complex-syntax.html,08-complex-clauses,12,YES,YES,YES,NO,YES,YES,YES,YES,YES,NO,YES,YES,YES,YES
+Annotation guidelines,2.4. Comparative constructions,https://universaldependencies.org/u/overview/comparatives.html,09-comparatives,6,YES,YES,YES,NO,YES,YES,NO,YES,NO,NO,NO,NO,NO,NO
+Annotation guidelines,2.5. Other constructions,https://universaldependencies.org/u/overview/specific-syntax.html,10-other-constructions,9,NO,YES,YES,NO,YES,YES,YES,YES,YES,NO,NO,YES,NO,YES
+"Documentation of tags, features and relations",3.1. POS tags,https://universaldependencies.org/u/pos/index.html,11-pos-tags,14,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+"Documentation of tags, features and relations",3.2. Features,https://universaldependencies.org/u/feat/index.html,12-features,14,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+"Documentation of tags, features and relations",3.3. Layered features,https://universaldependencies.org/u/overview/feat-layers.html,13-layered-features,4,YES,YES,YES,NO,NO,NO,YES,NO,NO,NO,NO,NO,NO,NO
+"Documentation of tags, features and relations",3.4. Syntactic relations,https://universaldependencies.org/u/dep/index.html,14-syntactic-relations,13,YES,YES,YES,NO,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+"Documentation of tags, features and relations",3.5. MISC attributes,https://universaldependencies.org/misc.html,15-misc-attributes,6,YES,YES,YES,NO,YES,YES,NO,YES,NO,NO,NO,NO,NO,NO
+"Documentation of tags, features and relations",3.6. Foreign expressions and code-switching,https://universaldependencies.org/foreign.html,16-foreign-expressions,6,YES,YES,YES,YES,YES,YES,NO,NO,NO,NO,NO,NO,NO,NO

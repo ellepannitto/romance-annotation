@@ -1,0 +1,3 @@
+item,notes,UD,ca,es,fr,gl,it,pt,ro,lij,oc,sc,scn,fro,frm,pro
+Syntactic trees for comparative clauses,,Standard as `advcl` / `obl` under comparative adj/adv,Undocumented,Undocumented,"Detailed in `specific-syntax.md` (`advcl`/`obl`, links UD general)",Undocumented,Dedicated `dep/advcl-cmp.md` (`advcl:cmp` subtype),Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented
+Morphological `Degree` feature,,`Degree=Pos|Cmp|Sup|Abs`,"`Pos`, `Cmp`, `Abs` (in `index.md`)","`feat/Degree.md` (`Cmp`, `Abs`)",Undocumented,Undocumented,"`feat/Degree.md` (`Abs`, `Cmp`)",`feat/Degree.md`,Undocumented,`feat/Degree.md` (new in v2.19),Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented

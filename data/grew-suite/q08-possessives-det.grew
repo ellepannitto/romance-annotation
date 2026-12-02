@@ -1,0 +1,14 @@
+// 08. Possessives (`Poss=Yes`, `det:poss`, `det:predet`, multiple `det`)
+// Compares possessive tagging (`DET` vs. `PRON` vs. `ADJ`), Italian/Sicilian `det:poss` & `det:predet` subtypes, and co-occurring multiple `det` dependents on the same noun.
+
+// `Poss=Yes` (all) (cluster by X.upos)
+pattern { X [Poss=Yes] }
+
+// `det:poss` (cluster by D.upos)
+pattern { N -[det:poss]-> D }
+
+// `det:predet` (cluster by D.lemma)
+pattern { N -[det:predet]-> D }
+
+// Multiple `det` on same noun (cluster by D1.lemma)
+pattern { N -[det]-> D1; N -[det]-> D2; D1 < D2 }

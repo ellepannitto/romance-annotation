@@ -1,0 +1,5 @@
+item,notes,UD,ca,es,fr,gl,it,pt,ro,lij,oc,sc,scn,fro,frm,pro
+`Typo=Yes` feature page,,`Typo=Yes` + optional `CorrectForm` in `MISC`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`,No dedicated `feat/Typo.md`
+`goeswith` documented,,Erroneously split word tokens,-,-,Yes (`dep/goeswith.md`),-,Yes (`dep/goeswith.md`),Yes (`dep/goeswith.md`),-,-,-,-,-,-,-,-
+`reparandum` & spoken repairs,,`reparandum` for speech disfluencies,-,`reparandum`,`reparandum` + `conj:reform` + `discourse:filler`,-,`conj:reform` + `parataxis:restart` + `discourse:filler` (new in v2.19),`reparandum`,-,-,-,-,-,-,-,-
+Register / non-standard `Style` feature,,Language-specific extension,-,-,-,-,-,-,-,Dedicated `feat/Style.md` (new in v2.19),-,-,-,-,-,-

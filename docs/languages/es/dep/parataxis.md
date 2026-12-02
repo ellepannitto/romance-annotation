@@ -1,0 +1,18 @@
+# `parataxis` — parataxis
+
+*Spanish (`es`) · Dependency Relations*
+
+
+This document is a stub for the language-specific documentation
+for `parataxis`.
+
+```sdparse
+Ya sé lo que llevaré a la fiesta: fruta y vino . \n I already know what I will bring to the party : fruit and wine .
+parataxis(llevaré, fruta)
+```
+
+```sdparse
+Se le echa ... vinagre ¿ sabes ? \n You add ... vinegar , you know ?
+parataxis(echa, sabes)
+```
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:39:09 CET -->

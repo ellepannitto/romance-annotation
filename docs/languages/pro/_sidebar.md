@@ -1,0 +1,10 @@
+- [← Back to Home](/)
+- [All Languages](/languages/)
+- **Old Occitan (`pro`)**
+  - [Overview](/languages/pro/)
+  - [Treebank Statistics](/comparisons/)
+- **Dependencies (3)**
+  - [Dependencies Index](/languages/pro/dep/)
+  - [`acl:relcl`](/languages/pro/dep/acl-relcl)
+  - [`aux:pass`](/languages/pro/dep/aux-pass)
+  - [`discourse:enunc`](/languages/pro/dep/discourse-enunc)

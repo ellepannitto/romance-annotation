@@ -1,0 +1,14 @@
+// 14. Subordination: `xcomp` vs. `advcl`, `advcl:pred`, and `acl:inf`
+// Compares `xcomp` vs. `advcl` frequencies and dependent UPOS distributions (plus `advcl:pred` and `acl:inf`) to spot cross-treebank divergence in control infinitives and secondary predicates.
+
+// `xcomp` (cluster by X.upos)
+pattern { V -[xcomp]-> X }
+
+// `advcl` (cluster by X.upos)
+pattern { V -[advcl]-> X }
+
+// `advcl:pred` (cluster by X.upos)
+pattern { V -[advcl:pred]-> X }
+
+// `acl:inf` (cluster by V.upos)
+pattern { N -[acl:inf]-> V }

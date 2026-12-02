@@ -1,0 +1,12 @@
+# `ccomp` — clausal complement
+
+*Spanish (`es`) · Dependency Relations*
+
+
+A clausal complement of a verb or adjective is a dependent clause with an internal subject (perhaps implicit) which functions like an object of the verb, or adjective.
+
+```sdparse
+Explícame que estás haciendo . \n Explain me what you are doing .
+ccomp(Explícame, haciendo)
+```
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:26 CET -->

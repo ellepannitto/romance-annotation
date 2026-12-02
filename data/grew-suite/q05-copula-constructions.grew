@@ -1,0 +1,5 @@
+// 05. Copula constructions (`cop` lemma inventory)
+// Extracts every `cop` relation and clusters by copula lemma to verify single-copula (`ESSE`) vs. dual-copula (`ESSE` + `STARE`) languages and spot any semi-copula leakage.
+
+// All `cop` edges (cluster by C.lemma)
+pattern { P -[cop]-> C }

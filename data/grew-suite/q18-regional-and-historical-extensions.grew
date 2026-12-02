@@ -1,0 +1,26 @@
+// 18. Regional, historical & morphological extensions (`case:det`, `cc:nc`, `discourse:enunc`, `obl:pmod`, `Aspect`, `Voice`, `Polite`)
+// Verifies Old/Middle French contraction composites (`case:det`, `cc:nc`, `obj:advneg`, `nsubj:obj`), Occitan/Old Occitan `discourse:enunc`, Romanian `obl:pmod`, and uneven verbal/address features (`Aspect`, `Voice`, `Polite`).
+
+// `case:det` (cluster by Y.upos)
+pattern { X -[case:det]-> Y }
+
+// `cc:nc` (cluster by Y.lemma)
+pattern { X -[cc:nc]-> Y }
+
+// `obj:advneg` (cluster by Y.form)
+pattern { X -[obj:advneg]-> Y }
+
+// `discourse:enunc` (cluster by Y.lemma)
+pattern { X -[discourse:enunc]-> Y }
+
+// `obl:pmod` (cluster by Y.upos)
+pattern { X -[obl:pmod]-> Y }
+
+// `Aspect` feature (cluster by X.Aspect)
+pattern { X [Aspect] }
+
+// `Voice` feature (cluster by X.Voice)
+pattern { X [Voice] }
+
+// `Polite` feature (cluster by X.Polite)
+pattern { X [Polite] }

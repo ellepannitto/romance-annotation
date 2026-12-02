@@ -1,0 +1,23 @@
+# `aux:pass` — passive auxiliary
+
+*Portuguese (`pt`) · Dependency Relations*
+
+
+A passive auxiliary of a clause is a non-main verb of the clause which
+contains the passive information.
+
+```sdparse
+algo precisa ser feito
+aux:pass(feito, ser)
+```
+
+```sdparse
+o Exército é chamado para ajudar
+aux:pass(chamado, é)
+```
+
+```sdparse
+é chegado o momento
+aux:pass(chegado, é)
+```
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:23 CET -->

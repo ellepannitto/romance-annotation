@@ -1,0 +1,7 @@
+- [← Back to Home](/)
+- [All Languages](/languages/)
+- **Sardinian (`sc`)**
+  - [Overview](/languages/sc/)
+- **Features (1)**
+  - [Features Index](/languages/sc/feat/)
+  - [`Clitic`](/languages/sc/feat/Clitic)

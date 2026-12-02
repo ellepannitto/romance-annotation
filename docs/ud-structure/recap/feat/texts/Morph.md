@@ -1,0 +1,41 @@
+<!-- Editable language-specific texts for `feat/Morph` -->
+<!-- Add inline team notes on their own line using: @NoteYourName: comment -->
+
+## Old French (`fro`)
+
+*Shortdef: verbal morphology of other parts of speech* · [Open original page](/languages/fro/feat/Morph)
+
+<table class="typeindex" border="1">
+<tr>
+  <td style="background-color:cornflowerblue;color:white"><strong>Values:</strong> </td>
+  <td><a href="#VFin">VFin</a></td>
+  <td><a href="#VInf">VInf</a></td>
+  <td><a href="#VPar">VPar</a></td>
+</tr>
+</table>
+
+Normally, verbal forms (finite verbs, infinitives, and participles) are distinguished
+using the [`VerbForm`](https://universaldependencies.org/u/feat/VerbForm.html) feature. This feature is used with verbs and auxiliary verbs
+(all three forms), and also with nouns (infinitives and participles) and with adjectives
+(participles only). However, other part-of-speech categories occasionally are derived
+from verbal forms and retain their verbal morphological form (although frozen). These
+have the form marked in the `Morph` feature.
+
+**<a name="VFin">`VFin`</a>: finite verb**
+
+**Examples**
+
+* _Tut fol pur quei t' <b>esrages</b>_ ([`NOUN`](https://universaldependencies.org/languages/fro/pos/NOUN))
+
+**<a name="VInf">`VInf`</a>: infinitive**
+
+**Examples**
+
+* _Icest lieu seintefied fud li bers Helchana <b>ácustumiers</b> á visiter pur Deu depreier oblatiuns faire é sacrifier..._ ([`ADJ`](https://universaldependencies.org/languages/fro/pos/ADJ))
+
+**<a name="VPar">`VPar`</a>: participle**
+
+**Examples**
+
+* _Sovent vienent a parlement Et a celé et <b>voiant</b> gent_ ([`ADP`](https://universaldependencies.org/languages/fro/pos/ADP))
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:48 CET -->

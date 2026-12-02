@@ -1,0 +1,20 @@
+/* ============================================================================
+ * Collaborator @NoteAuthor Color Map
+ *
+ * Edit your hex colors below to customize how `@Note<YourName>: ...` renders
+ * across the entire website:
+ *   --note-accent : badge background & left bar
+ *   --note-border : outer box border
+ *   --note-bg     : box background fill
+ *   --note-text   : comment text color
+ *
+ * To add a new collaborator, add a line using `.note-<lowercase-name>`.
+ * ============================================================================ */
+
+.note-ludovica { --note-accent: #7c3aed; --note-border: #c4b5fd; --note-bg: #f5f3ff; --note-text: #3b0764; }
+.note-sylvain  { --note-accent: #2563eb; --note-border: #93c5fd; --note-bg: #eff6ff; --note-text: #1e3a8a; }
+.note-bruno    { --note-accent: #059669; --note-border: #6ee7b7; --note-bg: #ecfdf5; --note-text: #064e3b; }
+.note-natasha  { --note-accent: #db2777; --note-border: #f9a8d4; --note-bg: #fdf2f8; --note-text: #831843; }
+.note-madalina { --note-accent: #d97706; --note-border: #fcd34d; --note-bg: #fffbeb; --note-text: #78350f; }
+.note-santiago { --note-accent: #0d9488; --note-border: #5eead4; --note-bg: #f0fdfa; --note-text: #134e4a; }
+.note-antoni   { --note-accent: #dc2626; --note-border: #fca5a5; --note-bg: #fef2f2; --note-text: #7f1d1d; }

@@ -1,0 +1,22 @@
+# `Definite` — definiteness or state
+
+*Portuguese (`pt`) · Morphological Features*
+
+
+Definiteness is typically a feature of nouns, adjectives and
+articles. Its value distinguishes whether we are talking about
+something known and concrete, or something general or unknown. In Portuguese, this feature applies only to determiners.
+It can be marked on definite and indefinite [articles](pt-pos/DET).
+
+### <a name="Ind">`Ind`</a>: indefinite
+
+#### Examples
+
+*  _<b>um</b> cachorro_
+
+### <a name="Def">`Def`</a>: definite
+
+#### Examples
+
+*  _<b>o</b> cachorro_
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:38 CET -->

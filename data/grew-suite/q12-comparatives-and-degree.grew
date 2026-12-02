@@ -1,0 +1,14 @@
+// 12. Comparative constructions (`advcl:cmp` & `Degree=Cmp|Sup|Abs`)
+// Verifies syntactic `advcl:cmp` usage (documented only in Italian) alongside morphological `Degree=Cmp`, `Degree=Abs`, and `Degree=Sup` across all 51 treebanks.
+
+// `advcl:cmp` (cluster by X.upos)
+pattern { X -[advcl:cmp]-> Y }
+
+// `Degree=Cmp` (cluster by X.upos)
+pattern { X [Degree=Cmp] }
+
+// `Degree=Abs` (cluster by X.upos)
+pattern { X [Degree=Abs] }
+
+// `Degree=Sup` (cluster by X.upos)
+pattern { X [Degree=Sup] }

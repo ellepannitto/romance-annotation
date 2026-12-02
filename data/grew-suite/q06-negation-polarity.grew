@@ -1,0 +1,20 @@
+// 06. Negation (`Polarity=Neg`, `PronType=Neg`, `advmod:neg`, French `ne`)
+// Audits sentence negation features and relations: `Polarity=Neg` UPOS distribution, Romanian's rule withholding `Polarity=Neg` from `PRON`/`DET`, Italian's `advmod:neg`, and French's `ne` (`PART` in `ParTUT` vs. `ADV` elsewhere).
+
+// `Polarity=Neg` (all) (cluster by X.upos)
+pattern { X [Polarity=Neg] }
+
+// `Polarity=Neg` on `PRON`/`DET` (cluster by X.lemma)
+pattern { X [Polarity=Neg, upos=PRON|DET] }
+
+// `PronType=Neg` (cluster by X.upos)
+pattern { X [PronType=Neg] }
+
+// `advmod:neg` (cluster by X.lemma)
+pattern { V -[advmod:neg]-> X }
+
+// `ne` as `PART` (cluster by X.form)
+pattern { X [lemma="ne", upos=PART] }
+
+// `ne` as `ADV` (cluster by X.form)
+pattern { X [lemma="ne", upos=ADV] }

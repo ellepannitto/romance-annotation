@@ -1,0 +1,23 @@
+// 09. Layered features (`[psor]`, `[lex]`, `[cxtx]`, `[denom]`)
+// Checks actual treebank usage of possessor feature layers (`Number[psor]`, `Gender[psor]`, `Person[psor]`) and French SUD-derived lexical/contextual agreement layers (`Gender[lex]`, `Number[lex]`, `Gender[cxtx]`, `Number[cxtx]`).
+
+// `Number[psor]` (cluster by X.upos)
+pattern { X [Number[psor]] }
+
+// `Gender[psor]` (cluster by X.upos)
+pattern { X [Gender[psor]] }
+
+// `Person[psor]` (cluster by X.upos)
+pattern { X [Person[psor]] }
+
+// `Gender[lex]` (cluster by X.upos)
+pattern { X [Gender[lex]] }
+
+// `Number[lex]` (cluster by X.upos)
+pattern { X [Number[lex]] }
+
+// `Gender[cxtx]` (cluster by X.upos)
+pattern { X [Gender[cxtx]] }
+
+// `Number[cxtx]` (cluster by X.upos)
+pattern { X [Number[cxtx]] }

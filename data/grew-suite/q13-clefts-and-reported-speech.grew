@@ -1,0 +1,11 @@
+// 13. Cleft sentences & reported speech (`advcl:cleft`, `ccomp:reported` vs. `ccomp:speech`)
+// Measures French `advcl:cleft` and compares the synonymous reported-speech subtype collision (`ccomp:reported` in Italian/Sicilian vs. `ccomp:speech` in Portuguese).
+
+// `advcl:cleft` (cluster by Y.upos)
+pattern { X -[advcl:cleft]-> Y }
+
+// `ccomp:reported` (cluster by X.lemma)
+pattern { X -[ccomp:reported]-> Y }
+
+// `ccomp:speech` (cluster by X.lemma)
+pattern { X -[ccomp:speech]-> Y }

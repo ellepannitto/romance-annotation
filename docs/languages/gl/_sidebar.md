@@ -1,0 +1,10 @@
+- [← Back to Home](/)
+- [All Languages](/languages/)
+- **Galician (`gl`)**
+  - [Overview](/languages/gl/)
+  - [Introduction](/languages/gl/introduction)
+  - [Tokenization](/languages/gl/tokenization)
+  - [Treebank Statistics](/comparisons/)
+- **Features (1)**
+  - [Features Index](/languages/gl/feat/)
+  - [`Clitic`](/languages/gl/feat/Clitic)

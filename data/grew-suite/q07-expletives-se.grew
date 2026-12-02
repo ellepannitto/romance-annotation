@@ -1,0 +1,23 @@
+// 07. Pronominals & expletives (`expl` and `expl:*` subtypes)
+// Maps the fragmentation of reflexive, passive, impersonal, subject, possessive, and clitic-doubling expletives (`il se passe quelque chose`, `si dice`, `se vende`, etc.) across bare `expl` and 6 language-specific `expl:*` subtypes.
+
+// Bare `expl` (cluster by X.lemma)
+pattern { V -[expl]-> X }
+
+// `expl:pv` (cluster by X.lemma)
+pattern { V -[expl:pv]-> X }
+
+// `expl:pass` (cluster by X.lemma)
+pattern { V -[expl:pass]-> X }
+
+// `expl:impers` (cluster by X.lemma)
+pattern { V -[expl:impers]-> X }
+
+// `expl:subj` (cluster by X.lemma)
+pattern { V -[expl:subj]-> X }
+
+// `expl:poss` (cluster by X.lemma)
+pattern { V -[expl:poss]-> X }
+
+// `expl:comp` (cluster by X.lemma)
+pattern { V -[expl:comp]-> X }

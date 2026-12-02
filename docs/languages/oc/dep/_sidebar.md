@@ -1,0 +1,9 @@
+- [← Back to Home](/)
+- [All Languages](/languages/)
+- **Occitan (`oc`)**
+  - [Overview](/languages/oc/)
+- **Dependencies (3)**
+  - [Dependencies Index](/languages/oc/dep/)
+  - [`acl:relcl`](/languages/oc/dep/acl-relcl)
+  - [`aux:pass`](/languages/oc/dep/aux-pass)
+  - [`discourse:enunc`](/languages/oc/dep/discourse-enunc)

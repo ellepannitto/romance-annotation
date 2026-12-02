@@ -1,52 +1,51 @@
-Language             	 	 Treebank       	 Maintainer                                                              	 Repository                                                           	       	 Sentences	 Tokens
-Catalan              	 	 AnCora         	 Daniel Zeman                                                            	 https://github.com/UniversalDependencies/UD_Catalan-AnCora           	       	    16.678	 531.390
-French               	 	 GSD            	 Marie-Catherine de Marneffe, Bruno Guillaume                            	 https://github.com/UniversalDependencies/UD_French-GSD               	       	    16.342	 389.368
-French               	 	 ALTS           	 Natalia Romanova                                                        	 https://github.com/UniversalDependencies/UD_French-ALTS              	       	     2.026	  66.817
-French               	 	 Sequoia        	 Bruno Guillaume                                                         	 https://github.com/UniversalDependencies/UD_French-Sequoia           	       	     3.099	  68.593
-French               	 	 ParisStories   	 Sylvain Kahane (Kim Gerdes)                                             	 https://github.com/UniversalDependencies/UD_French-ParisStories      	       	     2.776	  42.257
-French               	 	 Rhapsodie      	 Sylvain Kahane (Kim Gerdes)                                             	 https://github.com/UniversalDependencies/UD_French-Rhapsodie         	       	     3.209	  43.691
-French               	 	 ParTUT         	 Manuela Sanguinetti                                                     	 https://github.com/UniversalDependencies/UD_French-ParTUT            	       	     1.020	  27.637
-French               	 	 PUD            	 Bruno Guillaume                                                         	 https://github.com/UniversalDependencies/UD_French-PUD               	       	     1.000	  24.131
-French               	 	 FQB            	 Djamé Seddah                                                            	 https://github.com/UniversalDependencies/UD_French-FQB               	       	     2.289	  23.344
-French               	 	 PoitevinDIVITAL	 Marianne Vergez-Couret                                                  	 https://github.com/UniversalDependencies/UD_French-PoitevinDIVITAL   	       	   239    	   5.382
-Middle French        	 	 ALTM           	 Natalia Romanova                                                        	 https://github.com/UniversalDependencies/UD_Middle_French-ALTM       	       	   217    	   6.953
-Middle French        	 	 PROFITEROLE    	 Sophie Prévost                                                          	 https://github.com/UniversalDependencies/UD_Middle_French-PROFITEROLE	       	     8.418	 155.379
-Old French           	 	 ALTM           	 Natalia Romanova                                                        	 https://github.com/UniversalDependencies/UD_Old_French-ALTM          	       	   553    	  15.076
-Old French           	 	 PROFITEROLE    	 Sophie Prévost                                                          	 https://github.com/UniversalDependencies/UD_Old_French-PROFITEROLE   	       	    20.350	 237.750
-Galician             	 	 TreeGal        	 Marcos Garcia                                                           	 https://github.com/UniversalDependencies/UD_Galician-TreeGal         	       	     1.000	  23.479
-Galician             	 	 PUD            	 Marcos Garcia                                                           	 https://github.com/UniversalDependencies/UD_Galician-PUD             	       	     1.000	  21.832
-Galician             	 	 CTG            	 Xavier Gómez Guinovart                                                  	 https://github.com/UniversalDependencies/UD_Galician-CTG             	       	     3.993	 126.011
-Italian              	 	 ISDT           	 Maria Simi                                                              	 https://github.com/UniversalDependencies/UD_Italian-ISDT             	       	    14.167	 278.424
-Italian              	 	 VIT            	 Maria Simi                                                              	 https://github.com/UniversalDependencies/UD_Italian-VIT              	       	    10.087	 259.625
-Italian (Old Italian)	 	 Old            	 Claudia Corbetta                                                        	 https://github.com/UniversalDependencies/UD_Italian-Old              	       	     3.419	 119.060
-Italian              	 	 KIParlaForest  	 Ludovica Pannitto                                                       	 https://github.com/UniversalDependencies/UD_Italian-KIParlaForest    	       	     2.221	  18.050
-Italian              	 	 Valico         	 Elisa Di Nuovo                                                          	 https://github.com/UniversalDependencies/UD_Italian-Valico           	       	   398    	   6.508
-Italian              	 	 ParlaMint      	 Chiara Alzetta                                                          	 https://github.com/UniversalDependencies/UD_Italian-ParlaMint        	       	   701    	  19.141
-Italian              	 	 ParTUT         	 Manuela Sanguinetti                                                     	 https://github.com/UniversalDependencies/UD_Italian-ParTUT           	       	     2.090	  51.614
-Italian              	 	 TWITTIRO       	 Alessandra T. Cignarella                                                	 https://github.com/UniversalDependencies/UD_Italian-TWITTIRO         	       	     1.424	  28.384
-Italian              	 	 PoSTWITA       	 Manuela Sanguinetti                                                     	 https://github.com/UniversalDependencies/UD_Italian-PoSTWITA         	       	     6.712	 119.334
-Italian              	 	 PUD            	 Daniel Zeman                                                            	 https://github.com/UniversalDependencies/UD_Italian-PUD              	       	     1.000	  22.183
-Italian              	 	 MarkIT         	 Alessio Palmero Aprosio                                                 	 https://github.com/UniversalDependencies/UD_Italian-MarkIT           	       	     1.292	  38.237
-Ligurian             	 	 GLT            	 Stefano Lusito                                                          	 https://github.com/UniversalDependencies/UD_Ligurian-GLT             	       	   316    	   6.568
-Occitan              	 	 TTB            	 Aleksandra Miletić                                                      	 https://github.com/UniversalDependencies/UD_Occitan-TTB              	       	     1.522	  25.121
-Old Occitan          	 	 CronOc         	 Natalia Romanova                                                        	 https://github.com/UniversalDependencies/UD_Old_Occitan-CronOc       	       	     1.848	  36.828
-Old Occitan          	 	 CorAG          	 Natalia Romanova                                                        	 https://github.com/UniversalDependencies/UD_Old_Occitan-CorAG        	       	     1.995	  70.995
-Portuguese           	 	 Bosque         	 Alexandre Rademaker                                                     	 https://github.com/UniversalDependencies/UD_Portuguese-Bosque        	       	     9.357	 210.958
-Portuguese           	 	 GSD            	 Alexandre Rademaker                                                     	 https://github.com/UniversalDependencies/UD_Portuguese-GSD           	       	    12.020	 296.169
-Portuguese           	 	 PUD            	 Daniel Zeman                                                            	 https://github.com/UniversalDependencies/UD_Portuguese-PUD           	  1.000	    21.917
-Portuguese           	 	 CINTIL         	 João Silva                                                              	 https://github.com/UniversalDependencies/UD_Portuguese-CINTIL        	       	    38.400	 441.991
-Portuguese           	 	 PetroGold      	 Elvis de Souza                                                          	 https://github.com/UniversalDependencies/UD_Portuguese-PetroGold     	       	     8.946	 232.333
-Portuguese           	 	 Porttinari     	 Thiago A. S. Pardo                                                      	 https://github.com/UniversalDependencies/UD_Portuguese-Porttinari    	       	     8.418	 157.490
-Portuguese           	 	 PortJur        	 Thiago A. S. Pardo                                                      	 https://github.com/UniversalDependencies/UD_Portuguese-PortJur       	       	     2.005	  91.859
-Portuguese           	 	 Alienista      	 Thiago A. S. Pardo                                                      	 https://github.com/UniversalDependencies/UD_Portuguese-Alienista     	       	   801    	  19.175
-Portuguese           	 	 PPrincipe      	 Thiago A. S. Pardo                                                      	 https://github.com/UniversalDependencies/UD_Portuguese-PPrincipe     	       	     1.527	  16.026
-Portuguese           	 	 DANTEStocks    	 Ariani Di Felippo, Norton Trevisan Roman, Bryan Khelven da Silva Barbosa	 https://github.com/UniversalDependencies/UD_Portuguese-DANTEStocks   	       	     4.042	  77.576
-Romanian             	 	 RRT            	 Verginica Barbu Mititelu                                                	 https://github.com/UniversalDependencies/UD_Romanian-RRT             	       	     9.524	 218.464
-Romanian             	 	 SiMoNERo       	 Maria Mitrofan, Verginica Barbu Mititelu                                	 https://github.com/UniversalDependencies/UD_Romanian-SiMoNERo        	       	     4.681	 146.020
-Romanian             	 	 Nonstandard    	 Cătălina Mărănduc, Cenel-Augusto Perez, Victoria Bobicev                	 https://github.com/UniversalDependencies/UD_Romanian-Nonstandard     	       	    26.225	 572.436
-Sardinian            	 	 ContSar        	 Luigi Talamo                                                            	 https://github.com/UniversalDependencies/UD_Sardinian-ContSar
-Sicilian             	 	 STB            	 Cristina Bosco                                                          	 https://github.com/UniversalDependencies/UD_Sicilian-STB             	       	   505    	  10.932
-Spanish              	 	 AnCora         	 Daniel Zeman                                                            	 https://github.com/UniversalDependencies/UD_Spanish-AnCora           	 17.662	   547.558
-Spanish              	 	 GSD            	 Daniel Zeman                                                            	 https://github.com/UniversalDependencies/UD_Spanish-GSD              	 16.013	   423.225
-Spanish              	 	 PUD            	 Daniel Zeman                                                            	 https://github.com/UniversalDependencies/UD_Spanish-PUD              	  1.000	    22.816
-Spanish              	 	 COSER          	 Johnatan Bonilla                                                        	 https://github.com/UniversalDependencies/UD_Spanish-COSER            	       	   539    	   7.987
+https://github.com/UniversalDependencies/UD_Catalan-AnCora
+https://github.com/UniversalDependencies/UD_French-GSD
+https://github.com/UniversalDependencies/UD_French-ALTS
+https://github.com/UniversalDependencies/UD_French-Sequoia
+https://github.com/UniversalDependencies/UD_French-ParisStories
+https://github.com/UniversalDependencies/UD_French-Rhapsodie
+https://github.com/UniversalDependencies/UD_French-ParTUT
+https://github.com/UniversalDependencies/UD_French-PUD
+https://github.com/UniversalDependencies/UD_French-FQB
+https://github.com/UniversalDependencies/UD_French-PoitevinDIVITAL
+https://github.com/UniversalDependencies/UD_Middle_French-ALTM
+https://github.com/UniversalDependencies/UD_Middle_French-PROFITEROLE
+https://github.com/UniversalDependencies/UD_Old_French-ALTM
+https://github.com/UniversalDependencies/UD_Old_French-PROFITEROLE
+https://github.com/UniversalDependencies/UD_Galician-TreeGal
+https://github.com/UniversalDependencies/UD_Galician-PUD
+https://github.com/UniversalDependencies/UD_Galician-CTG
+https://github.com/UniversalDependencies/UD_Italian-ISDT
+https://github.com/UniversalDependencies/UD_Italian-VIT
+https://github.com/UniversalDependencies/UD_Italian-Old
+https://github.com/UniversalDependencies/UD_Italian-KIParlaForest
+https://github.com/UniversalDependencies/UD_Italian-Valico
+https://github.com/UniversalDependencies/UD_Italian-ParlaMint
+https://github.com/UniversalDependencies/UD_Italian-ParTUT
+https://github.com/UniversalDependencies/UD_Italian-TWITTIRO
+https://github.com/UniversalDependencies/UD_Italian-PoSTWITA
+https://github.com/UniversalDependencies/UD_Italian-PUD
+https://github.com/UniversalDependencies/UD_Italian-MarkIT
+https://github.com/UniversalDependencies/UD_Ligurian-GLT
+https://github.com/UniversalDependencies/UD_Occitan-TTB
+https://github.com/UniversalDependencies/UD_Old_Occitan-CronOc
+https://github.com/UniversalDependencies/UD_Old_Occitan-CorAG
+https://github.com/UniversalDependencies/UD_Portuguese-Bosque
+https://github.com/UniversalDependencies/UD_Portuguese-GSD
+https://github.com/UniversalDependencies/UD_Portuguese-PUD
+https://github.com/UniversalDependencies/UD_Portuguese-CINTIL
+https://github.com/UniversalDependencies/UD_Portuguese-PetroGold
+https://github.com/UniversalDependencies/UD_Portuguese-Porttinari
+https://github.com/UniversalDependencies/UD_Portuguese-PortJur
+https://github.com/UniversalDependencies/UD_Portuguese-Alienista
+https://github.com/UniversalDependencies/UD_Portuguese-PPrincipe
+https://github.com/UniversalDependencies/UD_Portuguese-DANTEStocks
+https://github.com/UniversalDependencies/UD_Romanian-RRT
+https://github.com/UniversalDependencies/UD_Romanian-SiMoNERo
+https://github.com/UniversalDependencies/UD_Romanian-Nonstandard
+https://github.com/UniversalDependencies/UD_Sardinian-ContSar
+https://github.com/UniversalDependencies/UD_Sicilian-STB
+https://github.com/UniversalDependencies/UD_Spanish-AnCora
+https://github.com/UniversalDependencies/UD_Spanish-GSD
+https://github.com/UniversalDependencies/UD_Spanish-PUD
+https://github.com/UniversalDependencies/UD_Spanish-COSER

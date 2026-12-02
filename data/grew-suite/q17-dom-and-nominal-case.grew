@@ -1,0 +1,8 @@
+// 17. Differential Object Marking (DOM) & nominal `Case`
+// Detects case-marked direct objects (`V -[obj]-> N; N -[case]-> P`, capturing Spanish/Sardinian/Sicilian `a` and Romanian `pe` DOM) and morphological `Case` on nouns/proper nouns (`ro`, `fro`, `pro`).
+
+// `obj` with `case` (DOM) (cluster by P.lemma)
+pattern { V -[obj]-> N; N -[case]-> P }
+
+// `Case` on `NOUN`/`PROPN` (cluster by X.Case)
+pattern { X [upos=NOUN|PROPN, Case] }

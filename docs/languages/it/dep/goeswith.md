@@ -1,0 +1,17 @@
+# `goeswith` — goes with
+
+*Italian (`it`) · Dependency Relations*
+
+
+<code>goeswith</code> is used in (very few) cases of not well-edited text.
+
+```sdparse
+1 ° gennaio
+goeswith(1, °)
+amod(gennaio, 1)
+```
+```sdparse
+Sta sera tempesta più grande di ieri
+goeswith(Sta, sera)
+```
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:48 CET -->

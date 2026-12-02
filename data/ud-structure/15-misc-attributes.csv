@@ -1,0 +1,3 @@
+item,notes,UD,ca,es,fr,gl,it,pt,ro,lij,oc,sc,scn,fro,frm,pro
+`ExtPos` / `MWEPOS` documented,,`ExtPos` promoted to `FEATS`,Undocumented,Undocumented,`feat/ExtPos.md`,Undocumented,`feat/ExtPos.md`,`MWEPOS` in `index.md` + `feat/ExtPos.md`,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented
+Spoken / Coref / Variation `MISC` attributes,,"Standard `MISC` keys (`Lang`, `CorrectForm`, `Entity`)",CorefUD entities in `ca-AnCora` (README only),CorefUD entities in `es-AnCora` (README only),Undocumented,Undocumented,"`Lang`, `Variety`, `Nonce`, `ExtUPOS`, `ExtLemma` in `KIParlaForest` README",Undocumented,Undocumented,Style/MISC notes in v2.19 pages,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented

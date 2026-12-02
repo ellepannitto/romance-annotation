@@ -1,0 +1,11 @@
+- [← Back to Home](/)
+- [All Languages](/languages/)
+- **Middle French (`frm`)**
+  - [Overview](/languages/frm/)
+  - [Treebank Statistics](/comparisons/)
+- **Dependencies (4)**
+  - [Dependencies Index](/languages/frm/dep/)
+  - [`case:det`](/languages/frm/dep/case-det)
+  - [`cc:nc`](/languages/frm/dep/cc-nc)
+  - [`obl:advmod`](/languages/frm/dep/obl-advmod)
+  - [`obl:mod`](/languages/frm/dep/obl-mod)

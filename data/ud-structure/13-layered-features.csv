@@ -1,0 +1,3 @@
+item,notes,UD,ca,es,fr,gl,it,pt,ro,lij,oc,sc,scn,fro,frm,pro
+Possessor layers (`[psor]`),,"`Number[psor]`, `Gender[psor]`, `Person[psor]`",`Number[psor]`,`Number[psor]` (`feat/Number-psor.md`),"`Number[psor]`, `Person[psor]` (dedicated pages)",Undocumented,Undocumented,Undocumented,"`Number[psor]`, `Gender[psor]`",Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented,Undocumented
+Lexical vs. contextual layers (`[lex]`/`[cxtx]`/`[denom]`),,Not part of universal UD layer set,Not used,Not used,"`Gender[lex]`, `Number[lex]`, `Gender[cxtx]`, `Number[cxtx]`, `Tense[denom]` (SUD-derived TBs since v2.17)",Not used,Not used,Not used,Not used,Not used,Not used,Not used,Not used,Not used,Not used,Not used

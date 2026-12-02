@@ -1,0 +1,5 @@
+// 01. PART tag usage & lemma inventory
+// Tests how each Romance treebank uses `PART` — checking the 7-way split documented across Romance (negators, `fr-ParTUT` `ne`, `it` English `'s`, `lij` euphonic `l'`, `oc`/`pro` Gascon enunciatives, `sc` `nanca`, `scn` `a`, `ro` `să`/`nu`, `gl-CTG` vs. `TreeGal`, `ca`/`es` stale `no` claim).
+
+// All `PART` tokens (cluster by X.lemma)
+pattern { X [upos=PART] }

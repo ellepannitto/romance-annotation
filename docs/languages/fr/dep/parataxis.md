@@ -1,0 +1,23 @@
+# `parataxis` — parataxis
+
+*French (`fr`) · Dependency Relations*
+
+
+The parataxis relation (from Greek for "place side by side") is a relation between the main verb of a clause and other sentential elements, such as a sentential parenthetical, a clause after a ":" or a ";", or two sentences placed side by side without any explicit coordination or subordination.
+More information can be found on the universal dependency page (`u-dep/parataxis`)
+
+```sdparse
+Les enfants jouent tout le temps, jouer est leur travail \n Children play all the time , play is their work  
+parataxis(jouent, travail)
+```
+
+```sdparse
+Les enfants ont le droit d'avoir du temps libre ( voir ci-dessous ) \n Children have a right to free time ( see below )
+parataxis(ont, voir)
+```
+
+```sdparse
+C'est l' idée : les enfants sont le futur \n That is the thought : children are the future
+parataxis(idée, futur)
+```
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:39:09 CET -->

@@ -1,0 +1,14 @@
+// 10. Participles & gerunds (`VERB` vs. `ADJ` vs. nominalized `NOUN`)
+// Examines how participles (`VerbForm=Part`) and gerunds (`VerbForm=Ger`) are distributed across `VERB`, `ADJ`, and `NOUN` (including nominalized participles and `frm`'s always-`VERB` rule).
+
+// Participle as `VERB` (cluster by X.Tense)
+pattern { X [VerbForm=Part, upos=VERB] }
+
+// Participle as `ADJ` (cluster by X.Tense)
+pattern { X [VerbForm=Part, upos=ADJ] }
+
+// Participle as `NOUN` (cluster by X.lemma)
+pattern { X [VerbForm=Part, upos=NOUN] }
+
+// Gerund (`VerbForm=Ger`) (cluster by X.upos)
+pattern { X [VerbForm=Ger] }

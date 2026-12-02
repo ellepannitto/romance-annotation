@@ -1,0 +1,21 @@
+# `acl` — clausal modifier of noun
+
+*Spanish (`es`) · Dependency Relations*
+
+
+`acl` is used for finite and non-finite clauses that modify a
+noun. Note that in Spanish relative clauses get assigned a specific
+relation [`acl:relcl`](https://universaldependencies.org/languages/es/dep/acl), a subtype of `acl`.
+
+```sdparse
+una buena opción a tener en cuenta \n a good option to take into account
+acl(opción, tener)
+acl(option, take)
+```
+
+```sdparse
+una localidad situada en la región de Alta Normandía \n a location situated in the region of Upper Normandy
+acl(localidad, situada)
+acl(location, situated)
+```
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:09 CET -->

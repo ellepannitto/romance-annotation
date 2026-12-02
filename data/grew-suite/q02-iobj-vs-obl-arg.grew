@@ -1,0 +1,11 @@
+// 02. Indirect objects: `iobj` vs. `obl:arg` & nominal `iobj`
+// Tests the sharpest 3-way split in Romance UD: `ca`/`es` banning `iobj` in favor of `obl:arg`, `fr`/`it`/`lij` restricting `iobj` strictly to dative clitic pronouns (no `NOUN`/`PROPN`), and `pt`/`ro`/`fro` allowing full nominal `iobj`.
+
+// `iobj` (all) (cluster by X.upos)
+pattern { V [upos=VERB]; V -[iobj]-> X }
+
+// `iobj` on `NOUN`/`PROPN` (cluster by X.upos)
+pattern { V [upos=VERB]; V -[iobj]-> X; X [upos=NOUN|PROPN] }
+
+// `obl:arg` (cluster by X.upos)
+pattern { V [upos=VERB]; V -[obl:arg]-> X }

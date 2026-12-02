@@ -1,0 +1,11 @@
+// 03. Clitic pronoun feature encoding (`Clitic` vs. `Strength` vs. `PrepCase`)
+// Quantifies the 4-way morphological fragmentation for Romance clitic pronouns: `Clitic=Yes` (`gl`, `it`, `sc`, `scn`), `Strength=Weak` (`ro`), `PrepCase=Npr` (`ca`, `es`), or completely unmarked (`fr`, `pt`, `lij`, `oc`, `pro`, `fro`, `frm`).
+
+// `Clitic=Yes` (cluster by X.lemma)
+pattern { X [upos=PRON, Clitic=Yes] }
+
+// `Strength=Weak` (cluster by X.lemma)
+pattern { X [upos=PRON, Strength=Weak] }
+
+// `PrepCase=Npr` (cluster by X.lemma)
+pattern { X [upos=PRON, PrepCase=Npr] }

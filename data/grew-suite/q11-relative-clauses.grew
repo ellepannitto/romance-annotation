@@ -1,0 +1,14 @@
+// 11. Relative clauses (`acl:relcl` & `*:relcl` extensions)
+// Checks universal `acl:relcl` adoption (including `oc-TTB` = 0 vs. `pro-CorAG`/`pro-CronOc`) and Italian/Ligurian extensions (`advcl:relcl`, `ccomp:relcl`, `csubj:relcl`).
+
+// `acl:relcl` (cluster by V.upos)
+pattern { N -[acl:relcl]-> V }
+
+// `advcl:relcl` (cluster by V.upos)
+pattern { X -[advcl:relcl]-> V }
+
+// `ccomp:relcl` (cluster by V.upos)
+pattern { X -[ccomp:relcl]-> V }
+
+// `csubj:relcl` (cluster by V.upos)
+pattern { X -[csubj:relcl]-> V }

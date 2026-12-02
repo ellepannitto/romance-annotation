@@ -1,0 +1,17 @@
+// 04. Auxiliaries (`aux`, `aux:pass`, `aux:tense`, `aux:caus`) & stale `auxpass`
+// Compares auxiliary dependency relations and lemma inventories across all 51 treebanks: bare `aux` vs. French `aux:tense` & `aux:caus`, passive `aux:pass` vs. stale UD v1 `auxpass`, and modal verbs tagged as `AUX`.
+
+// Bare `aux` (cluster by A.lemma)
+pattern { V -[aux]-> A; A [upos=AUX] }
+
+// `aux:tense` (cluster by A.lemma)
+pattern { V -[aux:tense]-> A }
+
+// `aux:pass` (cluster by A.lemma)
+pattern { V -[aux:pass]-> A }
+
+// Stale `auxpass` (cluster by A.lemma)
+pattern { V -[auxpass]-> A }
+
+// `aux:caus` (cluster by A.lemma)
+pattern { V -[aux:caus]-> A }

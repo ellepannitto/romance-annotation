@@ -1,0 +1,22 @@
+# `det` — determiner
+
+*Italian (`it`) · Dependency Relations*
+
+
+The determiner relation holds between a nominal head and its determiner.  
+The dependent of a determiner relation is always a word of POS <code>DET</code>. If a POS <code>DET</code> word appears before another determiner, then it is marked as [`det:predet`](https://universaldependencies.org/languages/it/dep/det-predet).
+
+```sdparse
+Alcune chiamate partirono da il Quirinale . 
+det(chiamate, Alcune)
+det(Quirinale, il)
+```
+```sdparse
+E' finita la guerra ? 
+det(guerra, la)
+```
+```sdparse
+Casi di questo genere . 
+det(genere, questo)
+```
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:40 CET -->

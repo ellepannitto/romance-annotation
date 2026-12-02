@@ -1,0 +1,18 @@
+# `NOUN` — noun
+
+*French (`fr`) · POS Tags*
+
+
+### Definition
+
+Nouns are a part of speech typically denoting a person, place, thing, animal or idea. Common nouns are tagged as `NOUN`.
+
+### Examples
+
+- _fille_ "girl"
+- _chat_ "cat"
+- _arbre_ "tree"
+- _air_ "air"
+- _beauté_ "beauty"
+
+<!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:27 CET -->
