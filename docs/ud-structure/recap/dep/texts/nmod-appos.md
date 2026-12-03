@@ -9,8 +9,8 @@ TODO: check this page !!!
 
 
 The `nmod:appos` relation is used only in **UD_French-Spoken** for appositions which modify nominal elements.
-The nominal modifier is not introduced by a preposition (else we use the [`nmod`](https://universaldependencies.org/languages/fr/dep/nmod) relation).
-Contrary to the [`appos`](https://universaldependencies.org/languages/fr/dep/appos) relation, the `nmod:appos` relation doesn't respect the prosody of lists.
+The nominal modifier is not introduced by a preposition (else we use the [`nmod`](https://universaldependencies.org/fr/dep/nmod) relation).
+Contrary to the [`appos`](https://universaldependencies.org/fr/dep/appos) relation, the `nmod:appos` relation doesn't respect the prosody of lists.
 
 Here are a few examples:
 
@@ -46,7 +46,7 @@ Monsieur Dupont habitait près de la ligne Maginot. \n Mister Dupont lived close
 nmod:appos(Monsieur, Dupont)
 ```
 
-N.B.: for phrases like "la ville de Paris" the [`nmod`](https://universaldependencies.org/languages/fr/dep/nmod) relation seems more appropriate because of the preposition (which cannot be removed *la ville Paris)
+N.B.: for phrases like "la ville de Paris" the [`nmod`](https://universaldependencies.org/fr/dep/nmod) relation seems more appropriate because of the preposition (which cannot be removed *la ville Paris)
 
 ```sdparse
 la ville de Paris

@@ -110,7 +110,7 @@ conj(piaceva, innamorato)
 aux(innamorato, era)
 ```
 
-* mixed coordination. Note that in the example *ma* (but) coordinates two clauses, not syntagms; head and dependent of the [`conj`](https://universaldependencies.org/languages/it/dep/conj) relation are the main verbs of the clauses.
+* mixed coordination. Note that in the example *ma* (but) coordinates two clauses, not syntagms; head and dependent of the [`conj`](https://universaldependencies.org/it/dep/conj) relation are the main verbs of the clauses.
 
 ```sdparse
 l' ho vista brutta , ma poi si è ripreso

@@ -134,7 +134,7 @@ obj(fez, jogadas)
 In general, if there is just one object, it should be labeled `obj`,
 regardless of the morphological case or semantic role that it bears. If there are two or more
 objects, one of them should be `obj` and the others should be
-[`iobj`](https://universaldependencies.org/languages/pt/dep/iobj). In such cases it is necessary to decide what is the most
+[`iobj`](https://universaldependencies.org/pt/dep/iobj). In such cases it is necessary to decide what is the most
 directly affected object _(patient)._ The one exception is when there is a clausal complement.
 Then the clausal complement is regarded as a “clausal direct object” and an object nominal will be an iobj.
 ```sdparse
@@ -194,7 +194,7 @@ iobj(învățat, copii)
 *Shortdef: object* · [Open original page](/languages/fro/dep/obj)
 
 The object (`obj`) of a verb is the second most core argument of a verb before or after the subject. This argument is nominal (noun or pronoun).
-(See [`ccomp`](https://universaldependencies.org/languages/fro/dep/ccomp) for when the object is clausal.)
+(See [`ccomp`](https://universaldependencies.org/fro/dep/ccomp) for when the object is clausal.)
 
 ```conllu
 **visual-style 4 2 obj	color:blue**

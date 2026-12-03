@@ -19,5 +19,5 @@ list(TT, Prince)
 list(TT, Lega)
 ```
 
-<code>list</code> covers bullet points, numbered lists and similar cases, as illustrated above. However it does **not** cover list items constructed with coordinating conjunctions and punctuation: those cases are covered by the dependency relations [`cc`](https://universaldependencies.org/languages/it/dep/cc) and [`conj`](https://universaldependencies.org/languages/it/dep/conj).
+<code>list</code> covers bullet points, numbered lists and similar cases, as illustrated above. However it does **not** cover list items constructed with coordinating conjunctions and punctuation: those cases are covered by the dependency relations [`cc`](https://universaldependencies.org/it/dep/cc) and [`conj`](https://universaldependencies.org/it/dep/conj).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:50 CET -->

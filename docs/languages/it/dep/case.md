@@ -35,7 +35,7 @@ case(tutto, Prima)
 fixed(Prima, di)
 ```
 
-If the head of the relation is a verb in a subordinate clause, then the correct relation is [`mark`](https://universaldependencies.org/languages/it/dep/mark). If the verb is used as a noun infinitive, then <code>case</code> is the correct relation.
+If the head of the relation is a verb in a subordinate clause, then the correct relation is [`mark`](https://universaldependencies.org/it/dep/mark). If the verb is used as a noun infinitive, then <code>case</code> is the correct relation.
 
 ```sdparse
 La consegna consiste in il fare ronde notturne .

@@ -3,7 +3,7 @@
 *Ligurian (`lij`) · Dependency Relations*
 
 
-The `expl:pass` relation is used for _se_ when it functions as a passivising clitic in a reflexive passive or mediopassive construction. The clause has a passive subject, annotated [`nsubj:pass`](https://universaldependencies.org/languages/lij/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/languages/lij/dep/csubj-pass).
+The `expl:pass` relation is used for _se_ when it functions as a passivising clitic in a reflexive passive or mediopassive construction. The clause has a passive subject, annotated [`nsubj:pass`](https://universaldependencies.org/lij/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/lij/dep/csubj-pass).
 
 ```conllu
 1	i	o	DET	_	_	2	det	_	Gloss=the
@@ -15,5 +15,5 @@ The `expl:pass` relation is used for _se_ when it functions as a passivising cli
 
 ```
 
-Impersonal _se_ takes [`expl:impers`](https://universaldependencies.org/languages/lij/dep/expl-impers). An inherently reflexive clitic takes [`expl:pv`](https://universaldependencies.org/languages/lij/dep/expl-pv), while a reflexive clitic that realises an argument takes [`obj`](https://universaldependencies.org/u/dep/obj.html) or [`iobj`](https://universaldependencies.org/languages/lij/dep/iobj).
+Impersonal _se_ takes [`expl:impers`](https://universaldependencies.org/lij/dep/expl-impers). An inherently reflexive clitic takes [`expl:pv`](https://universaldependencies.org/lij/dep/expl-pv), while a reflexive clitic that realises an argument takes [`obj`](https://universaldependencies.org/u/dep/obj.html) or [`iobj`](https://universaldependencies.org/lij/dep/iobj).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:45 CET -->

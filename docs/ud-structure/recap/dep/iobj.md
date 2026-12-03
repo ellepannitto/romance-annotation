@@ -99,7 +99,7 @@ Nous vous conseillons ce charmant petit restaurant. \n We recommend you this lov
 iobj(conseillons, vous)
 ```
 
-In French treebank, when the indirect object is realized with a preposition, it gets analyzed with the [`obl`](https://universaldependencies.org/languages/fr/dep/obl) relation:
+In French treebank, when the indirect object is realized with a preposition, it gets analyzed with the [`obl`](https://universaldependencies.org/fr/dep/obl) relation:
 
 ```sdparse
 Il envoie la lettre à la présidente . \n He sends the letter to the president .
@@ -107,7 +107,7 @@ obl(envoie, présidente)
 case(présidente, à)
 ```
 
-However **UD_French-Spoken** does not and uses an [`obl:arg`](https://universaldependencies.org/languages/fr/dep/obl-arg) relation instead:
+However **UD_French-Spoken** does not and uses an [`obl:arg`](https://universaldependencies.org/fr/dep/obl-arg) relation instead:
 
 ```sdparse
 Il envoie la lettre à la présidente . \n He sends the letter to the president .
@@ -151,7 +151,7 @@ iobj(deu, me)
 ```
 
 In general, if there is just one object, it should be labeled
-[`obj`](https://universaldependencies.org/languages/pt/dep/obj), regardless of the morphological case or semantic role. For example, in Portuguese, _ensinar_ can take either the subject matter or the recipient as the only object, and in both cases it would be analyzed ad the [`obj`](https://universaldependencies.org/languages/pt/dep/obj):
+[`obj`](https://universaldependencies.org/pt/dep/obj), regardless of the morphological case or semantic role. For example, in Portuguese, _ensinar_ can take either the subject matter or the recipient as the only object, and in both cases it would be analyzed ad the [`obj`](https://universaldependencies.org/pt/dep/obj):
 
 ```sdparse
 Ela ensina lógica
@@ -189,7 +189,7 @@ obj(disse, plano)
 ```
 
 If there are two or
-more objects, one of them should be [`obj`](https://universaldependencies.org/languages/pt/dep/obj) and the others should be
+more objects, one of them should be [`obj`](https://universaldependencies.org/pt/dep/obj) and the others should be
 `iobj`. In such cases it is necessary to decide what is the
 most directly affected object _(patient)._ In Portuguese, usually `iobj` comes with a preposition (_a, de, em_) or in olibque case (_me, se, lhe_).
 
@@ -241,7 +241,7 @@ The `iobj` relation is reserved for dative clitic arguments in Ligurian.
 
 ```
 
-A recipient expressed by a full prepositional phrase, by contrast, takes [`obl:arg`](https://universaldependencies.org/languages/lij/dep/obl-arg). The scope of `iobj` is therefore narrower than the traditional notion of indirect object (_complemento di termine_).
+A recipient expressed by a full prepositional phrase, by contrast, takes [`obl:arg`](https://universaldependencies.org/lij/dep/obl-arg). The scope of `iobj` is therefore narrower than the traditional notion of indirect object (_complemento di termine_).
 
 ```conllu
 1	daggo	dâ	VERB	_	_	0	root	_	Gloss=I-give

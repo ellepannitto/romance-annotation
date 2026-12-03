@@ -169,12 +169,12 @@ text_en = Pere gave her a book.
 **Source: `index.md` — Core Arguments, Oblique Arguments and Adjuncts** ([open full Spanish docs](/languages/es/))
 
 * The dominant word order in Spanish is SVO, but other word orders, especially OVS and SOV, are also possible.
-* Nominal subject ([`nsubj`](https://universaldependencies.org/languages/es/dep/nsubj)) is a bare noun phrase without preposition.
+* Nominal subject ([`nsubj`](https://universaldependencies.org/es/dep/nsubj)) is a bare noun phrase without preposition.
   If it is a personal pronoun, it must be in the nominative form
   (note however that Spanish is a pro-drop language, where pronominal subjects can be omitted).
   It typically occurs preverbally, but it can occur after the verb as well.
   The morphology of a finite verb (or auxiliary) cross-references the person and number of its subject.
-* Direct nominal object ([`obj`](https://universaldependencies.org/languages/es/dep/obj)) is either a bare noun phrase (for inanimate objects)
+* Direct nominal object ([`obj`](https://universaldependencies.org/es/dep/obj)) is either a bare noun phrase (for inanimate objects)
   or a prepositional phrase with the preposition _a_ (for animate objects)
   or a personal pronoun in the accusative form.
   Note that the preposition _a_ is otherwise used to mark a range of oblique dependents.
@@ -186,16 +186,16 @@ text_en = Pere gave her a book.
     infinitives and gerunds, it occurs immediately after the verb (or after a dative clitic, if both are present),
     and is written together with the verb as one multiword token; we still treat it as a separate syntactic word.
   * The accusative clitic may occur together with the full nominal if the full nominal is brought to the front to set
-    the topic of the clause. In such constructions, the fronted object is attached via the [`dislocated`](https://universaldependencies.org/languages/es/dep/dislocated) relation
-    and the accusative clitic keeps the [`obj`](https://universaldependencies.org/languages/es/dep/obj) relation.
+    the topic of the clause. In such constructions, the fronted object is attached via the [`dislocated`](https://universaldependencies.org/es/dep/dislocated) relation
+    and the accusative clitic keeps the [`obj`](https://universaldependencies.org/es/dep/obj) relation.
   * A different construction is clitic doubling, where the object is not fronted but it is still represented both
     by the clitic and by the full nominal (as in _Pedro la ayudaba a ella_). In this construction, the clitic
-    receives the [`expl`](https://universaldependencies.org/u/dep/expl.html) relation and the full nominal is attached as [`obj`](https://universaldependencies.org/languages/es/dep/obj). (Cf. with clitic doubling for
+    receives the [`expl`](https://universaldependencies.org/u/dep/expl.html) relation and the full nominal is attached as [`obj`](https://universaldependencies.org/es/dep/obj). (Cf. with clitic doubling for
     beneficiaries, which is described below.)
 * The term ‘indirect object’ is traditionally used in Spanish grammar for the argument that represents the
   recipient or beneficiary of an action. However, these participants are not core arguments (they use oblique
   marking, either a preposition or a dative pronoun), hence they cannot be called indirect objects in UD
-  and the relation [`iobj`](https://universaldependencies.org/languages/es/dep/iobj) has no use in Spanish. To distinguish them from temporal and local adjuncts, we
+  and the relation [`iobj`](https://universaldependencies.org/es/dep/iobj) has no use in Spanish. To distinguish them from temporal and local adjuncts, we
   use the relation [`obl:arg`](https://universaldependencies.org/u/dep/obl.html) for the recipients.
   * The dative clitic may occur together with the full nominal denoting the recipient (as in _Pedro le dio un libro
     a María_). This construction is called clitic doubling. Both the noun and the clitic are attached directly to the
@@ -318,7 +318,7 @@ text_en = Pedro gave a book to María.
 ```
 
 * Extra attention has to be paid to the reflexive pronoun _se_. It can function as:
-  * Core object ([`obj`](https://universaldependencies.org/languages/es/dep/obj)): _él <b>se</b> vio en el espejo_ “he sighted himself in the mirror.”
+  * Core object ([`obj`](https://universaldependencies.org/es/dep/obj)): _él <b>se</b> vio en el espejo_ “he sighted himself in the mirror.”
   * Dative oblique argument ([`obl:arg`](https://universaldependencies.org/u/dep/obl.html)): _ella <b>se</b> dio un regalo_ “she gave herself a gift.”
   * Reciprocal core objects (`obj`): _<b>se</b> besaron_ “they kissed each other.”
   * Reflexive passive ([`expl:pass`](https://universaldependencies.org/u/dep/expl.html)): _<b>se</b> celebran los cien años del club_ “hundred years of the club are celebrated” (lit.  “celebrate themselves”);
@@ -330,8 +330,8 @@ text_en = Pedro gave a book to María.
     between the verb and the clitic as [`expl:pv`](https://universaldependencies.org/u/dep/expl.html), not `compound`. Example: _<b>se</b> trataba de un negocio nuevo_ “the matter is a new contract.”
     * _Arrepentirse_ “regret” is an example of an inherently reflexive verb: There is no _*arrepentir_. <!-- from Cristina's talk at ÚFAL Monday seminar in April 2023 -->
     * _Acordarse_ “remember” is an example where the reflexive morpheme carries derivation: The meaning has significantly shifted from the irreflexive _acordar_  “agree on”.
-* In passive clauses, the subject is labeled with [`nsubj:pass`](https://universaldependencies.org/languages/es/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/languages/es/dep/csubj-pass), respectively.
-  * The auxiliary verb in periphrastic passive is labeled [`aux:pass`](https://universaldependencies.org/languages/es/dep/aux-pass).
+* In passive clauses, the subject is labeled with [`nsubj:pass`](https://universaldependencies.org/es/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/es/dep/csubj-pass), respectively.
+  * The auxiliary verb in periphrastic passive is labeled [`aux:pass`](https://universaldependencies.org/es/dep/aux-pass).
 
 **Source: `index.md` — Non-verbal Clauses** ([open full Spanish docs](/languages/es/))
 
@@ -349,13 +349,13 @@ text_en = Pedro gave a book to María.
 **Source: `index.md` — Core Arguments, Oblique Arguments and Adjuncts** ([open full French docs](/languages/fr/))
 
 - The dominant word order in French is SVO, but other word orders are also possible.
-- Nominal subject ([`nsubj`](https://universaldependencies.org/languages/fr/dep/nsubj)) is generally a bare noun phrase without preposition.
+- Nominal subject ([`nsubj`](https://universaldependencies.org/fr/dep/nsubj)) is generally a bare noun phrase without preposition.
   If it is a personal pronoun, it must be in the nominative form.
   The morphology of a finite verb (or auxiliary) cross-references the person and number of its subject.
-- Direct nominal object ([`obj`](https://universaldependencies.org/languages/fr/dep/obj)) is a bare noun phrase or a pronoun with accusative case.
+- Direct nominal object ([`obj`](https://universaldependencies.org/fr/dep/obj)) is a bare noun phrase or a pronoun with accusative case.
   The accusative pronoun is a clitic and its position in the word order is fixed, the pronoun is before the verb (exept when `Mood=Imp`).
-- The relation [`iobj`](https://universaldependencies.org/languages/fr/dep/iobj) is used for indirect object when they are pronoun and they come with no preposition.
-- The relation [`obl`](https://universaldependencies.org/languages/fr/dep/obl) for oblique argument is given with subtype `arg` or `mod` in most treebanks (see table below).
+- The relation [`iobj`](https://universaldependencies.org/fr/dep/iobj) is used for indirect object when they are pronoun and they come with no preposition.
+- The relation [`obl`](https://universaldependencies.org/fr/dep/obl) for oblique argument is given with subtype `arg` or `mod` in most treebanks (see table below).
 
 **Dedicated `dep/` pages (16)**: [`aux:pass`](/languages/fr/dep/aux-pass), [`aux:tense`](/languages/fr/dep/aux-tense), [`aux`](/languages/fr/dep/aux_), [`cop`](/languages/fr/dep/cop), [`expl:comp`](/languages/fr/dep/expl-comp), [`expl:pass`](/languages/fr/dep/expl-pass), [`expl:subj`](/languages/fr/dep/expl-subj), [`expl`](/languages/fr/dep/expl), [`iobj`](/languages/fr/dep/iobj), [`nsubj:pass`](/languages/fr/dep/nsubj-pass), [`nsubj`](/languages/fr/dep/nsubj), [`obj`](/languages/fr/dep/obj), [`obl:agent`](/languages/fr/dep/obl-agent), [`obl:arg`](/languages/fr/dep/obl-arg), [`obl:mod`](/languages/fr/dep/obl-mod), [`obl`](/languages/fr/dep/obl)
 
@@ -384,26 +384,26 @@ TODO
 
 **Source: `index.md` — Core Arguments, Oblique Arguments and Adjuncts** ([open full Romanian docs](/languages/ro/))
 
-* Nominal subject ([`nsubj`](https://universaldependencies.org/languages/ro/dep/nsubj)) is a noun phrase in the nominative case, without preposition.
-  * An infinitive verb may serve as the subject and is labeled as clausal subject, [`csubj`](https://universaldependencies.org/languages/ro/dep/csubj).
+* Nominal subject ([`nsubj`](https://universaldependencies.org/ro/dep/nsubj)) is a noun phrase in the nominative case, without preposition.
+  * An infinitive verb may serve as the subject and is labeled as clausal subject, [`csubj`](https://universaldependencies.org/ro/dep/csubj).
   * A finite subordinate clause may serve as the subject and is labeled `csubj`.
-* For the purpose of UD the objects are divided to core objects, labeled [`obj`](https://universaldependencies.org/languages/ro/dep/obj) or [`iobj`](https://universaldependencies.org/languages/ro/dep/iobj), and oblique objects, labeled [`obl`](https://universaldependencies.org/u/dep/obl.html).
+* For the purpose of UD the objects are divided to core objects, labeled [`obj`](https://universaldependencies.org/ro/dep/obj) or [`iobj`](https://universaldependencies.org/ro/dep/iobj), and oblique objects, labeled [`obl`](https://universaldependencies.org/u/dep/obl.html).
   * All prepositional objects are considered oblique.
-  * Accusative objects of some verbs alternate with finite clausal complements, which are labeled [`ccomp`](https://universaldependencies.org/languages/ro/dep/ccomp).
+  * Accusative objects of some verbs alternate with finite clausal complements, which are labeled [`ccomp`](https://universaldependencies.org/ro/dep/ccomp).
   * If a verbal construction expands the `iobj`, it is labeled [`xcomp`](https://universaldependencies.org/u/dep/xcomp.html).
   * If a verb subcategorizes for two core objects, one of them accusative (or ccomp) and the other non-accusative,
     then the non-accusative object is labeled `iobj`. Core nominal objects in other situations are labeled just `obj`.
 * Adjuncts are usually prepositional phrases, but they can be bare noun phrases as well. They are labeled `obl`.
-* For the prepositional objects which cannot be omitted we used the label [`nmod:pmod`](https://universaldependencies.org/languages/ro/dep/nmod).
+* For the prepositional objects which cannot be omitted we used the label [`nmod:pmod`](https://universaldependencies.org/ro/dep/nmod).
 * This label is also used for the direct object which in Romanian language is preceded by the preposition _pe_
   to show that it names a person.
-  * Temporal modifiers are annotated as: [`nmod:tmod`](https://universaldependencies.org/languages/ro/dep/nmod); [`advmod:tmod`](https://universaldependencies.org/languages/ro/dep/advmod-tmod) or [`advcl:tcl`](https://universaldependencies.org/languages/ro/dep/advcl-tcl).
+  * Temporal modifiers are annotated as: [`nmod:tmod`](https://universaldependencies.org/ro/dep/nmod); [`advmod:tmod`](https://universaldependencies.org/ro/dep/advmod-tmod) or [`advcl:tcl`](https://universaldependencies.org/ro/dep/advcl-tcl).
 * Extra attention has to be paid to clitic forms of pronouns (accusative) and (dative). They can function as:
   * Core objects with weak form can be (`obj` or `iobj`): or `expl` if the `obj`. `iobj` is named also by a noun or another pronoun.
-  * The reflexive can be [`expl:pv`](https://universaldependencies.org/languages/ro/dep/expl), [`expl:impers`](https://universaldependencies.org/languages/ro/dep/expl), [`expl:poss`](https://universaldependencies.org/languages/ro/dep/expl-poss), [`expl:pass`](https://universaldependencies.org/languages/ro/dep/expl).
-* In passive clauses (both reflexive and periphrastic passive), the subject is labeled with [`nsubj:pass`](https://universaldependencies.org/languages/ro/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/languages/ro/dep/csubj-pass), respectively.
-  * The auxiliary verb in periphrastic passive is labeled [`aux:pass`](https://universaldependencies.org/languages/ro/dep/aux-pass).
-  * If the demoted agent is present, it has the form of a bare instrumental phrase and its relation is labeled [`nmod:agent`](https://universaldependencies.org/languages/ro/dep/nmod).
+  * The reflexive can be [`expl:pv`](https://universaldependencies.org/ro/dep/expl), [`expl:impers`](https://universaldependencies.org/ro/dep/expl), [`expl:poss`](https://universaldependencies.org/ro/dep/expl-poss), [`expl:pass`](https://universaldependencies.org/ro/dep/expl).
+* In passive clauses (both reflexive and periphrastic passive), the subject is labeled with [`nsubj:pass`](https://universaldependencies.org/ro/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/ro/dep/csubj-pass), respectively.
+  * The auxiliary verb in periphrastic passive is labeled [`aux:pass`](https://universaldependencies.org/ro/dep/aux-pass).
+  * If the demoted agent is present, it has the form of a bare instrumental phrase and its relation is labeled [`nmod:agent`](https://universaldependencies.org/ro/dep/nmod).
 
 **Source: `index.md` — Non-verbal Clauses** ([open full Romanian docs](/languages/ro/))
 

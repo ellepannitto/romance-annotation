@@ -46,13 +46,13 @@ Editable source on GitHub: [`docs/ud-structure/texts/12-features.md`](https://gi
 
 **Source: `index.md` — Nominal Features** ([open full Catalan docs](/languages/ca/))
 
-* Nominal words ([`NOUN`](https://universaldependencies.org/languages/ca/pos/NOUN), [`PROPN`](https://universaldependencies.org/u/pos/PROPN.html) and [`PRON`](https://universaldependencies.org/u/pos/PRON.html)) have an inherent [`Gender`](https://universaldependencies.org/u/feat/Gender.html) feature with one of two values: `Masc` or `Fem`.
-  * The following parts of speech inflect for `Gender` because they must agree with nouns: [`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ), [`DET`](https://universaldependencies.org/u/pos/DET.html).
+* Nominal words ([`NOUN`](https://universaldependencies.org/ca/pos/NOUN), [`PROPN`](https://universaldependencies.org/u/pos/PROPN.html) and [`PRON`](https://universaldependencies.org/u/pos/PRON.html)) have an inherent [`Gender`](https://universaldependencies.org/u/feat/Gender.html) feature with one of two values: `Masc` or `Fem`.
+  * The following parts of speech inflect for `Gender` because they must agree with nouns: [`ADJ`](https://universaldependencies.org/ca/pos/ADJ), [`DET`](https://universaldependencies.org/u/pos/DET.html).
     Only a subset of adjectives can inflect for gender. A large group of adjectives (e.g. _firal_ “fair” or _gran_ “big”)
     have just one form regardless of the gender of the modified noun. These adjectives have the
     gender feature empty.
 * The two values of the [`Number`](https://universaldependencies.org/u/feat/Number.html) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
-  [`NOUN`](https://universaldependencies.org/languages/ca/pos/NOUN), [`PROPN`](https://universaldependencies.org/u/pos/PROPN.html), [`PRON`](https://universaldependencies.org/u/pos/PRON.html), [`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ), [`DET`](https://universaldependencies.org/u/pos/DET.html), [`VERB`](https://universaldependencies.org/u/pos/VERB.html), [`AUX`](https://universaldependencies.org/u/pos/AUX.html) (finite and participles).
+  [`NOUN`](https://universaldependencies.org/ca/pos/NOUN), [`PROPN`](https://universaldependencies.org/u/pos/PROPN.html), [`PRON`](https://universaldependencies.org/u/pos/PRON.html), [`ADJ`](https://universaldependencies.org/ca/pos/ADJ), [`DET`](https://universaldependencies.org/u/pos/DET.html), [`VERB`](https://universaldependencies.org/u/pos/VERB.html), [`AUX`](https://universaldependencies.org/u/pos/AUX.html) (finite and participles).
 * [`Case`](https://universaldependencies.org/u/feat/Case.html) has three possible values: `Nom`, `Dat`, `Acc`.
   It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/u/pos/PRON.html)).
   The “case” (i.e., role w.r.t. predicates or other phrases) of other nominals is expressed using prepositions, not morphologically.
@@ -60,7 +60,7 @@ Editable source on GitHub: [`docs/ud-structure/texts/12-features.md`](https://gi
 
 **Source: `index.md` — Degree and Polarity** ([open full Catalan docs](/languages/ca/))
 
-* [`Degree`](https://universaldependencies.org/u/feat/Degree.html) applies to adjectives ([`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ)) and adverbs ([`ADV`](https://universaldependencies.org/languages/ca/pos/ADV)) and has one of three possible values: `Pos`, `Cmp`, `Abs`.
+* [`Degree`](https://universaldependencies.org/u/feat/Degree.html) applies to adjectives ([`ADJ`](https://universaldependencies.org/ca/pos/ADJ)) and adverbs ([`ADV`](https://universaldependencies.org/ca/pos/ADV)) and has one of three possible values: `Pos`, `Cmp`, `Abs`.
   The absolute superlative is marked morphologically on adjectives.
   Otherwise, the comparative and superlative of most adjectives is formed periphrastically,
   and `Degree=Cmp` is only used with a few irregular forms.
@@ -82,8 +82,8 @@ Editable source on GitHub: [`docs/ud-structure/texts/12-features.md`](https://gi
 **Source: `index.md` — Pronouns, Determiners, Quantifiers** ([open full Catalan docs](/languages/ca/))
 
 * [`PronType`](https://universaldependencies.org/u/feat/PronType.html) is used with pronouns ([`PRON`](https://universaldependencies.org/u/pos/PRON.html)) and determiners ([`DET`](https://universaldependencies.org/u/pos/DET.html)).
-* [`NumType`](https://universaldependencies.org/u/feat/NumType.html) is used with numerals ([`NUM`](https://universaldependencies.org/u/pos/NUM.html)), adjectives ([`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ)) and determiners ([`DET`](https://universaldependencies.org/u/pos/DET.html)).
-* `NumForm` is used with numerals ([`NUM`](https://universaldependencies.org/u/pos/NUM.html)) and adjectives ([`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ)).
+* [`NumType`](https://universaldependencies.org/u/feat/NumType.html) is used with numerals ([`NUM`](https://universaldependencies.org/u/pos/NUM.html)), adjectives ([`ADJ`](https://universaldependencies.org/ca/pos/ADJ)) and determiners ([`DET`](https://universaldependencies.org/u/pos/DET.html)).
+* `NumForm` is used with numerals ([`NUM`](https://universaldependencies.org/u/pos/NUM.html)) and adjectives ([`ADJ`](https://universaldependencies.org/ca/pos/ADJ)).
 * The [`Poss`](https://universaldependencies.org/u/feat/Poss.html) feature marks possessive personal determiners (e.g. _meu_ “my”),
   possessive personal pronouns (e.g. _meva_ “mine”).
 * The [`Reflex`](https://universaldependencies.org/u/feat/Reflex.html) feature is always used together with `PronType=Prs` and it marks reflexive pronouns.
@@ -111,32 +111,32 @@ Editable source on GitHub: [`docs/ud-structure/texts/12-features.md`](https://gi
 
 **Source: `index.md` — Nominal Features** ([open full Spanish docs](/languages/es/))
 
-* Nominal words ([`NOUN`](https://universaldependencies.org/languages/es/pos/NOUN), [`PROPN`](https://universaldependencies.org/languages/es/pos/PROPN) and [`PRON`](https://universaldependencies.org/languages/es/pos/PRON)) have an inherent [`Gender`](https://universaldependencies.org/languages/es/feat/Gender) feature with one of two values: `Masc` or `Fem`.
-  * The following parts of speech inflect for `Gender` because they must agree with nouns: [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ), [`DET`](https://universaldependencies.org/languages/es/pos/DET).
+* Nominal words ([`NOUN`](https://universaldependencies.org/es/pos/NOUN), [`PROPN`](https://universaldependencies.org/es/pos/PROPN) and [`PRON`](https://universaldependencies.org/es/pos/PRON)) have an inherent [`Gender`](https://universaldependencies.org/es/feat/Gender) feature with one of two values: `Masc` or `Fem`.
+  * The following parts of speech inflect for `Gender` because they must agree with nouns: [`ADJ`](https://universaldependencies.org/es/pos/ADJ), [`DET`](https://universaldependencies.org/es/pos/DET).
     Only a subset of adjectives can inflect for gender, with the suffix _-o_ indicating the masculine
     and _-a_ the feminine. A large group of adjectives (e.g. _grande_ “big” or _feliz_ “happy”)
     have just one form regardless of the gender of the modified noun. These adjectives have the
     gender feature empty.
-* The two values of the [`Number`](https://universaldependencies.org/languages/es/feat/Number) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
-  [`NOUN`](https://universaldependencies.org/languages/es/pos/NOUN), [`PROPN`](https://universaldependencies.org/languages/es/pos/PROPN), [`PRON`](https://universaldependencies.org/languages/es/pos/PRON), [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ), [`DET`](https://universaldependencies.org/languages/es/pos/DET), [`VERB`](https://universaldependencies.org/languages/es/pos/VERB), [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_) (finite and participles).
-* [`Case`](https://universaldependencies.org/languages/es/feat/Case) has 4 possible values: `Nom`, `Dat`, `Acc`, `Com`.
-  It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/languages/es/pos/PRON)).
+* The two values of the [`Number`](https://universaldependencies.org/es/feat/Number) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
+  [`NOUN`](https://universaldependencies.org/es/pos/NOUN), [`PROPN`](https://universaldependencies.org/es/pos/PROPN), [`PRON`](https://universaldependencies.org/es/pos/PRON), [`ADJ`](https://universaldependencies.org/es/pos/ADJ), [`DET`](https://universaldependencies.org/es/pos/DET), [`VERB`](https://universaldependencies.org/es/pos/VERB), [`AUX`](https://universaldependencies.org/es/pos/AUX_) (finite and participles).
+* [`Case`](https://universaldependencies.org/es/feat/Case) has 4 possible values: `Nom`, `Dat`, `Acc`, `Com`.
+  It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/es/pos/PRON)).
   The “case” (i.e., role w.r.t. predicates or other phrases) of other nominals is expressed using prepositions, not morphologically.
-* [`Definite`](https://universaldependencies.org/languages/es/feat/Definite) has 2 values: `Ind`, `Def`. It is used to distinguish the indefinite and definite articles ([`DET`](https://universaldependencies.org/languages/es/pos/DET)).
+* [`Definite`](https://universaldependencies.org/es/feat/Definite) has 2 values: `Ind`, `Def`. It is used to distinguish the indefinite and definite articles ([`DET`](https://universaldependencies.org/es/pos/DET)).
 
 **Source: `index.md` — Degree and Polarity** ([open full Spanish docs](/languages/es/))
 
-* [`Degree`](https://universaldependencies.org/languages/es/feat/Degree) applies to adjectives ([`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ)) and adverbs ([`ADV`](https://universaldependencies.org/languages/es/pos/ADV)) and has one of three possible values: `Pos`, `Cmp`, `Abs`.
+* [`Degree`](https://universaldependencies.org/es/feat/Degree) applies to adjectives ([`ADJ`](https://universaldependencies.org/es/pos/ADJ)) and adverbs ([`ADV`](https://universaldependencies.org/es/pos/ADV)) and has one of three possible values: `Pos`, `Cmp`, `Abs`.
   The absolute superlative is marked morphologically on adjectives.
   Otherwise, the comparative and superlative of most adjectives is formed periphrastically,
   and `Degree=Cmp` is only used with a few irregular forms.
-* [`Polarity`](https://universaldependencies.org/languages/es/feat/Polarity) is used to mark the negative particle _no,_ i.e., only the `Neg` value is used.
+* [`Polarity`](https://universaldependencies.org/es/feat/Polarity) is used to mark the negative particle _no,_ i.e., only the `Neg` value is used.
 
 **Source: `index.md` — Verbal Features** ([open full Spanish docs](/languages/es/))
 
 * Infinitives have only the `VerbForm=Inf` feature.
-* Finite verbs always have one of four values of [`Mood`](https://universaldependencies.org/languages/es/feat/Mood): `Ind`, `Imp`, `Sub` and `Cnd`.
-* Finite verbs can have one of four values of [`Tense`](https://universaldependencies.org/languages/es/feat/Tense): `Past`, `Imp`, `Pres`, `Fut`.
+* Finite verbs always have one of four values of [`Mood`](https://universaldependencies.org/es/feat/Mood): `Ind`, `Imp`, `Sub` and `Cnd`.
+* Finite verbs can have one of four values of [`Tense`](https://universaldependencies.org/es/feat/Tense): `Past`, `Imp`, `Pres`, `Fut`.
   * Imperative and conditional forms do not have the `Tense` feature.
     (In Spanish grammar, the conditional is itself often classified as a tense.
     However, it is a mood in Universal Dependencies.)
@@ -146,25 +146,25 @@ Editable source on GitHub: [`docs/ud-structure/texts/12-features.md`](https://gi
   And it is not needed for the perfect tenses because they are constructed periphrastically.
 * The [`Voice`](https://universaldependencies.org/u/feat/Voice.html) feature is not used in Spanish because the passive voice is expressed periphrastically.
 * Gerunds have only the `VerbForm=Ger` feature. They do not inflect for gender or number; the suffix is always _-ndo_.
-* Participles have `VerbForm=Part`, `Tense=Past`, [`Gender`](https://universaldependencies.org/languages/es/feat/Gender) (`Masc` or `Fem`), and [`Number`](https://universaldependencies.org/languages/es/feat/Number) (`Sing` or `Plur`).
+* Participles have `VerbForm=Part`, `Tense=Past`, [`Gender`](https://universaldependencies.org/es/feat/Gender) (`Masc` or `Fem`), and [`Number`](https://universaldependencies.org/es/feat/Number) (`Sing` or `Plur`).
   The gender and number is annotated also in periphrastic perfect constructions, where the form is obligatorily masculine singular.
 
 **Source: `index.md` — Pronouns, Determiners, Quantifiers** ([open full Spanish docs](/languages/es/))
 
-* [`PronType`](https://universaldependencies.org/languages/es/feat/PronType) is used with pronouns ([`PRON`](https://universaldependencies.org/languages/es/pos/PRON)) and determiners ([`DET`](https://universaldependencies.org/languages/es/pos/DET)).
-* [`NumType`](https://universaldependencies.org/languages/es/feat/NumType) is used with numerals ([`NUM`](https://universaldependencies.org/languages/es/pos/NUM)), adjectives ([`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ)) and determiners ([`DET`](https://universaldependencies.org/languages/es/pos/DET)).
-* [`NumForm`](https://universaldependencies.org/languages/es/feat/NumForm) is used with numerals ([`NUM`](https://universaldependencies.org/languages/es/pos/NUM)) and adjectives ([`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ)).
-* The [`Poss`](https://universaldependencies.org/languages/es/feat/Poss) feature marks possessive personal determiners (e.g. _mi_ “my”),
+* [`PronType`](https://universaldependencies.org/es/feat/PronType) is used with pronouns ([`PRON`](https://universaldependencies.org/es/pos/PRON)) and determiners ([`DET`](https://universaldependencies.org/es/pos/DET)).
+* [`NumType`](https://universaldependencies.org/es/feat/NumType) is used with numerals ([`NUM`](https://universaldependencies.org/es/pos/NUM)), adjectives ([`ADJ`](https://universaldependencies.org/es/pos/ADJ)) and determiners ([`DET`](https://universaldependencies.org/es/pos/DET)).
+* [`NumForm`](https://universaldependencies.org/es/feat/NumForm) is used with numerals ([`NUM`](https://universaldependencies.org/es/pos/NUM)) and adjectives ([`ADJ`](https://universaldependencies.org/es/pos/ADJ)).
+* The [`Poss`](https://universaldependencies.org/es/feat/Poss) feature marks possessive personal determiners (e.g. _mi_ “my”),
   possessive personal pronouns (e.g. _mío_ “mine”), and
   possessive interrogative or relative determiners (e.g. _cuyo_ “whose”).
-* The [`Reflex`](https://universaldependencies.org/languages/es/feat/Reflex) feature is always used together with `PronType=Prs` and it marks reflexive pronouns _(me, te, se, nos, os)._
+* The [`Reflex`](https://universaldependencies.org/es/feat/Reflex) feature is always used together with `PronType=Prs` and it marks reflexive pronouns _(me, te, se, nos, os)._
   Note that their forms in the first and second person are ambiguous with irreflexive accusative forms, and the `Reflex` feature
   must be decided by context.
-* [`Person`](https://universaldependencies.org/languages/es/feat/Person) is a lexical feature of personal pronouns ([`PRON`](https://universaldependencies.org/languages/es/pos/PRON)) and has three values, `1`, `2` and `3`.
-  With personal possessive determiners ([`DET`](https://universaldependencies.org/languages/es/pos/DET)), the feature actually encodes the person of the possessor.
+* [`Person`](https://universaldependencies.org/es/feat/Person) is a lexical feature of personal pronouns ([`PRON`](https://universaldependencies.org/es/pos/PRON)) and has three values, `1`, `2` and `3`.
+  With personal possessive determiners ([`DET`](https://universaldependencies.org/es/pos/DET)), the feature actually encodes the person of the possessor.
   Person is not marked on other types of pronouns and on nouns, although they can be almost always interpreted as the 3rd person.
-  * As a cross-reference to subject, person is also marked on finite verbs ([`VERB`](https://universaldependencies.org/languages/es/pos/VERB), [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_)).
-* The [`Polite`](https://universaldependencies.org/languages/es/feat/Polite) feature distinguishes informal second-person pronouns (_tú, vosotros,_ `Polite=Infm`)
+  * As a cross-reference to subject, person is also marked on finite verbs ([`VERB`](https://universaldependencies.org/es/pos/VERB), [`AUX`](https://universaldependencies.org/es/pos/AUX_)).
+* The [`Polite`](https://universaldependencies.org/es/feat/Polite) feature distinguishes informal second-person pronouns (_tú, vosotros,_ `Polite=Infm`)
   from the formal _usted, ustedes_ (`Polite=Form`).
 * There is one [layered feature](https://universaldependencies.org/u/overview/feat-layers.html), [Number[psor]]().
   It appears with possessive determiners and encodes the lexical number of the possessor.
@@ -184,39 +184,39 @@ Editable source on GitHub: [`docs/ud-structure/texts/12-features.md`](https://gi
 
 **Source: `index.md` — Nominal Features** ([open full French docs](/languages/fr/))
 
-* Nominal words ([`NOUN`](https://universaldependencies.org/languages/fr/pos/NOUN), [`PROPN`](https://universaldependencies.org/languages/fr/pos/PROPN) and [`PRON`](https://universaldependencies.org/languages/fr/pos/PRON)) have an inherent [`Gender`](https://universaldependencies.org/languages/fr/feat/Gender) feature with one of two values: `Masc` or `Fem`.
-* The two values of the [`Number`](https://universaldependencies.org/languages/fr/feat/Number) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
-  [`NOUN`](https://universaldependencies.org/languages/fr/pos/NOUN), [`PROPN`](https://universaldependencies.org/languages/fr/pos/PROPN), [`PRON`](https://universaldependencies.org/languages/fr/pos/PRON), [`ADJ`](https://universaldependencies.org/languages/fr/pos/ADJ), [`DET`](https://universaldependencies.org/languages/fr/pos/DET), [`VERB`](https://universaldependencies.org/languages/fr/pos/VERB), [`AUX`](https://universaldependencies.org/languages/fr/pos/AUX_) (finite and participles).
+* Nominal words ([`NOUN`](https://universaldependencies.org/fr/pos/NOUN), [`PROPN`](https://universaldependencies.org/fr/pos/PROPN) and [`PRON`](https://universaldependencies.org/fr/pos/PRON)) have an inherent [`Gender`](https://universaldependencies.org/fr/feat/Gender) feature with one of two values: `Masc` or `Fem`.
+* The two values of the [`Number`](https://universaldependencies.org/fr/feat/Number) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
+  [`NOUN`](https://universaldependencies.org/fr/pos/NOUN), [`PROPN`](https://universaldependencies.org/fr/pos/PROPN), [`PRON`](https://universaldependencies.org/fr/pos/PRON), [`ADJ`](https://universaldependencies.org/fr/pos/ADJ), [`DET`](https://universaldependencies.org/fr/pos/DET), [`VERB`](https://universaldependencies.org/fr/pos/VERB), [`AUX`](https://universaldependencies.org/fr/pos/AUX_) (finite and participles).
 * [`Case`](https://universaldependencies.org/u/feat/Case.html) has 4 possible values: `Nom`, `Dat`, `Acc`, `Com`.
-  It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/languages/fr/pos/PRON)).
+  It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/fr/pos/PRON)).
   The “case” (i.e., role w.r.t. predicates or other phrases) of other nominals is expressed using prepositions, not morphologically.
-* [`Definite`](https://universaldependencies.org/languages/fr/feat/Definite) has 2 values: `Ind`, `Def`. It is used to distinguish the indefinite and definite articles ([`DET`](https://universaldependencies.org/languages/fr/pos/DET)).
+* [`Definite`](https://universaldependencies.org/fr/feat/Definite) has 2 values: `Ind`, `Def`. It is used to distinguish the indefinite and definite articles ([`DET`](https://universaldependencies.org/fr/pos/DET)).
 
 **Source: `index.md` — Polarity** ([open full French docs](/languages/fr/))
 
-- [`Polarity`](https://universaldependencies.org/languages/fr/feat/Polarity) is used only with the `Neg` value to mark the negative adverbs _ne_, _pas_, _plus_, _jamais_.
+- [`Polarity`](https://universaldependencies.org/fr/feat/Polarity) is used only with the `Neg` value to mark the negative adverbs _ne_, _pas_, _plus_, _jamais_.
 
 **Source: `index.md` — Verbal Features** ([open full French docs](/languages/fr/))
 
 - Infinitives only have the `VerbForm=Inf` feature.
-- Finite verbs always have one of the four values of [`Mood`](https://universaldependencies.org/languages/fr/feat/Mood): `Ind`, `Imp`, `Sub` and `Cnd`.
-- Finite verbs can have one of four values of [`Tense`](https://universaldependencies.org/languages/fr/feat/Tense): `Past`, `Imp`, `Pres`, `Fut`.
-- Past participles have `VerbForm=Part`, `Tense=Past`, [`Gender`](https://universaldependencies.org/languages/fr/feat/Gender) (`Masc` or `Fem`), and [`Number`](https://universaldependencies.org/languages/fr/feat/Number) (`Sing` or `Plur`).
+- Finite verbs always have one of the four values of [`Mood`](https://universaldependencies.org/fr/feat/Mood): `Ind`, `Imp`, `Sub` and `Cnd`.
+- Finite verbs can have one of four values of [`Tense`](https://universaldependencies.org/fr/feat/Tense): `Past`, `Imp`, `Pres`, `Fut`.
+- Past participles have `VerbForm=Part`, `Tense=Past`, [`Gender`](https://universaldependencies.org/fr/feat/Gender) (`Masc` or `Fem`), and [`Number`](https://universaldependencies.org/fr/feat/Number) (`Sing` or `Plur`).
 
 **Source: `index.md` — Pronouns, Determiners, Quantifiers** ([open full French docs](/languages/fr/))
 
-- [`PronType`](https://universaldependencies.org/languages/fr/feat/PronType) is used with pronouns ([`PRON`](https://universaldependencies.org/languages/fr/pos/PRON)) and determiners ([`DET`](https://universaldependencies.org/languages/fr/pos/DET)).
-- [`NumType`](https://universaldependencies.org/languages/fr/feat/NumType) is used with numerals ([`NUM`](https://universaldependencies.org/languages/fr/pos/NUM)) and adjectives ([`ADJ`](https://universaldependencies.org/languages/fr/pos/ADJ)).
+- [`PronType`](https://universaldependencies.org/fr/feat/PronType) is used with pronouns ([`PRON`](https://universaldependencies.org/fr/pos/PRON)) and determiners ([`DET`](https://universaldependencies.org/fr/pos/DET)).
+- [`NumType`](https://universaldependencies.org/fr/feat/NumType) is used with numerals ([`NUM`](https://universaldependencies.org/fr/pos/NUM)) and adjectives ([`ADJ`](https://universaldependencies.org/fr/pos/ADJ)).
 - The `Poss=Yes` feature marks possessive personal determiners (e.g. _mon_ “my”),
-- The `Reflex=Yes` feature is always used on [`PRON`](https://universaldependencies.org/languages/fr/pos/PRON) together with `PronType=Prs` and it marks reflexive pronouns (_me_, _te_, _se_, _nous_, _vous_).
-- [`Person`](https://universaldependencies.org/languages/fr/feat/Person) is a lexical feature of personal pronouns ([`PRON`](https://universaldependencies.org/languages/fr/pos/PRON)) and has three values, `1`, `2` and `3`.
+- The `Reflex=Yes` feature is always used on [`PRON`](https://universaldependencies.org/fr/pos/PRON) together with `PronType=Prs` and it marks reflexive pronouns (_me_, _te_, _se_, _nous_, _vous_).
+- [`Person`](https://universaldependencies.org/fr/feat/Person) is a lexical feature of personal pronouns ([`PRON`](https://universaldependencies.org/fr/pos/PRON)) and has three values, `1`, `2` and `3`.
   Person is not marked on other types of pronouns and on nouns, although they can be almost always interpreted as the 3rd person.
-  - As a cross-reference to subject, person is also marked on finite verbs ([`VERB`](https://universaldependencies.org/languages/fr/pos/VERB), [`AUX`](https://universaldependencies.org/languages/fr/pos/AUX_)).
+  - As a cross-reference to subject, person is also marked on finite verbs ([`VERB`](https://universaldependencies.org/fr/pos/VERB), [`AUX`](https://universaldependencies.org/fr/pos/AUX_)).
 - [layered features](https://universaldependencies.org/u/overview/feat-layers.html) [Number[psor]]() and [Person[psor]]() are used on possessive personal determiners to indicate possessor related features.
 
 Note that since version 2.17, the four treebanks built from SUD (GSD, Sequoia, ParisStories and Rhapsodie) use a more detailed feature system: 
  - `Number[cxtx]` and `Gender[cxtx]` when the corresponding feature is not morphologically marked but can be inferred from the context.
- - `Number[lex]` and `Gender[lex]` when the corresponding feature is lexical and not morphological , such as the [`Gender`](https://universaldependencies.org/languages/fr/feat/Gender) of nouns
+ - `Number[lex]` and `Gender[lex]` when the corresponding feature is lexical and not morphological , such as the [`Gender`](https://universaldependencies.org/fr/feat/Gender) of nouns
  - `Tense[denom]`, which is used for denominative features (associated with `VerbForm=Part`).
 See the following paper for more details:
 > Sylvain Kahane, Bruno Guillaume, Léna Brun, and Simeng Song. 2025. [Status of morphosyntactic features Illustration with written and spoken French UD treebanks](https://aclanthology.org/2025.tlt-1.18/). In Proceedings of the 23rd International Workshop on Treebanks and Linguistic Theories (TLT, SyntaxFest 2025), pages 154–159, Ljubljana, Slovenia. Association for Computational Linguistics.
@@ -254,12 +254,12 @@ For more information, see the README file of each Galician UD treebank.
 
 **Source: `index.md` — Features** ([open full Italian docs](/languages/it/))
 
-* Nouns have inherent [`Gender`](https://universaldependencies.org/languages/it/feat/Gender) (Masc or Fem) and inflect for [`Number`](https://universaldependencies.org/languages/it/feat/Number) (Sing or Plur).
-* Verbs inflect for [`Mood`](https://universaldependencies.org/languages/it/feat/Mood) (indicative, imperative, conditional, subjunctive); for [`Tense`](https://universaldependencies.org/languages/it/feat/Tense) (past, present, future or imperfect). There are three types of nonfinite forms: infinitives, participles (present and past), and gerund [`VerbForm`](https://universaldependencies.org/languages/it/feat/VerbForm).
-* Adjectives agree with nouns (in both attributive and predicate position) with respect to the features [`Gender`](https://universaldependencies.org/languages/it/feat/Gender) and [`Number`](https://universaldependencies.org/languages/it/feat/Number). In addition, many adjectives inflect for [`Degree`](https://universaldependencies.org/languages/it/feat/Degree) (comparative and superlative).
-* Adverbs inflect only for [`Degree`](https://universaldependencies.org/languages/it/feat/Degree).
-* Pronouns, determiners, pronominal numerals (quantifiers) and pronominal adverbs may be further specified by the [`PronType`](https://universaldependencies.org/languages/it/feat/PronType) feature. The boolean feature [`Reflex`](https://universaldependencies.org/languages/it/feat/Reflex) applies to reflexive pronouns. The value [`Clitic`](https://universaldependencies.org/languages/it/feat/Clitic) is used for marking clitic pronouns;
-* Determiners agree with nouns in the same way as adjectives. They can be definite or indefinite [`Definite`](https://universaldependencies.org/languages/it/feat/Definite).
+* Nouns have inherent [`Gender`](https://universaldependencies.org/it/feat/Gender) (Masc or Fem) and inflect for [`Number`](https://universaldependencies.org/it/feat/Number) (Sing or Plur).
+* Verbs inflect for [`Mood`](https://universaldependencies.org/it/feat/Mood) (indicative, imperative, conditional, subjunctive); for [`Tense`](https://universaldependencies.org/it/feat/Tense) (past, present, future or imperfect). There are three types of nonfinite forms: infinitives, participles (present and past), and gerund [`VerbForm`](https://universaldependencies.org/it/feat/VerbForm).
+* Adjectives agree with nouns (in both attributive and predicate position) with respect to the features [`Gender`](https://universaldependencies.org/it/feat/Gender) and [`Number`](https://universaldependencies.org/it/feat/Number). In addition, many adjectives inflect for [`Degree`](https://universaldependencies.org/it/feat/Degree) (comparative and superlative).
+* Adverbs inflect only for [`Degree`](https://universaldependencies.org/it/feat/Degree).
+* Pronouns, determiners, pronominal numerals (quantifiers) and pronominal adverbs may be further specified by the [`PronType`](https://universaldependencies.org/it/feat/PronType) feature. The boolean feature [`Reflex`](https://universaldependencies.org/it/feat/Reflex) applies to reflexive pronouns. The value [`Clitic`](https://universaldependencies.org/it/feat/Clitic) is used for marking clitic pronouns;
+* Determiners agree with nouns in the same way as adjectives. They can be definite or indefinite [`Definite`](https://universaldependencies.org/it/feat/Definite).
 
 **Dedicated `feat/` pages (15)**: [`Clitic`](/languages/it/feat/Clitic), [`Definite`](/languages/it/feat/Definite), [`Degree`](/languages/it/feat/Degree), [`ExtPos`](/languages/it/feat/ExtPos), [`Foreign`](/languages/it/feat/Foreign), [`Gender`](/languages/it/feat/Gender), [`Mood`](/languages/it/feat/Mood), [`NumType`](/languages/it/feat/NumType), [`Number`](/languages/it/feat/Number), [`Person`](/languages/it/feat/Person), [`Poss`](/languages/it/feat/Poss), [`PronType`](/languages/it/feat/PronType), [`Reflex`](/languages/it/feat/Reflex), [`Tense`](/languages/it/feat/Tense), [`VerbForm`](/languages/it/feat/VerbForm)
 
@@ -329,16 +329,16 @@ Morphological features are included in all corpora, partially in some cases. In 
   adjectives and determiners and encode the lexical gender/number of the possessor. The extra layer
   is needed to distinguish these lexical features from the inflectional gender and number that mark
   agreement with the modified (possessed) noun.
-* [`Strength`](https://universaldependencies.org/languages/ro/feat/Strength) distinguishes strong (independent) and weak (clitic) forms of personal pronouns.
+* [`Strength`](https://universaldependencies.org/ro/feat/Strength) distinguishes strong (independent) and weak (clitic) forms of personal pronouns.
 
 **Source: `index.md` — Other Features** ([open full Romanian docs](/languages/ro/))
 
 * Besides the layered features listed above, there are several other language-specific features:
-  * [`Compound`](https://universaldependencies.org/languages/ro/feat/Compound) is a boolean feature that marks prepositions and conjunctions that can be
+  * [`Compound`](https://universaldependencies.org/ro/feat/Compound) is a boolean feature that marks prepositions and conjunctions that can be
     etymologically explained as fusions of multiple words.
-  * [`PartType`](https://universaldependencies.org/languages/ro/feat/PartType) distinguishes particles that mark the infinitive and those that mark the subjunctive.
-  * [`Position`](https://universaldependencies.org/languages/ro/feat/Position) distinguishes prenominal and postnominal determiners.
-  * [`Variant`](https://universaldependencies.org/languages/ro/feat/Variant)
+  * [`PartType`](https://universaldependencies.org/ro/feat/PartType) distinguishes particles that mark the infinitive and those that mark the subjunctive.
+  * [`Position`](https://universaldependencies.org/ro/feat/Position) distinguishes prenominal and postnominal determiners.
+  * [`Variant`](https://universaldependencies.org/ro/feat/Variant)
     * `Variant=Long` distinguishes long forms of infinitives and negative imperatives in nonstandard Romanian.
     * `Variant=Short` distinguishes the words written with hyphen, whish loss some characters in RRT.
 
@@ -354,8 +354,8 @@ Morphological features are included in all corpora, partially in some cases. In 
 * Nouns have [`Gender`](https://universaldependencies.org/u/feat/Gender.html) (`Masc` or `Fem`) and [`Number`](https://universaldependencies.org/u/feat/Number.html) (`Sing` or `Plur`). Adjectives, articles, and many pronouns show the same agreement features.
 * Finite verbs bear `VerbForm=Fin`, [`Mood`](https://universaldependencies.org/u/feat/Mood.html), [`Person`](https://universaldependencies.org/u/feat/Person.html), and [`Number`](https://universaldependencies.org/u/feat/Number.html). Indicative and subjunctive forms also bear [`Tense`](https://universaldependencies.org/u/feat/Tense.html); conditionals (`Mood=Cnd`) and imperatives (`Mood=Imp`) do not.
 * Infinitives carry `Tense=Pres|VerbForm=Inf`; gerunds carry `Tense=Pres|VerbForm=Ger`; and verbal past participles carry `Tense=Past|VerbForm=Part`.
-* Positive degree is unmarked; see [`Degree`](https://universaldependencies.org/languages/lij/feat/Degree) for the other values.
-* [`Style`](https://universaldependencies.org/languages/lij/feat/Style) marks expressive spellings (`Expr`) and vernacular forms (`Vrnc`).
+* Positive degree is unmarked; see [`Degree`](https://universaldependencies.org/lij/feat/Degree) for the other values.
+* [`Style`](https://universaldependencies.org/lij/feat/Style) marks expressive spellings (`Expr`) and vernacular forms (`Vrnc`).
 
 **Dedicated `feat/` pages (2)**: [`Degree`](/languages/lij/feat/Degree), [`Style`](/languages/lij/feat/Style)
 

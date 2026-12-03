@@ -22,7 +22,7 @@ nsubj:caus(venir,Il)
 obj:agent(venir,la)
 ```
 
-The infinitive verb governs the syntactical subject of the sentence (i.e. the causer) with a [`nsubj:caus`](https://universaldependencies.org/languages/fr/dep/nsubj-caus) relation and the causative verb with an [`aux:caus`](https://universaldependencies.org/languages/fr/dep/aux-caus) relation.
+The infinitive verb governs the syntactical subject of the sentence (i.e. the causer) with a [`nsubj:caus`](https://universaldependencies.org/fr/dep/nsubj-caus) relation and the causative verb with an [`aux:caus`](https://universaldependencies.org/fr/dep/aux-caus) relation.
 
 N.B.: For more details about the analysis of causatives see [this page](http://universaldependencies.org/fr/specific-syntax.html#causative).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:39:01 CET -->

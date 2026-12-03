@@ -6,7 +6,7 @@
 This relation is used only in **UD_French-Spoken**: the `parataxis:insert` relation is used for parenthetical clauses which could not be considered as independent sentences, since they are not saturated.
 In French such clauses can usually be found in formal writings (news, tales etc.). They are also typically caracterized by an inversion of the subject.
 
-N.B.: When the parenthetical clause is saturated, the [`parataxis:parenth`](https://universaldependencies.org/languages/fr/dep/parataxis-parenth) relation is more appropriate.
+N.B.: When the parenthetical clause is saturated, the [`parataxis:parenth`](https://universaldependencies.org/fr/dep/parataxis-parenth) relation is more appropriate.
 
 ```sdparse
 Demain, déclara gravement Mathilde, il faudra partir dès l'aube. \n Tommorow, Mathilde declared gravely, we must leave at dawn.

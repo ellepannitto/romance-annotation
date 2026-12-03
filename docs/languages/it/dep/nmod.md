@@ -10,7 +10,7 @@ nmod(migliaia, casi)
 nmod(casi, genere)
 ```
 
-From **v2**, nominal modifiers that depend on a verb, adverb or adjective are covered by the new [`obl`](https://universaldependencies.org/languages/it/dep/obl):
+From **v2**, nominal modifiers that depend on a verb, adverb or adjective are covered by the new [`obl`](https://universaldependencies.org/it/dep/obl):
 
 ```sdparse
 Da il '93 dirige il Festival di Taormina 

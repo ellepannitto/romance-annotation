@@ -11,7 +11,7 @@ modifier_ covers constituents that function like adverbs regardless
 whether they are realized by adverbs, adpositional phrases, or nouns
 in particular morphological [cases](u-feat/Case).  We differentiate
 adverbials realized as adverbs _(advmod)_ and adverbials realized by
-noun phrases or adpositional phrases ([`nmod`](https://universaldependencies.org/languages/pt/dep/nmod)).
+noun phrases or adpositional phrases ([`nmod`](https://universaldependencies.org/pt/dep/nmod)).
 
 ```sdparse
 Seca afeta pouco a produção de grãos.

@@ -1,5 +1,5 @@
 The `nmod` relation is used for nominal dependents of another noun or noun phrase and functionally corresponds to an attribute, or genitive complement.
-Nominal dependents of verbs, adjectives, and adverbs are covered by the [`obl`](https://universaldependencies.org/languages/fro/dep/obl) relation.
+Nominal dependents of verbs, adjectives, and adverbs are covered by the [`obl`](https://universaldependencies.org/fro/dep/obl) relation.
 
 ```conllu
 # visual-style 9 11 nmod	color:blue

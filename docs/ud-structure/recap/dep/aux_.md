@@ -75,10 +75,10 @@ Only **UD_French-ParTUT** uses a few other modal verbs as auxiliaries: _pouvoir_
 
 The dependency `aux` is used in **UD_French-Spoken** and in **UD_French-FTB** for tense auxiliaries only.
 **UD_French-ParTUT** uses the dependency `aux` for tense and for modal verbs.
-Tense auxiliaries are annotated with the [`aux:tense`](https://universaldependencies.org/languages/fr/dep/aux-tense) relations in the four other French treebanks.
+Tense auxiliaries are annotated with the [`aux:tense`](https://universaldependencies.org/fr/dep/aux-tense) relations in the four other French treebanks.
 
-For the passive [voice](u-feat/Voice), the relation is not labeled `aux` but [`aux:pass`](https://universaldependencies.org/languages/fr/dep/aux-pass).
-For the causative auxiliary _faire_, the relation is [`aux:caus`](https://universaldependencies.org/languages/fr/dep/aux-caus).
+For the passive [voice](u-feat/Voice), the relation is not labeled `aux` but [`aux:pass`](https://universaldependencies.org/fr/dep/aux-pass).
+For the causative auxiliary _faire_, the relation is [`aux:caus`](https://universaldependencies.org/fr/dep/aux-caus).
 
 In French, both _être_ and _avoir_ can be used as tense auxiliaries.
 
@@ -144,7 +144,7 @@ dovrà sparire la figura
 aux(sparire, dovrà)
 ```
 
-Note that the auxiliary verb used to construct the passive voice is not labeled <code>aux</code> but [`aux:pass`](https://universaldependencies.org/languages/it/dep/aux-pass).
+Note that the auxiliary verb used to construct the passive voice is not labeled <code>aux</code> but [`aux:pass`](https://universaldependencies.org/it/dep/aux-pass).
 
 </details>
 

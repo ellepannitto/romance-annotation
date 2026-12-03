@@ -51,7 +51,7 @@ In Spanish, we recognize these two subclasses as subordinating conjunctions:
 * Complementizers, such as _como_ "like", _que_ "that", _mientras_ "while", _si_ "if".
 * Adverbial clause introducers, such as _como_ "like", _cuando_ "when", _ya que_ "since" or _porque_ "because" when introducing a clause, not a nominal.
 
-For coordinating conjunctions, see [`CCONJ`](https://universaldependencies.org/languages/es/pos/CCONJ).
+For coordinating conjunctions, see [`CCONJ`](https://universaldependencies.org/es/pos/CCONJ).
 
 </details>
 
@@ -88,7 +88,7 @@ We recognize these two subclasses as subordinating conjunctions:
 * Complementizers, _come_ "like", _che_ "that", _mentre_ "while", _se_ "if"
 * Adverbial clause introducers, _come_ "like", _quando_ "when", _poiché, perché_ "since", or _prima_ "before" (when introducing a clause not a nominal)
 
-For _coordinating conjunctions_ see [`CCONJ`](https://universaldependencies.org/languages/it/pos/CCONJ).
+For _coordinating conjunctions_ see [`CCONJ`](https://universaldependencies.org/it/pos/CCONJ).
 
 **Corresponding language-specific part-of-speech tags**
 
@@ -114,7 +114,7 @@ by making one of them a constituent of the other. The subordinating
 conjunction typically marks the incorporated constituent which has the
 status of a (subordinate) clause.
 
-For _coordinating conjunctions,_ see [`CCONJ`](https://universaldependencies.org/languages/pt/pos/CCONJ).
+For _coordinating conjunctions,_ see [`CCONJ`](https://universaldependencies.org/pt/pos/CCONJ).
 
 **Examples**
 

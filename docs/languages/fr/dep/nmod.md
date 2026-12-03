@@ -31,5 +31,5 @@ nmod(tour,monde)
 case(monde,du)
 ```
 
-N.B.: Apart from the usual `nmod` relation, **UD_French-Spoken** also uses the [`nmod:appos`](https://universaldependencies.org/languages/fr/dep/nmod-appos) relation for nominal modifiers which are not introduced by a preposition.
+N.B.: Apart from the usual `nmod` relation, **UD_French-Spoken** also uses the [`nmod:appos`](https://universaldependencies.org/fr/dep/nmod-appos) relation for nominal modifiers which are not introduced by a preposition.
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:52 CET -->

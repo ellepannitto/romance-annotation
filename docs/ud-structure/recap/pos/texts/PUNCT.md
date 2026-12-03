@@ -26,7 +26,7 @@ Punctuation is not taken to include logograms such as _$_, _%_, and _§_, which 
 
 Punctuation marks are non-alphabetical characters and character groups used in many languages to delimit linguistic units in printed text.
 
-Punctuation is not taken to include logograms such as _$_, _%_, and _§_, which are instead tagged as [`SYM`](https://universaldependencies.org/languages/es/pos/SYM).
+Punctuation is not taken to include logograms such as _$_, _%_, and _§_, which are instead tagged as [`SYM`](https://universaldependencies.org/es/pos/SYM).
 
 **Examples**
 
@@ -67,7 +67,7 @@ Punctuation marks are non-alphabetical characters and character groups
 used to delimit linguistic units in printed text.
 
 Punctuation is not taken to include logograms such as _$_, _%_, and
-_§_, which are instead tagged as [`SYM`](https://universaldependencies.org/languages/it/pos/SYM).
+_§_, which are instead tagged as [`SYM`](https://universaldependencies.org/it/pos/SYM).
 
 **Examples**
 
@@ -86,7 +86,7 @@ Punctuation marks are non-alphabetical characters and character groups
 used in many languages to delimit linguistic units in printed text.
 
 Punctuation is not taken to include logograms such as _$_, _%_, and
-_§_, which are instead tagged as [`SYM`](https://universaldependencies.org/languages/pt/pos/SYM).
+_§_, which are instead tagged as [`SYM`](https://universaldependencies.org/pt/pos/SYM).
 
 **Examples**
 

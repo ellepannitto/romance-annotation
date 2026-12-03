@@ -6,7 +6,7 @@
 A coordinating conjunction relation holds between the head conjunct of a coordinate structure and any of the coordinating conjunction involved in the structure.
 This also includes the first element in paired conjunctions like _ni_…_ni_ (_neither_…_nor_).
 Note that we never treat punctuation as coordinating conjunctions.
-For more on coordination, see the French [`conj`](https://universaldependencies.org/languages/fr/dep/conj) relation as well as the universal dependency page (`u-dep/conj`).
+For more on coordination, see the French [`conj`](https://universaldependencies.org/fr/dep/conj) relation as well as the universal dependency page (`u-dep/conj`).
 
 ```sdparse
 1500 euros par an et par enfant \n 1500 euros per child and per year

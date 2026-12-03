@@ -5,7 +5,7 @@
 
 ### Definition
 
-The euphonic particle _l’_, which occurs before vowel-initial finite verb forms, is annotated as a separate `PART` token with lemma `l'` and no morphological features. It attaches to the head of its clause with [`dep`](https://universaldependencies.org/languages/lij/dep/dep).
+The euphonic particle _l’_, which occurs before vowel-initial finite verb forms, is annotated as a separate `PART` token with lemma `l'` and no morphological features. It attaches to the head of its clause with [`dep`](https://universaldependencies.org/lij/dep/dep).
 
 ### Example
 

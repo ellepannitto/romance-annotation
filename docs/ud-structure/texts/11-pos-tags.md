@@ -31,21 +31,21 @@ This is an overview only. For more detailed discussion and examples, see the lis
 * Spanish uses all 17 universal POS categories, including particles ([`PART`](https://universaldependencies.org/u/pos/PART.html)).
 * The only word to be tagged as particle is _no_ “not”.
 * TODO: rules for the PRON vs. DET distinction.
-* Spanish auxiliary verbs ([`AUX`](https://universaldependencies.org/languages/es/pos/AUX_)) are:
+* Spanish auxiliary verbs ([`AUX`](https://universaldependencies.org/es/pos/AUX_)) are:
   * _ser_ and _estar_ “to be”, used as copulas
   * _ser_ “to be” for the passive (_la sentencia fue publicada_ “the sentence was published”)
   * _estar_ “to be” for the progressive (_mis hijos están estudiando inglés_ “my children are studying English”)
   * _haber_ “to be/have” for the perfect tenses (_ha venido hoy_ “he came today”)
-* There are four main (de)verbal forms, distinguished by the UPOS tag and the value of the [`VerbForm`](https://universaldependencies.org/languages/es/feat/VerbForm) feature:
-  * Infinitive `Inf`, tagged [`VERB`](https://universaldependencies.org/languages/es/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_), e.g. _estudiar_ “to study”.
-  * Finite verb `Fin`, tagged [`VERB`](https://universaldependencies.org/languages/es/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_), e.g. _estudio_ “I study”.
-  * Participle `Part`, tagged [`VERB`](https://universaldependencies.org/languages/es/pos/VERB), [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_) or [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ), e.g. _estudiado_ “studied”.
+* There are four main (de)verbal forms, distinguished by the UPOS tag and the value of the [`VerbForm`](https://universaldependencies.org/es/feat/VerbForm) feature:
+  * Infinitive `Inf`, tagged [`VERB`](https://universaldependencies.org/es/pos/VERB) or [`AUX`](https://universaldependencies.org/es/pos/AUX_), e.g. _estudiar_ “to study”.
+  * Finite verb `Fin`, tagged [`VERB`](https://universaldependencies.org/es/pos/VERB) or [`AUX`](https://universaldependencies.org/es/pos/AUX_), e.g. _estudio_ “I study”.
+  * Participle `Part`, tagged [`VERB`](https://universaldependencies.org/es/pos/VERB), [`AUX`](https://universaldependencies.org/es/pos/AUX_) or [`ADJ`](https://universaldependencies.org/es/pos/ADJ), e.g. _estudiado_ “studied”.
   * Gerund `Ger` (Spanish _gerundio_) or present participle, e.g. _estudiando_ “studying”.
     The gerund can be used as a present participle together with the auxiliary _estar_:
     _Adidas está ayudando a limpiar los océanos._ “Adidas is helping to clean up the oceans.”
-    It can also be used with a pseudo-copular verb such as _seguir_, in which case it is attached to the pseudo-copula as its [`xcomp`](https://universaldependencies.org/languages/es/dep/xcomp):
+    It can also be used with a pseudo-copular verb such as _seguir_, in which case it is attached to the pseudo-copula as its [`xcomp`](https://universaldependencies.org/es/dep/xcomp):
     _Este gobierno seguirá teniendo que trabajar con él._ “This government will still have to work with him.”
-    Finally, it can be used as a converb, in which case it is attached to the main verb as [`advcl`](https://universaldependencies.org/languages/es/dep/advcl):
+    Finally, it can be used as a converb, in which case it is attached to the main verb as [`advcl`](https://universaldependencies.org/es/dep/advcl):
     _Lo obtiene viendo a sus amigos._ “She obtains it seeing her friends.”
 
 **Dedicated `pos/` pages (16)**: [`ADJ`](/languages/es/pos/ADJ), [`ADP`](/languages/es/pos/ADP), [`ADV`](/languages/es/pos/ADV), [`AUX`](/languages/es/pos/AUX_), [`CCONJ`](/languages/es/pos/CCONJ), [`DET`](/languages/es/pos/DET), [`INTJ`](/languages/es/pos/INTJ), [`NOUN`](/languages/es/pos/NOUN), [`NUM`](/languages/es/pos/NUM), [`PRON`](/languages/es/pos/PRON), [`PROPN`](/languages/es/pos/PROPN), [`PUNCT`](/languages/es/pos/PUNCT), [`SCONJ`](/languages/es/pos/SCONJ), [`SYM`](/languages/es/pos/SYM), [`VERB`](/languages/es/pos/VERB), [`X`](/languages/es/pos/X)
@@ -58,8 +58,8 @@ This is an overview only. For more detailed discussion and examples, see the lis
 and [French features](/languages/fr/feat/).
 
 French uses all 17 universal POS categories:
-  - ([`PART`](https://universaldependencies.org/languages/fr/pos/PART)) is used only in **UD_French-ParTUT** for the negation particle *ne* (which is annotated `ADV` in other treebanks) [Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.17%2CUD_French-ParisStories%402.17%2CUD_French-ParTUT%402.17%2CUD_French-PUD%402.17%2CUD_French-Rhapsodie%402.17%2CUD_French-Sequoia%402.17%2CUD_French-FQB%402.17&request=pattern { X [form="ne"] }&clust1_key=X.upos)
-  - All French corpora only have five auxiliary verbs ([`AUX`](https://universaldependencies.org/languages/fr/pos/AUX_)) ([Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.17%2CUD_French-ParisStories%402.17%2CUD_French-ParTUT%402.17%2CUD_French-PUD%402.17%2CUD_French-Rhapsodie%402.17%2CUD_French-Sequoia%402.17%2CUD_French-FQB%402.17&request=pattern { X [upos=AUX] }&clust1_key=X.lemma))
+  - ([`PART`](https://universaldependencies.org/fr/pos/PART)) is used only in **UD_French-ParTUT** for the negation particle *ne* (which is annotated `ADV` in other treebanks) [Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.19%2CUD_French-ParisStories%402.19%2CUD_French-ParTUT%402.19%2CUD_French-PUD%402.19%2CUD_French-Rhapsodie%402.19%2CUD_French-Sequoia%402.19%2CUD_French-FQB%402.19&request=pattern { X [form="ne"] }&clust1_key=X.upos)
+  - All French corpora only have five auxiliary verbs ([`AUX`](https://universaldependencies.org/fr/pos/AUX_)) ([Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.19%2CUD_French-ParisStories%402.19%2CUD_French-ParTUT%402.19%2CUD_French-PUD%402.19%2CUD_French-Rhapsodie%402.19%2CUD_French-Sequoia%402.19%2CUD_French-FQB%402.19&request=pattern { X [upos=AUX] }&clust1_key=X.lemma))
     - *être* (to be) is used as copula, as tense auxiliary and as passive auxiliary
     - *avoir* (to have) is used as tense auxiliary
     - *faire* (to make) and *refaire* (to make again) are used in causative constructions
@@ -82,8 +82,8 @@ For more information, see the README file of each Galician UD treebank.
 **Source: `index.md` — Tags** ([open full Italian docs](/languages/it/))
 
 * Italian uses all 17 universal tags.
-* The use of [`PART`](https://universaldependencies.org/languages/it/pos/PART) is limited to possessive markers in English names: [en] ‘s. Examples: *Wendy 's*, *McDonald 's*.
-* The tag [`AUX`](https://universaldependencies.org/languages/it/pos/AUX_) is used to mark the following cases:
+* The use of [`PART`](https://universaldependencies.org/it/pos/PART) is limited to possessive markers in English names: [en] ‘s. Examples: *Wendy 's*, *McDonald 's*.
+* The tag [`AUX`](https://universaldependencies.org/it/pos/AUX_) is used to mark the following cases:
   * the copular verb *essere* "be", which in Italian is the only verb that can be a copula;
   * tense auxiliaries, used to form compound tenses represented by _avere_ "to have" and _essere_ "to be";
   * passive auxiliaries, used to form passive verb forms represented by _essere_ "to be" and _venire_ lit. "to come";
@@ -92,13 +92,13 @@ For more information, see the README file of each Galician UD treebank.
 
   The language-specific part-of-speech tag is VM for modal verbs, VA for the auxiliary verbs and V for copulas.
 
-* The tag [`DET`](https://universaldependencies.org/languages/it/pos/DET) is used for determiners that modify nouns or noun phrases and express the reference of the noun phrase in context. In Italian this tag is used for: articles, predeterminers (e.g. _<b>Tutti</b> gli amici_ "<b>All</b> the friends") and different types of adjectives playing the determiner function (i.e. possessive _mio padre_ "my father", demonstrative _questo libro_ "this book", interrogative , indefinite, exclamative, relative _che libro_ "which book"). Like adjectives, Italian determiners typically agree with the noun they modify for gender and number, e.g. _questo libro_ “this book” (masculin singular), _i libri_ “the books” (masculin plural), _la carta_ “the paper” (feminine singular).
+* The tag [`DET`](https://universaldependencies.org/it/pos/DET) is used for determiners that modify nouns or noun phrases and express the reference of the noun phrase in context. In Italian this tag is used for: articles, predeterminers (e.g. _<b>Tutti</b> gli amici_ "<b>All</b> the friends") and different types of adjectives playing the determiner function (i.e. possessive _mio padre_ "my father", demonstrative _questo libro_ "this book", interrogative , indefinite, exclamative, relative _che libro_ "which book"). Like adjectives, Italian determiners typically agree with the noun they modify for gender and number, e.g. _questo libro_ “this book” (masculin singular), _i libri_ “the books” (masculin plural), _la carta_ “the paper” (feminine singular).
 
   In Italian, usually a nominal allows for one DET modifier only, with the following exceptions:
   * predeterminers;
   * possessive adjectives, as in _la mia macchina_ lit. “the my car”, _la figlia mia_ lit. “the daughter my”.
 
-* The tag [`PRON`](https://universaldependencies.org/languages/it/pos/PRON) is used for words that substitute nouns or noun phrases, whose meaning is recoverable from the linguistic or extralinguistic context. Specializations of pronouns, corresponding to different language specific PoS, can be recovered by combining  PoS information with the values of the [`PronType`](https://universaldependencies.org/languages/it/feat/PronType) feature (see below).
+* The tag [`PRON`](https://universaldependencies.org/it/pos/PRON) is used for words that substitute nouns or noun phrases, whose meaning is recoverable from the linguistic or extralinguistic context. Specializations of pronouns, corresponding to different language specific PoS, can be recovered by combining  PoS information with the values of the [`PronType`](https://universaldependencies.org/it/feat/PronType) feature (see below).
 * Verbal participles (both present and past) when used attributively are generally tagged as [ADJ](pos/ADJ.md).
 
 
@@ -114,18 +114,18 @@ This is an overview only. We are following the UD rules as close as
 possible. Moreover, we are using MWEPOS in the Misc field to specify
 the POS tag of multi-word expressions as a whole.
 
-* Portuguese uses all 17 universal POS categories, including particles ([`PART`](https://universaldependencies.org/languages/pt/pos/PART)).
+* Portuguese uses all 17 universal POS categories, including particles ([`PART`](https://universaldependencies.org/pt/pos/PART)).
 * The particle tag is used for prefixes _anti, pré, pós_ when they appear as separate tokens.
 * TODO: rules for the PRON vs. DET distinction.
-* Portuguese auxiliary verbs ([`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_)) are:
+* Portuguese auxiliary verbs ([`AUX`](https://universaldependencies.org/pt/pos/AUX_)) are:
   * _ser_ and _estar_ “to be”, used as copulas
   * _ser_ “to be” for the passive (_a frase foi publicada_ “the sentence was published”)
   * _estar_ “to be” for the progressive (_meus filhos estão estudando inglês_ “my children are studying English”)
 * There are four main (de)verbal forms, distinguished by the UPOS tag and the value of the [`VerbForm`](https://universaldependencies.org/u/feat/VerbForm.html) feature:
-  * Infinitive `Inf`, tagged [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_), e.g. _estudar_ “to study”.
-  * Finite verb `Fin`, tagged [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_), e.g. _estudo_ “I study”.
-  * Participle `Part`, tagged [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_), e.g. _estudado_ “studied”.
-  * Gerund `Ger` or present participle, tagged [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_), e.g. _estudando_ “studying”.
+  * Infinitive `Inf`, tagged [`VERB`](https://universaldependencies.org/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/pt/pos/AUX_), e.g. _estudar_ “to study”.
+  * Finite verb `Fin`, tagged [`VERB`](https://universaldependencies.org/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/pt/pos/AUX_), e.g. _estudo_ “I study”.
+  * Participle `Part`, tagged [`VERB`](https://universaldependencies.org/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/pt/pos/AUX_), e.g. _estudado_ “studied”.
+  * Gerund `Ger` or present participle, tagged [`VERB`](https://universaldependencies.org/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/pt/pos/AUX_), e.g. _estudando_ “studying”.
 
 **Dedicated `pos/` pages (16)**: [`ADJ`](/languages/pt/pos/ADJ), [`ADP`](/languages/pt/pos/ADP), [`ADV`](/languages/pt/pos/ADV), [`AUX`](/languages/pt/pos/AUX_), [`CCONJ`](/languages/pt/pos/CCONJ), [`DET`](/languages/pt/pos/DET), [`INTJ`](/languages/pt/pos/INTJ), [`NOUN`](/languages/pt/pos/NOUN), [`NUM`](/languages/pt/pos/NUM), [`PART`](/languages/pt/pos/PART), [`PRON`](/languages/pt/pos/PRON), [`PROPN`](/languages/pt/pos/PROPN), [`PUNCT`](/languages/pt/pos/PUNCT), [`SCONJ`](/languages/pt/pos/SCONJ), [`SYM`](/languages/pt/pos/SYM), [`VERB`](/languages/pt/pos/VERB)
 
@@ -156,8 +156,8 @@ the POS tag of multi-word expressions as a whole.
 **Source: `index.md` — Tags** ([open full Ligurian docs](/languages/lij/))
 
 * Common auxiliaries ([`AUX`](https://universaldependencies.org/u/pos/AUX.html)) are _ëse_ “to be”, _avei_ “to have”, _dovei_ “must”, _poei_ “can”, _savei_ “to know”, and _voei_ “to want”. _Vegnî_ and _an(d)â_ are also `AUX` when they form part of a passive. Independent lexical uses of these verbs are [`VERB`](https://universaldependencies.org/u/pos/VERB.html).
-* The euphonic _l’_ before a vowel-initial finite verb form is [`PART`](https://universaldependencies.org/languages/lij/pos/PART), as in _a l’ammia_ “she looks”. Article _l’_ is [`DET`](https://universaldependencies.org/languages/lij/pos/DET), while object-pronoun _l’_ is [`PRON`](https://universaldependencies.org/u/pos/PRON.html).
-* [`DET`](https://universaldependencies.org/languages/lij/pos/DET) includes articles, demonstratives, possessives and quantifiers used with nouns. Ligurian partitive articles are single determiners rather than preposition-article multiword tokens; see the [`DET`](https://universaldependencies.org/languages/lij/pos/DET) for more details.
+* The euphonic _l’_ before a vowel-initial finite verb form is [`PART`](https://universaldependencies.org/lij/pos/PART), as in _a l’ammia_ “she looks”. Article _l’_ is [`DET`](https://universaldependencies.org/lij/pos/DET), while object-pronoun _l’_ is [`PRON`](https://universaldependencies.org/u/pos/PRON.html).
+* [`DET`](https://universaldependencies.org/lij/pos/DET) includes articles, demonstratives, possessives and quantifiers used with nouns. Ligurian partitive articles are single determiners rather than preposition-article multiword tokens; see the [`DET`](https://universaldependencies.org/lij/pos/DET) for more details.
 
 **Dedicated `pos/` pages (2)**: [`DET`](/languages/lij/pos/DET), [`PART`](/languages/lij/pos/PART)
 

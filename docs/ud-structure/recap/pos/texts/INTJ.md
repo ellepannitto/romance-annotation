@@ -9,9 +9,9 @@
 
 An interjection is a word that is used most often as an exclamation or part of an exclamation. It typically expresses an emotional reaction, is not syntactically related to other accompanying expressions, and may include a combination of sounds not otherwise found in the language.
 
-Note that words primarily belonging to another part of speech retains their original category when used in exclamations. For example, in the phrase _¡Déu meu!_, _Déu_ is a [`NOUN`](https://universaldependencies.org/languages/ca/pos/NOUN) and _meu_ is a [`PRON`](https://universaldependencies.org/u/pos/PRON.html) even in exclamatory uses.
+Note that words primarily belonging to another part of speech retains their original category when used in exclamations. For example, in the phrase _¡Déu meu!_, _Déu_ is a [`NOUN`](https://universaldependencies.org/ca/pos/NOUN) and _meu_ is a [`PRON`](https://universaldependencies.org/u/pos/PRON.html) even in exclamatory uses.
 
-As a special case of interjections, we recognize feedback particles such as _sí_ and _no_. Note that uses of _sí_ and _no_ syntactically related to other accompanying expressions in a sentence are recognized as [`ADV`](https://universaldependencies.org/languages/ca/pos/ADV).
+As a special case of interjections, we recognize feedback particles such as _sí_ and _no_. Note that uses of _sí_ and _no_ syntactically related to other accompanying expressions in a sentence are recognized as [`ADV`](https://universaldependencies.org/ca/pos/ADV).
 
 **Examples**
 
@@ -38,9 +38,9 @@ Marked as adverbs:
 
 An interjection is a word that is used most often as an exclamation or part of an exclamation. It typically expresses an emotional reaction, is not syntactically related to other accompanying expressions, and may include a combination of sounds not otherwise found in the language.
 
-Note that words primarily belonging to another part of speech retains their original category when used in exclamations. For example, in the phrase _¡Dios mío!_, _Dios_ is a [`NOUN`](https://universaldependencies.org/languages/es/pos/NOUN) and _mío_ is a [`PRON`](https://universaldependencies.org/languages/es/pos/PRON) even in exclamatory uses.
+Note that words primarily belonging to another part of speech retains their original category when used in exclamations. For example, in the phrase _¡Dios mío!_, _Dios_ is a [`NOUN`](https://universaldependencies.org/es/pos/NOUN) and _mío_ is a [`PRON`](https://universaldependencies.org/es/pos/PRON) even in exclamatory uses.
 
-As a special case of interjections, we recognize feedback particles such as _sí_ and _no_. Note that uses of _sí_ and _no_ syntactically related to other accompanying expressions in a sentence are recognized as [`ADV`](https://universaldependencies.org/languages/es/pos/ADV).
+As a special case of interjections, we recognize feedback particles such as _sí_ and _no_. Note that uses of _sí_ and _no_ syntactically related to other accompanying expressions in a sentence are recognized as [`ADV`](https://universaldependencies.org/es/pos/ADV).
 
 **Examples**
 
@@ -92,7 +92,7 @@ _ _attention_
 An interjection is a form, typically brief, which is used most often as an exclamation or part of an exclamation.
 
 As a special case of interjections, we recognize feedback particles
-such as: _sì_ "yes" and _no_ "no". Note that uses of _sì_ and _no_ syntactically related to other accompanying expressions in a sentence are recognized as [`ADV`](https://universaldependencies.org/languages/it/pos/ADV).
+such as: _sì_ "yes" and _no_ "no". Note that uses of _sì_ and _no_ syntactically related to other accompanying expressions in a sentence are recognized as [`ADV`](https://universaldependencies.org/it/pos/ADV).
 
 **Corresponding language-specific part-of-speech tags**
 
@@ -135,7 +135,7 @@ language. In Portuguese, we have interjections that are multi word expressions, 
 
 Note that words primarily belonging to another part of speech retains
 their original category when used in exclamations. For example, _God_
-is a [`NOUN`](https://universaldependencies.org/languages/pt/pos/NOUN) even in exclamatory uses. (This is an issue in our current version.)
+is a [`NOUN`](https://universaldependencies.org/pt/pos/NOUN) even in exclamatory uses. (This is an issue in our current version.)
 
 As a special case of interjections, we recognize feedback particles
 such as _taí_, _não_, etc.

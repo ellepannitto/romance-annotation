@@ -19,8 +19,8 @@
 ### Tags
 
 * Italian uses all 17 universal tags.
-* The use of [`PART`](https://universaldependencies.org/languages/it/pos/PART) is limited to possessive markers in English names: [en] ‘s. Examples: *Wendy 's*, *McDonald 's*.
-* The tag [`AUX`](https://universaldependencies.org/languages/it/pos/AUX_) is used to mark the following cases:
+* The use of [`PART`](https://universaldependencies.org/it/pos/PART) is limited to possessive markers in English names: [en] ‘s. Examples: *Wendy 's*, *McDonald 's*.
+* The tag [`AUX`](https://universaldependencies.org/it/pos/AUX_) is used to mark the following cases:
   * the copular verb *essere* "be", which in Italian is the only verb that can be a copula;
   * tense auxiliaries, used to form compound tenses represented by _avere_ "to have" and _essere_ "to be";
   * passive auxiliaries, used to form passive verb forms represented by _essere_ "to be" and _venire_ lit. "to come";
@@ -29,13 +29,13 @@
 
   The language-specific part-of-speech tag is VM for modal verbs, VA for the auxiliary verbs and V for copulas.
 
-* The tag [`DET`](https://universaldependencies.org/languages/it/pos/DET) is used for determiners that modify nouns or noun phrases and express the reference of the noun phrase in context. In Italian this tag is used for: articles, predeterminers (e.g. _<b>Tutti</b> gli amici_ "<b>All</b> the friends") and different types of adjectives playing the determiner function (i.e. possessive _mio padre_ "my father", demonstrative _questo libro_ "this book", interrogative , indefinite, exclamative, relative _che libro_ "which book"). Like adjectives, Italian determiners typically agree with the noun they modify for gender and number, e.g. _questo libro_ “this book” (masculin singular), _i libri_ “the books” (masculin plural), _la carta_ “the paper” (feminine singular).
+* The tag [`DET`](https://universaldependencies.org/it/pos/DET) is used for determiners that modify nouns or noun phrases and express the reference of the noun phrase in context. In Italian this tag is used for: articles, predeterminers (e.g. _<b>Tutti</b> gli amici_ "<b>All</b> the friends") and different types of adjectives playing the determiner function (i.e. possessive _mio padre_ "my father", demonstrative _questo libro_ "this book", interrogative , indefinite, exclamative, relative _che libro_ "which book"). Like adjectives, Italian determiners typically agree with the noun they modify for gender and number, e.g. _questo libro_ “this book” (masculin singular), _i libri_ “the books” (masculin plural), _la carta_ “the paper” (feminine singular).
 
   In Italian, usually a nominal allows for one DET modifier only, with the following exceptions:
   * predeterminers;
   * possessive adjectives, as in _la mia macchina_ lit. “the my car”, _la figlia mia_ lit. “the daughter my”.
 
-* The tag [`PRON`](https://universaldependencies.org/languages/it/pos/PRON) is used for words that substitute nouns or noun phrases, whose meaning is recoverable from the linguistic or extralinguistic context. Specializations of pronouns, corresponding to different language specific PoS, can be recovered by combining  PoS information with the values of the [`PronType`](https://universaldependencies.org/languages/it/feat/PronType) feature (see below).
+* The tag [`PRON`](https://universaldependencies.org/it/pos/PRON) is used for words that substitute nouns or noun phrases, whose meaning is recoverable from the linguistic or extralinguistic context. Specializations of pronouns, corresponding to different language specific PoS, can be recovered by combining  PoS information with the values of the [`PronType`](https://universaldependencies.org/it/feat/PronType) feature (see below).
 * Verbal participles (both present and past) when used attributively are generally tagged as [ADJ](pos/ADJ.md).
 
 
@@ -44,12 +44,12 @@
 
 ### Features
 
-* Nouns have inherent [`Gender`](https://universaldependencies.org/languages/it/feat/Gender) (Masc or Fem) and inflect for [`Number`](https://universaldependencies.org/languages/it/feat/Number) (Sing or Plur).
-* Verbs inflect for [`Mood`](https://universaldependencies.org/languages/it/feat/Mood) (indicative, imperative, conditional, subjunctive); for [`Tense`](https://universaldependencies.org/languages/it/feat/Tense) (past, present, future or imperfect). There are three types of nonfinite forms: infinitives, participles (present and past), and gerund [`VerbForm`](https://universaldependencies.org/languages/it/feat/VerbForm).
-* Adjectives agree with nouns (in both attributive and predicate position) with respect to the features [`Gender`](https://universaldependencies.org/languages/it/feat/Gender) and [`Number`](https://universaldependencies.org/languages/it/feat/Number). In addition, many adjectives inflect for [`Degree`](https://universaldependencies.org/languages/it/feat/Degree) (comparative and superlative).
-* Adverbs inflect only for [`Degree`](https://universaldependencies.org/languages/it/feat/Degree).
-* Pronouns, determiners, pronominal numerals (quantifiers) and pronominal adverbs may be further specified by the [`PronType`](https://universaldependencies.org/languages/it/feat/PronType) feature. The boolean feature [`Reflex`](https://universaldependencies.org/languages/it/feat/Reflex) applies to reflexive pronouns. The value [`Clitic`](https://universaldependencies.org/languages/it/feat/Clitic) is used for marking clitic pronouns;
-* Determiners agree with nouns in the same way as adjectives. They can be definite or indefinite [`Definite`](https://universaldependencies.org/languages/it/feat/Definite).
+* Nouns have inherent [`Gender`](https://universaldependencies.org/it/feat/Gender) (Masc or Fem) and inflect for [`Number`](https://universaldependencies.org/it/feat/Number) (Sing or Plur).
+* Verbs inflect for [`Mood`](https://universaldependencies.org/it/feat/Mood) (indicative, imperative, conditional, subjunctive); for [`Tense`](https://universaldependencies.org/it/feat/Tense) (past, present, future or imperfect). There are three types of nonfinite forms: infinitives, participles (present and past), and gerund [`VerbForm`](https://universaldependencies.org/it/feat/VerbForm).
+* Adjectives agree with nouns (in both attributive and predicate position) with respect to the features [`Gender`](https://universaldependencies.org/it/feat/Gender) and [`Number`](https://universaldependencies.org/it/feat/Number). In addition, many adjectives inflect for [`Degree`](https://universaldependencies.org/it/feat/Degree) (comparative and superlative).
+* Adverbs inflect only for [`Degree`](https://universaldependencies.org/it/feat/Degree).
+* Pronouns, determiners, pronominal numerals (quantifiers) and pronominal adverbs may be further specified by the [`PronType`](https://universaldependencies.org/it/feat/PronType) feature. The boolean feature [`Reflex`](https://universaldependencies.org/it/feat/Reflex) applies to reflexive pronouns. The value [`Clitic`](https://universaldependencies.org/it/feat/Clitic) is used for marking clitic pronouns;
+* Determiners agree with nouns in the same way as adjectives. They can be definite or indefinite [`Definite`](https://universaldependencies.org/it/feat/Definite).
 
 <!--SM: the part on features needs to be revised and expanded-->
 <!--For more information, see the list of [Italian features](feat-index.md).-->
@@ -113,25 +113,25 @@ case(Anna,per)
 
 
 * The following subtypes are used in Italian:
-  * [`acl:relcl`](https://universaldependencies.org/languages/it/dep/acl-relcl) for relative clauses
-  * [`aux:pass`](https://universaldependencies.org/languages/it/dep/aux-pass) for passive auxiliaries
-  * [`csubj:pass`](https://universaldependencies.org/languages/it/dep/csubj-pass) for clausal subjects of passive verbs
-  * [`det:poss`](https://universaldependencies.org/languages/it/dep/det-poss) possessive determiner
-  * [`det:predet`](https://universaldependencies.org/languages/it/dep/det-predet) appears in front of another determiner
-  * [`discourse:emo`](https://universaldependencies.org/languages/it/dep/discourse-emo) emoticons/emojis and other pictographic elements
-  * [`expl:impers`](https://universaldependencies.org/languages/it/dep/expl-impers) for impersonal clitics
-  * [`expl:pass`](https://universaldependencies.org/languages/it/dep/expl-pass) for reflexive clitics in reflexive passives
-  * [`flat:foreign`](https://universaldependencies.org/languages/it/dep/flat-foreign) for non-first words in quoted foreign phrases
-  * [`flat:name`](https://universaldependencies.org/languages/it/dep/flat-name) for proper names
-  * [`nsubj:pass`](https://universaldependencies.org/languages/it/dep/nsubj-pass) for nominal subjects of passive verbs
-  * [`obl:agent`](https://universaldependencies.org/languages/it/dep/obl-agent) for agents of passive verbs
-  * [`parataxis:appos`](https://universaldependencies.org/languages/it/dep/parataxis-appos) appositive sentences
-  * [`parataxis:discourse`](https://universaldependencies.org/languages/it/dep/parataxis-discourse) semantically-void sentences used as discourse markers
-  * [`parataxis:hashtag`](https://universaldependencies.org/languages/it/dep/parataxis-hashtag) hashtags that are not syntactically integrated into the sentence
-  * [`parataxis:insert`](https://universaldependencies.org/languages/it/dep/parataxis-insert) parenthetical clauses that cannot be considered independent from the governing predicate
-  * [`parataxis:nsubj`](https://universaldependencies.org/languages/it/dep/parataxis-nsubj) paratactic sentences with an implicit nsubj role with respect to the governing predicate
-  * [`parataxis:obj`](https://universaldependencies.org/languages/it/dep/parataxis-obj) the paratactic sentence is an object (often used with direct speech)
-  * [`vocative:mention`](https://universaldependencies.org/languages/it/dep/vocative-mention) Twitter @-mentions, when they are not syntactically integrated into the sentence
+  * [`acl:relcl`](https://universaldependencies.org/it/dep/acl-relcl) for relative clauses
+  * [`aux:pass`](https://universaldependencies.org/it/dep/aux-pass) for passive auxiliaries
+  * [`csubj:pass`](https://universaldependencies.org/it/dep/csubj-pass) for clausal subjects of passive verbs
+  * [`det:poss`](https://universaldependencies.org/it/dep/det-poss) possessive determiner
+  * [`det:predet`](https://universaldependencies.org/it/dep/det-predet) appears in front of another determiner
+  * [`discourse:emo`](https://universaldependencies.org/it/dep/discourse-emo) emoticons/emojis and other pictographic elements
+  * [`expl:impers`](https://universaldependencies.org/it/dep/expl-impers) for impersonal clitics
+  * [`expl:pass`](https://universaldependencies.org/it/dep/expl-pass) for reflexive clitics in reflexive passives
+  * [`flat:foreign`](https://universaldependencies.org/it/dep/flat-foreign) for non-first words in quoted foreign phrases
+  * [`flat:name`](https://universaldependencies.org/it/dep/flat-name) for proper names
+  * [`nsubj:pass`](https://universaldependencies.org/it/dep/nsubj-pass) for nominal subjects of passive verbs
+  * [`obl:agent`](https://universaldependencies.org/it/dep/obl-agent) for agents of passive verbs
+  * [`parataxis:appos`](https://universaldependencies.org/it/dep/parataxis-appos) appositive sentences
+  * [`parataxis:discourse`](https://universaldependencies.org/it/dep/parataxis-discourse) semantically-void sentences used as discourse markers
+  * [`parataxis:hashtag`](https://universaldependencies.org/it/dep/parataxis-hashtag) hashtags that are not syntactically integrated into the sentence
+  * [`parataxis:insert`](https://universaldependencies.org/it/dep/parataxis-insert) parenthetical clauses that cannot be considered independent from the governing predicate
+  * [`parataxis:nsubj`](https://universaldependencies.org/it/dep/parataxis-nsubj) paratactic sentences with an implicit nsubj role with respect to the governing predicate
+  * [`parataxis:obj`](https://universaldependencies.org/it/dep/parataxis-obj) the paratactic sentence is an object (often used with direct speech)
+  * [`vocative:mention`](https://universaldependencies.org/it/dep/vocative-mention) Twitter @-mentions, when they are not syntactically integrated into the sentence
 
 <!--SM: the part on syntax needs to be revised and expanded-->
 <!--For more information, see the list of [Italian relations](dep-index.md).-->

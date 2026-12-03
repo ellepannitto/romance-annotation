@@ -3,7 +3,7 @@
 *Portuguese (`pt`) · Dependency Relations*
 
 
-For more on coordination, see the [`conj`](https://universaldependencies.org/languages/pt/dep/conj) relation.
+For more on coordination, see the [`conj`](https://universaldependencies.org/pt/dep/conj) relation.
 A `cc` is the relation between a conjunct and
 the preceding [coordinating conjunction](../pos/CCONJ) delimiting another conjunct.
 (Note: different dependency grammars have different treatments of coordination.

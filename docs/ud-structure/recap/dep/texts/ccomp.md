@@ -18,7 +18,7 @@ ccomp(Explícame, haciendo)
 *Shortdef: clausal complement* · [Open original page](/languages/fr/dep/ccomp)
 
 A clausal complement of a verb or adjective is a dependent clause (which is a core argument) where the subject is not determined by obligatory control, either because the clause has its own overt subject or because the subject is arbitrary or determined anaphorically.
-This contrasts with the [`xcomp`](https://universaldependencies.org/languages/fr/dep/xcomp) relation, which is used for clausal complements with obligatory control.
+This contrasts with the [`xcomp`](https://universaldependencies.org/fr/dep/xcomp) relation, which is used for clausal complements with obligatory control.
 
 ```sdparse
 Il dit que tu aimes nager \n He says that you like to swim
@@ -129,7 +129,7 @@ nsubj(era, Franca)
 mark(risolvere, a)
 ```
 
-**NB** Note that if the subject of the clausal complement is controlled (that is, it is the same as the higher subject, object or indirect object, with no other possible interpretation) the appropriate relation is [`xcomp`](https://universaldependencies.org/languages/it/dep/xcomp).
+**NB** Note that if the subject of the clausal complement is controlled (that is, it is the same as the higher subject, object or indirect object, with no other possible interpretation) the appropriate relation is [`xcomp`](https://universaldependencies.org/it/dep/xcomp).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:26 CET -->
 
 ## Portuguese (`pt`)
@@ -153,7 +153,7 @@ ccomp(imagina, chegado)
 Such clausal complements may be finite or nonfinite. However, if the
 subject of the clausal complement is controlled (that is, must be the
 same as the higher subject or object, with no other possible
-interpretation) the appropriate relation is [`xcomp`](https://universaldependencies.org/languages/pt/dep/xcomp).
+interpretation) the appropriate relation is [`xcomp`](https://universaldependencies.org/pt/dep/xcomp).
 
 ```sdparse
 The boss said to start digging
@@ -190,7 +190,7 @@ considering adopting it in a revision of UD.)
 
 _Note:_ In earlier versions of SD/USD, complement clauses with nouns
 like *fact* or *report* were also analyzed as `ccomp`.  However, we
-now analyze them as [`acl`](https://universaldependencies.org/languages/pt/dep/acl). Hence, `ccomp` does not appear in
+now analyze them as [`acl`](https://universaldependencies.org/pt/dep/acl). Hence, `ccomp` does not appear in
 nominals.  This makes sense, since nominals normally do not take core
 arguments.
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:26 CET -->

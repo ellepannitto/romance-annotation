@@ -10,7 +10,7 @@ In Spanish, typical examples of auxiliary verbs include _ser_ and _estar_ "to be
 
 Moreover, some verbs, termed _semiauxiliars,_ partake in periphrastic constructions, contributing to the overall meaning of the verb phrase. Despite their supportive role, these semiauxiliars might still be tagged as VERBS due to their maintained semantic contribution.
 
-* Spanish auxiliary verbs ([`AUX`](https://universaldependencies.org/languages/es/pos/AUX_)) are:
+* Spanish auxiliary verbs ([`AUX`](https://universaldependencies.org/es/pos/AUX_)) are:
   * _ser_ and _estar_ “to be”, used as copulas
   * _ser_ “to be” for the passive (_la sentencia fue publicada_ “the sentence was published”)
   * _estar_ “to be” for the progressive (_mis hijos están estudiando inglés_ “my children are studying English”)

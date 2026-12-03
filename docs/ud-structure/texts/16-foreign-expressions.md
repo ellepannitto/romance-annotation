@@ -173,11 +173,11 @@ Examples
 
 **Source: `index.md` — Morphology › Tags (relevant lines)** ([open full Italian docs](/languages/it/))
 
-* The use of [`PART`](https://universaldependencies.org/languages/it/pos/PART) is limited to possessive markers in English names: [en] ‘s. Examples: *Wendy 's*, *McDonald 's*.
+* The use of [`PART`](https://universaldependencies.org/it/pos/PART) is limited to possessive markers in English names: [en] ‘s. Examples: *Wendy 's*, *McDonald 's*.
 
 **Source: `index.md` — Syntax (relevant lines)** ([open full Italian docs](/languages/it/))
 
-* [`flat:foreign`](https://universaldependencies.org/languages/it/dep/flat-foreign) for non-first words in quoted foreign phrases
+* [`flat:foreign`](https://universaldependencies.org/it/dep/flat-foreign) for non-first words in quoted foreign phrases
 
 **Dedicated `feat/` pages (1)**: [`Foreign`](/languages/it/feat/Foreign)
 

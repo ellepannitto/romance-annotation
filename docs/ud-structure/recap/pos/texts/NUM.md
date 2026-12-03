@@ -56,11 +56,11 @@ tagging scheme, based mainly on syntactic criteria: e.g. ordinal numerals
 are tagged as [adjectives](ADJ) or [pronouns](PRON) _(first, second, third, ...)_. 
 In Italian there are no adverbial numerals like [cs] _poprvé_ "for the first time" nor multiplicative numerals such as [en] _(once, twice)_.
 
-Note that, since Roman numerals _(IV)_ are only used as ordinal numerals in Italian (Enciclopedia Treccani), they are tagged [`ADJ`](https://universaldependencies.org/languages/it/pos/ADJ) for coherence with other ordinal numerals. 
+Note that, since Roman numerals _(IV)_ are only used as ordinal numerals in Italian (Enciclopedia Treccani), they are tagged [`ADJ`](https://universaldependencies.org/it/pos/ADJ) for coherence with other ordinal numerals. 
 In this case we specify `NumType=Ord` as morphological feature. 
 A similar treatment is reserved to a cardinal with a suffix such as *a*, *o*, *esimo*, *esima*, or the symbol *°* (similar to the English use of the suffix "th").
 
-Other words functioning as determiners (including quantifiers such as _many_ and _few_) are tagged [`DET`](https://universaldependencies.org/languages/it/pos/DET).
+Other words functioning as determiners (including quantifiers such as _many_ and _few_) are tagged [`DET`](https://universaldependencies.org/it/pos/DET).
 
 **Examples**
 
@@ -69,14 +69,14 @@ Tagged as `NUM`:
 - _0_, _1_, _2_, _2014_, _1000000_, _3,14159265359_
 - _zero_, _uno_, _due_, _settantasette_
 
-Tagged as [`ADJ`](https://universaldependencies.org/languages/it/pos/ADJ):
+Tagged as [`ADJ`](https://universaldependencies.org/it/pos/ADJ):
 
 - _<b>XX</b> secolo_ 
 - _48esimo_
 - _primo_, _secondo_, _ultima_
 - _20°_
 
-Tagged as [`PRON`](https://universaldependencies.org/languages/it/pos/PRON):
+Tagged as [`PRON`](https://universaldependencies.org/it/pos/PRON):
 
 - _il terzo ad arrivare_ "the third to arrive"
 
@@ -100,7 +100,7 @@ Note that cardinal numerals are covered by `NUM` whether they are used
 as determiners or not (as in _Windows <b>Sete</b>_) and whether they
 are expressed as words _(quatro)_, digits _(4)_ or Roman numerals
 _(IV)_. Other words functioning as determiners (including quantifiers
-such as _muito_ and _pouco_) are tagged [`DET`](https://universaldependencies.org/languages/pt/pos/DET).
+such as _muito_ and _pouco_) are tagged [`DET`](https://universaldependencies.org/pt/pos/DET).
 
 Note that there are words that may be traditionally called numerals in
 some languages (e.g. Czech and Portuguese) but which are not tagged `NUM`. 

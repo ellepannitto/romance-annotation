@@ -38,13 +38,13 @@ Editable source on GitHub: [`docs/ud-structure/recap/dep/texts/flat.md`](https:/
 
 *Shortdef: name* · [Open original page](/languages/fr/dep/flat)
 
-The `flat` relation is one of the three relations for MWE in UD (together with [`compound`](https://universaldependencies.org/languages/fr/dep/compound) and [`fixed`](https://universaldependencies.org/languages/fr/dep/fixed)).
+The `flat` relation is one of the three relations for MWE in UD (together with [`compound`](https://universaldependencies.org/fr/dep/compound) and [`fixed`](https://universaldependencies.org/fr/dep/fixed)).
 It is used for proper nouns constituted of multiple nominal elements.
 For example, `flat` would be used between the words of _Hillary Rodham Clinton, New York,_ or _Carl XVI Gustaf_ but not to replace the usual relations in a phrasal or clausal name like _The king of Belgium_ or the novels _The Lord of the Rings_ and _Captured By Aliens_.
 
 Words joined by `flat` should all be part of a minimal noun phrase;
 otherwise regular syntactic relations should be used.
-This is basically similar to the treatment of noun compounds with [`compound`](https://universaldependencies.org/languages/fr/dep/compound), except that in many cases parts of the name may be another nominal element such as an adjective _(United Airlines)_.
+This is basically similar to the treatment of noun compounds with [`compound`](https://universaldependencies.org/fr/dep/compound), except that in many cases parts of the name may be another nominal element such as an adjective _(United Airlines)_.
 
 In general, names are annotated in a flat, head-initial structure, in which all words in the name modify the head using the `flat` label.
 
@@ -72,7 +72,7 @@ det(Bête, la)
 *Shortdef: flat multiword expression* · [Open original page](/languages/it/dep/flat)
 
 The `flat` relation is one of three relations for multiword expressions multiword expressions (MWEs) in UD 
-(the other two being [`fixed`](https://universaldependencies.org/languages/it/dep/fixed) and [`compound`](https://universaldependencies.org/languages/it/dep/compound)). It used for names and dates.
+(the other two being [`fixed`](https://universaldependencies.org/it/dep/fixed) and [`compound`](https://universaldependencies.org/it/dep/compound)). It used for names and dates.
 
  It is not used to replace the usual relations in a phrasal or clausal name, like titles of books, where the actual dependencies should be preserved. 
  An exception is for foreign phrases which cannot be given a compositional analysis. 
@@ -85,7 +85,7 @@ flat(1, 2016)
 
 The following specialisations of `flat` are used in Italian:
 * [flat:name](flat-name) for names.
-* [`flat:foreign`](https://universaldependencies.org/languages/it/dep/flat-foreign) for foreign phrases.
+* [`flat:foreign`](https://universaldependencies.org/it/dep/flat-foreign) for foreign phrases.
 
 </details>
 
@@ -95,7 +95,7 @@ The following specialisations of `flat` are used in Italian:
 *Shortdef: flat nominal structure* · [Open original page](/languages/pt/dep/flat)
 
 `flat` is one of the three relations for compounding in UD (together
-with [`compound`](https://universaldependencies.org/languages/pt/dep/compound) and [`fixed`](https://universaldependencies.org/languages/pt/dep/fixed)).
+with [`compound`](https://universaldependencies.org/pt/dep/compound) and [`fixed`](https://universaldependencies.org/pt/dep/fixed)).
 It is used for proper nouns constituted of multiple nominal
 elements. For example, `flat` would be used between the words of
 _Hillary Clinton, Rio de Janeiro,_ or _Dom Pedro I_ but not to
@@ -103,7 +103,7 @@ replace the usual relations in a phrasal or clausal name like _O rei da Suécia_
 Words joined by `flat` should all be part of a minimal noun phrase;
 otherwise regular syntactic relations should be used.  This is
 basically similar to the treatment of noun compounds with
-[`compound`](https://universaldependencies.org/languages/pt/dep/compound), except that in many cases parts of the name may be
+[`compound`](https://universaldependencies.org/pt/dep/compound), except that in many cases parts of the name may be
 another nominal element such as an adjective _(Páginas Amarelas)._
 
 In general, names are annotated in a flat, head-initial structure, in

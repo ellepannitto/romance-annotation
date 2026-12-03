@@ -44,8 +44,8 @@ Editable source on GitHub: [`docs/ud-structure/recap/dep/texts/nsubj-caus.md`](h
 *Shortdef: causative nominal subject* · [Open original page](/languages/fr/dep/nsubj-caus)
 
 The `nsubj:caus` relation links the infinitive verb (i.e. the head of the sentence) to the syntactical subject of the sentence (i.e. the causer) in a causative construction.
-The infinitive verb governs the causative verb with an [`aux:caus`](https://universaldependencies.org/languages/fr/dep/aux-caus) relation.
-The true agent of the action described by the sentence is annotated with an [`iobj:agent`](https://universaldependencies.org/languages/fr/dep/iobj-agent), an [`obj:agent`](https://universaldependencies.org/languages/fr/dep/obj-agent) or an [`obl:agent`](https://universaldependencies.org/languages/fr/dep/obl-agent) relation.
+The infinitive verb governs the causative verb with an [`aux:caus`](https://universaldependencies.org/fr/dep/aux-caus) relation.
+The true agent of the action described by the sentence is annotated with an [`iobj:agent`](https://universaldependencies.org/fr/dep/iobj-agent), an [`obj:agent`](https://universaldependencies.org/fr/dep/obj-agent) or an [`obl:agent`](https://universaldependencies.org/fr/dep/obl-agent) relation.
 
 ```sdparse
 Ses filles lui ont fait acheter un chiot. \n His girls made him buy a puppy.

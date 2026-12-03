@@ -12,7 +12,7 @@ The `iobj` relation is reserved for dative clitic arguments in Ligurian.
 
 ```
 
-A recipient expressed by a full prepositional phrase, by contrast, takes [`obl:arg`](https://universaldependencies.org/languages/lij/dep/obl-arg). The scope of `iobj` is therefore narrower than the traditional notion of indirect object (_complemento di termine_).
+A recipient expressed by a full prepositional phrase, by contrast, takes [`obl:arg`](https://universaldependencies.org/lij/dep/obl-arg). The scope of `iobj` is therefore narrower than the traditional notion of indirect object (_complemento di termine_).
 
 ```conllu
 1	daggo	dâ	VERB	_	_	0	root	_	Gloss=I-give

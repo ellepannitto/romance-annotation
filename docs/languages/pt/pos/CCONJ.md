@@ -9,7 +9,7 @@ A coordinating conjunction is a word that links words or larger
 constituents without syntactically subordinating one to the other and
 expresses a semantic relationship between them.
 
-For _subordinating conjunctions,_ see [`SCONJ`](https://universaldependencies.org/languages/pt/pos/SCONJ).
+For _subordinating conjunctions,_ see [`SCONJ`](https://universaldependencies.org/pt/pos/SCONJ).
 
 ### Examples
 

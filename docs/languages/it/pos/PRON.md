@@ -9,7 +9,7 @@ Pronouns are words that substitute for [nouns](NOUN) or noun phrases,
 whose meaning is recoverable from the linguistic or extralinguistic
 context.
 
-Specializations of pronouns correspond to different language specific PoS leading to different values for the [`PronType`](https://universaldependencies.org/languages/it/feat/PronType) feature.
+Specializations of pronouns correspond to different language specific PoS leading to different values for the [`PronType`](https://universaldependencies.org/it/feat/PronType) feature.
 
 ### Correspondance between language specific PoS and PronTypes
 

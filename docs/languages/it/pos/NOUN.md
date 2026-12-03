@@ -8,8 +8,8 @@
 
 Nouns are a part of speech typically denoting a person, place, thing, animal or idea.
 
-The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/languages/it/pos/PROPN) for
-proper nouns and [`PRON`](https://universaldependencies.org/languages/it/pos/PRON) for pronouns.
+The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/it/pos/PROPN) for
+proper nouns and [`PRON`](https://universaldependencies.org/it/pos/PRON) for pronouns.
 
 
 ### Corresponding language-specific part-of-speech tags

@@ -106,7 +106,7 @@ In _ti viviæ de ciù_ “you will live longer”, _de ciù_ forms a fixed adver
 
 ```
 
-By contrast, in _e critiche de ciù governi_ “criticism from several governments”, _de_ introduces the noun phrase and _ciù_ “several” is a [`DET`](https://universaldependencies.org/languages/lij/pos/DET) modifying _governi_ with [`det`](https://universaldependencies.org/u/dep/det.html):
+By contrast, in _e critiche de ciù governi_ “criticism from several governments”, _de_ introduces the noun phrase and _ciù_ “several” is a [`DET`](https://universaldependencies.org/lij/pos/DET) modifying _governi_ with [`det`](https://universaldependencies.org/u/dep/det.html):
 
 ```conllu
 1	e	o	DET	_	_	2	det	_	Gloss=the

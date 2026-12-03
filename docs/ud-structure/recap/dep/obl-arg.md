@@ -94,7 +94,7 @@ Adjectives also take oblique arguments, as in _piñe d’ægua_ “full of water
 
 For an agent attached to a passive participle, see the example under [obl:agent](/languages/lij/dep/obl-agent#passive-participle).
 
-Oblique modifiers take [`obl`](https://universaldependencies.org/u/dep/obl.html). Passive agents take [`obl:agent`](https://universaldependencies.org/languages/lij/dep/obl-agent), and dative clitic arguments take [`iobj`](https://universaldependencies.org/languages/lij/dep/iobj).
+Oblique modifiers take [`obl`](https://universaldependencies.org/u/dep/obl.html). Passive agents take [`obl:agent`](https://universaldependencies.org/lij/dep/obl-agent), and dative clitic arguments take [`iobj`](https://universaldependencies.org/lij/dep/iobj).
 
 </details>
 

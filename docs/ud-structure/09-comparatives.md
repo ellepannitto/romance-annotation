@@ -259,7 +259,7 @@ Examples
 
 **Source: `index.md` — Morphology › Features (relevant lines)** ([open full Italian docs](/languages/it/))
 
-* Adjectives agree with nouns (in both attributive and predicate position) with respect to the features [`Gender`](https://universaldependencies.org/languages/it/feat/Gender) and [`Number`](https://universaldependencies.org/languages/it/feat/Number). In addition, many adjectives inflect for [`Degree`](https://universaldependencies.org/languages/it/feat/Degree) (comparative and superlative).
+* Adjectives agree with nouns (in both attributive and predicate position) with respect to the features [`Gender`](https://universaldependencies.org/it/feat/Gender) and [`Number`](https://universaldependencies.org/it/feat/Number). In addition, many adjectives inflect for [`Degree`](https://universaldependencies.org/it/feat/Degree) (comparative and superlative).
 
 **Dedicated `dep/` pages (1)**: [`advcl:cmp`](/languages/it/dep/advcl-cmp)
 

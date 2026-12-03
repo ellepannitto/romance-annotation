@@ -17,7 +17,7 @@ Ligurian subject clitics include _ti_ in the second person singular and _o/a_ in
 
 In _o î ciamma_ “he calls them”, _o_ is [`nsubj`](https://universaldependencies.org/u/dep/nsubj.html). In dislocation, the clitic retains its argument relation and the detached nominal takes [`dislocated`](https://universaldependencies.org/u/dep/dislocated.html).
 
-Plain `expl` is also used for a non-reflexive clitic with no separate syntactic role, such as existential or presentational _ghe_ or _ne_ when it forms part of a lexicalised verb without an independent meaning. A clitic with its own syntactic role instead takes the corresponding relation, such as [`obj`](https://universaldependencies.org/u/dep/obj.html), [`iobj`](https://universaldependencies.org/languages/lij/dep/iobj), or [`obl`](https://universaldependencies.org/u/dep/obl.html).
+Plain `expl` is also used for a non-reflexive clitic with no separate syntactic role, such as existential or presentational _ghe_ or _ne_ when it forms part of a lexicalised verb without an independent meaning. A clitic with its own syntactic role instead takes the corresponding relation, such as [`obj`](https://universaldependencies.org/u/dep/obj.html), [`iobj`](https://universaldependencies.org/lij/dep/iobj), or [`obl`](https://universaldependencies.org/u/dep/obl.html).
 
 ```conllu
 1	se	se	PRON	_	_	3	expl:pv	_	_
@@ -26,5 +26,5 @@ Plain `expl` is also used for a non-reflexive clitic with no separate syntactic 
 
 ```
 
-The subtypes distinguish reflexive clitics in pronominal verbs and intensive uses ([`expl:pv`](https://universaldependencies.org/languages/lij/dep/expl-pv)), passive or middle _se_ ([`expl:pass`](https://universaldependencies.org/languages/lij/dep/expl-pass)), and impersonal _se_ ([`expl:impers`](https://universaldependencies.org/languages/lij/dep/expl-impers)).
+The subtypes distinguish reflexive clitics in pronominal verbs and intensive uses ([`expl:pv`](https://universaldependencies.org/lij/dep/expl-pv)), passive or middle _se_ ([`expl:pass`](https://universaldependencies.org/lij/dep/expl-pass)), and impersonal _se_ ([`expl:impers`](https://universaldependencies.org/lij/dep/expl-impers)).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:44 CET -->

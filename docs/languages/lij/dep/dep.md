@@ -3,7 +3,7 @@
 *Ligurian (`lij`) · Dependency Relations*
 
 
-Euphonic _l’_ is a separate [`PART`](https://universaldependencies.org/languages/lij/pos/PART) token attached to the head of its clause with `dep`. It occurs before vowel-initial finite verb forms.
+Euphonic _l’_ is a separate [`PART`](https://universaldependencies.org/lij/pos/PART) token attached to the head of its clause with `dep`. It occurs before vowel-initial finite verb forms.
 
 ```conllu
 1	a	o	DET	_	_	2	det	_	Gloss=the

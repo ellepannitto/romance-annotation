@@ -21,6 +21,6 @@ Je me permets de soulever un dernier point \n I would like to raise one last poi
 expl(permets,me)
 ```
 
-Other treebanks use the subtypes: [`expl:comp`](https://universaldependencies.org/languages/fr/dep/expl-comp), [`expl:pass`](https://universaldependencies.org/languages/fr/dep/expl-pass) and [`expl:subj`](https://universaldependencies.org/languages/fr/dep/expl-subj).
+Other treebanks use the subtypes: [`expl:comp`](https://universaldependencies.org/fr/dep/expl-comp), [`expl:pass`](https://universaldependencies.org/fr/dep/expl-pass) and [`expl:subj`](https://universaldependencies.org/fr/dep/expl-subj).
 
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:44 CET -->

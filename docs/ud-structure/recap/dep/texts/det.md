@@ -37,7 +37,7 @@ det(vigilance,la)
 det(moment,ce)
 ```
 
-Possessive determiners are marked as `det` in French (unlike the English data whet the [`nmod:poss`](https://universaldependencies.org/languages/fr/dep/nmod) relation is used):
+Possessive determiners are marked as `det` in French (unlike the English data whet the [`nmod:poss`](https://universaldependencies.org/fr/dep/nmod) relation is used):
 
 ```sdparse
 Mon ami  \n My friend
@@ -50,7 +50,7 @@ det(ami, Mon)
 *Shortdef: determiner* · [Open original page](/languages/it/dep/det)
 
 The determiner relation holds between a nominal head and its determiner.  
-The dependent of a determiner relation is always a word of POS <code>DET</code>. If a POS <code>DET</code> word appears before another determiner, then it is marked as [`det:predet`](https://universaldependencies.org/languages/it/dep/det-predet).
+The dependent of a determiner relation is always a word of POS <code>DET</code>. If a POS <code>DET</code> word appears before another determiner, then it is marked as [`det:predet`](https://universaldependencies.org/it/dep/det-predet).
 
 ```sdparse
 Alcune chiamate partirono da il Quirinale . 

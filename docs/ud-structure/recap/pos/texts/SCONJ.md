@@ -14,7 +14,7 @@ In Spanish, we recognize these two subclasses as subordinating conjunctions:
 * Complementizers, such as _como_ "like", _que_ "that", _mientras_ "while", _si_ "if".
 * Adverbial clause introducers, such as _como_ "like", _cuando_ "when", _ya que_ "since" or _porque_ "because" when introducing a clause, not a nominal.
 
-For coordinating conjunctions, see [`CCONJ`](https://universaldependencies.org/languages/es/pos/CCONJ).
+For coordinating conjunctions, see [`CCONJ`](https://universaldependencies.org/es/pos/CCONJ).
 
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:29 CET -->
 
@@ -48,7 +48,7 @@ We recognize these two subclasses as subordinating conjunctions:
 * Complementizers, _come_ "like", _che_ "that", _mentre_ "while", _se_ "if"
 * Adverbial clause introducers, _come_ "like", _quando_ "when", _poiché, perché_ "since", or _prima_ "before" (when introducing a clause not a nominal)
 
-For _coordinating conjunctions_ see [`CCONJ`](https://universaldependencies.org/languages/it/pos/CCONJ).
+For _coordinating conjunctions_ see [`CCONJ`](https://universaldependencies.org/it/pos/CCONJ).
 
 **Corresponding language-specific part-of-speech tags**
 
@@ -78,9 +78,9 @@ We follow [Loos et al. 2003](http://www-01.sil.org/linguistics/GlossaryOfLinguis
 
 * Complementizers, like [en] _that_ or _if_
 * Adverbial clause introducers, like [en] _when_, _since_, or _before_ (when introducing a clause not a nominal)
-* Relativizers, like [he] _še_. (Note that these words, which simply introduce a relative caluse, and normally don't inflect, need to be distinguished from relative or resumptive pronouns, which have a nominal function within the relative clause and which we analyze as [`PRON`](https://universaldependencies.org/languages/pt/pos/PRON).) -->
+* Relativizers, like [he] _še_. (Note that these words, which simply introduce a relative caluse, and normally don't inflect, need to be distinguished from relative or resumptive pronouns, which have a nominal function within the relative clause and which we analyze as [`PRON`](https://universaldependencies.org/pt/pos/PRON).) -->
 
-For _coordinating conjunctions,_ see [`CCONJ`](https://universaldependencies.org/languages/pt/pos/CCONJ).
+For _coordinating conjunctions,_ see [`CCONJ`](https://universaldependencies.org/pt/pos/CCONJ).
 
 **Examples**
 

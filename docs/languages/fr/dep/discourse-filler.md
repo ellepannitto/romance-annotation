@@ -3,7 +3,7 @@
 *French (`fr`) · Dependency Relations*
 
 
-The `discourse:filler` subtype of the [`discourse`](https://universaldependencies.org/languages/fr/dep/discourse) relation is used in spoken data for speaker sounds acting as filled pauses to prolong planning time (they correspond to a pause rather than a real word).
+The `discourse:filler` subtype of the [`discourse`](https://universaldependencies.org/fr/dep/discourse) relation is used in spoken data for speaker sounds acting as filled pauses to prolong planning time (they correspond to a pause rather than a real word).
 
 ```sdparse
 alors, euh, c'est pas compliqué . \n then, um, it's not complicated 

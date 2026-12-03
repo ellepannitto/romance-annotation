@@ -1,5 +1,5 @@
 The object (`obj`) of a verb is the second most core argument of a verb before or after the subject. This argument is nominal (noun or pronoun).
-(See [`ccomp`](https://universaldependencies.org/languages/fro/dep/ccomp) for when the object is clausal.)
+(See [`ccomp`](https://universaldependencies.org/fro/dep/ccomp) for when the object is clausal.)
 
 ```conllu
 # visual-style 4 2 obj	color:blue

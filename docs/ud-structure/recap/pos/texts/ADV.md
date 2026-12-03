@@ -56,8 +56,8 @@ differentiated by additional features (see [pronominal type](PronType)).
 In Spanish adverbs can be derived from adjectives using the suffix  _{-mente}_, such as _<b>lentamente</b>_ (“slowly”)
 or _<b>rápidamente</b>_ (“quickly”), or without any formal modification, where many adjectives in masculine singular
 form are used as adverbs, such as _hablar <b>alto</b>_ (“speak loudly”) or _trabajar <b>duro</b>_ (“work hard”).
-These are still tagged as [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ) and not `ADV`; note that their adverbial function is captured by the relation
-[`advmod`](https://universaldependencies.org/languages/es/dep/advmod).
+These are still tagged as [`ADJ`](https://universaldependencies.org/es/pos/ADJ) and not `ADV`; note that their adverbial function is captured by the relation
+[`advmod`](https://universaldependencies.org/es/dep/advmod).
 
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:25 CET -->
 
@@ -82,7 +82,7 @@ Adverbs are words that typically modify [adjectives](ADJ), [verbs](VERB) or othe
 
 Adverbs are words that typically modify [verbs](VERB) for such categories as time, place, direction or manner. In Italian, they may also modify [adjectives](ADJ) (as in _<b>palesemente</b> falso_ "clearly fake"), other adverbs (as in _<b>molto</b> bene_ "very well"), or even [nouns](NOUN) / [pronouns](PRON) (as in _<b>proprio</b> lui_ "exactly him").
 		       
-<!-- Since in traditional Italian grammars there is no clear consensus on the existence of _pronominal adverbs_ as an independent morpho-syntactic category, we decided to avoid using the `ADV` postag to deal with potential pronominal adverbs which are rather treated as [`PRON`](https://universaldependencies.org/languages/it/pos/PRON).--> 
+<!-- Since in traditional Italian grammars there is no clear consensus on the existence of _pronominal adverbs_ as an independent morpho-syntactic category, we decided to avoid using the `ADV` postag to deal with potential pronominal adverbs which are rather treated as [`PRON`](https://universaldependencies.org/it/pos/PRON).--> 
 
 **Corresponding language-specific part-of-speech tags**
 

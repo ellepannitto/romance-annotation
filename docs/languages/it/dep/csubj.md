@@ -26,6 +26,6 @@ csubj(avventura, Sbarcare)
 cop(avventura, è)
 ```
 
-**NB** Note that when the clause is the subject of a passive clause (or more generally, any voice where the proto-agent argument does not become the subject of the clause), it should be tagged with the specialized subtype [`csubj:pass`](https://universaldependencies.org/languages/it/dep/csubj-pass). 
+**NB** Note that when the clause is the subject of a passive clause (or more generally, any voice where the proto-agent argument does not become the subject of the clause), it should be tagged with the specialized subtype [`csubj:pass`](https://universaldependencies.org/it/dep/csubj-pass). 
 
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:36 CET -->

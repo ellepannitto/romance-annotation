@@ -155,7 +155,7 @@ with a different syntactic structure. When the reported speech is
 embedded in a subordinate clause (with or without an overt
 complementizer _que_, a not frequent construction in Portuguese, but
 frequent in many languages, as English), the subordinate clause is
-a [`ccomp`](https://universaldependencies.org/languages/pt/dep/ccomp) of the speech verb.
+a [`ccomp`](https://universaldependencies.org/pt/dep/ccomp) of the speech verb.
 
 ```sdparse
 Van Himst disse que eles encontraram um homem-gol .
@@ -164,7 +164,7 @@ ccomp(disse, encontraram)
 
 When the reported speech follows the speech verb and is separated by a
 colon(:), the reported speech forms a main clause that attaches to the
-preceding main clause with a [`parataxis`](https://universaldependencies.org/languages/pt/dep/parataxis) relation, hence with the
+preceding main clause with a [`parataxis`](https://universaldependencies.org/pt/dep/parataxis) relation, hence with the
 speech verb as its head.
 
 ```sdparse
@@ -174,7 +174,7 @@ parataxis(disse, encontraram)
 
 However, when the speech verb occurs as a medial or final
 parenthetical, the relation is reversed and the speech verb is treated
-as a [`parataxis`](https://universaldependencies.org/languages/pt/dep/parataxis) of the reported speech.
+as a [`parataxis`](https://universaldependencies.org/pt/dep/parataxis) of the reported speech.
 
 ```sdparse
 Eles encontraram um homem - gol, disse Van Himst.
@@ -205,7 +205,7 @@ parataxis(Lisboa, Público)
 
 **Interjected clauses**
 
-Single word or phrase interjections are analyzed as [`discourse`](https://universaldependencies.org/languages/pt/dep/discourse), but
+Single word or phrase interjections are analyzed as [`discourse`](https://universaldependencies.org/pt/dep/discourse), but
 when a whole clause is interjected, we use the relation parataxis.
 
 ```sdparse

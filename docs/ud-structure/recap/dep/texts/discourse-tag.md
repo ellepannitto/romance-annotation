@@ -5,7 +5,7 @@
 
 *Shortdef: tag questions* · [Open original page](/languages/fr/dep/discourse-tag)
 
-In French spoken treebanks, the `discourse:tag` subtype of the [`discourse`](https://universaldependencies.org/languages/fr/dep/discourse) relation is used for questions tags.
+In French spoken treebanks, the `discourse:tag` subtype of the [`discourse`](https://universaldependencies.org/fr/dep/discourse) relation is used for questions tags.
 Most frequent questions tags are _…, hein ?_ or _…, non ?_
 
 
@@ -26,7 +26,7 @@ discourse:tag(avait,souviens)
 
 *Shortdef: tag* · [Open original page](/languages/it/dep/discourse-tag)
 
-The specialization is used in KIParlaForest for tag questions: short elements added at the end of a clause that ask the interlocutor for confirmation or agreement (*no*, *giusto*). The tag is attached to the head of the clause it refers to. It does not contribute to the syntax of the clause and does not have an answer function of its own, unlike a [`discourse`](https://universaldependencies.org/languages/it/dep/discourse) particle used as an answer.
+The specialization is used in KIParlaForest for tag questions: short elements added at the end of a clause that ask the interlocutor for confirmation or agreement (*no*, *giusto*). The tag is attached to the head of the clause it refers to. It does not contribute to the syntax of the clause and does not have an answer function of its own, unlike a [`discourse`](https://universaldependencies.org/it/dep/discourse) particle used as an answer.
 
 ```conllu
 **text = perché eri piccolina e in famiglia no**

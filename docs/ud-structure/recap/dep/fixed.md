@@ -36,7 +36,7 @@ Editable source on GitHub: [`docs/ud-structure/recap/dep/texts/fixed.md`](https:
 
 *Shortdef: fixed* · [Open original page](/languages/fr/dep/fixed)
 
-The `fixed` relation is one of the three relations for multiword expressions (MWEs) (the other two being [`flat`](https://universaldependencies.org/languages/fr/dep/flat) and [`compound`](https://universaldependencies.org/languages/fr/dep/compound)).
+The `fixed` relation is one of the three relations for multiword expressions (MWEs) (the other two being [`flat`](https://universaldependencies.org/fr/dep/flat) and [`compound`](https://universaldependencies.org/fr/dep/compound)).
 It is used for certain fixed grammaticized expressions that behave like function words or short adverbials.
 Fixed MWEs are annotated in a flat structure, where all subsequent words in the expression are attached to the first one using the fixed label.
 
@@ -77,7 +77,7 @@ case(jours, il)
 *Shortdef: multi-word expression* · [Open original page](/languages/it/dep/fixed)
 
 The <code>fixed</code> relation is one of the three relations for multiword expressions (MWEs)
-(the other two being [`flat`](https://universaldependencies.org/languages/it/dep/flat) and [`compound`](https://universaldependencies.org/languages/it/dep/compound)). 
+(the other two being [`flat`](https://universaldependencies.org/it/dep/flat) and [`compound`](https://universaldependencies.org/it/dep/compound)). 
 It is used for certain fixed grammaticized expressions that behave
 like function words or short adverbials.
 Any grammatical class can take part in a multiword expression, but usually they are a combination of adverbials and prepositions (usually *a* or *di*).
@@ -121,14 +121,14 @@ fixed(Fino, quando)
 *Shortdef: fixed multi-word expression* · [Open original page](/languages/pt/dep/fixed)
 
 The multi-word expression (modifier) relation is one of the three
-relations ([`compound`](https://universaldependencies.org/languages/pt/dep/compound), `fixed`, [`flat`](https://universaldependencies.org/languages/pt/dep/flat)) for compounding.
+relations ([`compound`](https://universaldependencies.org/pt/dep/compound), `fixed`, [`flat`](https://universaldependencies.org/pt/dep/flat)) for compounding.
 It is used for certain fixed grammaticized expressions that behave
 like function words or short adverbials.
 
 The scope of `fixed` annotation corresponds roughly to the *fixed
 expressions* category of
 [Sag et al.](http://lingo.stanford.edu/pubs/WP-2001-03.pdf), but
-excludes any relations in scope of [`flat`](https://universaldependencies.org/languages/pt/dep/flat) or [`compound`](https://universaldependencies.org/languages/pt/dep/compound).
+excludes any relations in scope of [`flat`](https://universaldependencies.org/pt/dep/flat) or [`compound`](https://universaldependencies.org/pt/dep/compound).
 Additionally, limited morphosyntactic variation may be allowed
 for MWEs in exceptional cases.
 
@@ -263,7 +263,7 @@ In _ti viviæ de ciù_ “you will live longer”, _de ciù_ forms a fixed adver
 
 ```
 
-By contrast, in _e critiche de ciù governi_ “criticism from several governments”, _de_ introduces the noun phrase and _ciù_ “several” is a [`DET`](https://universaldependencies.org/languages/lij/pos/DET) modifying _governi_ with [`det`](https://universaldependencies.org/u/dep/det.html):
+By contrast, in _e critiche de ciù governi_ “criticism from several governments”, _de_ introduces the noun phrase and _ciù_ “several” is a [`DET`](https://universaldependencies.org/lij/pos/DET) modifying _governi_ with [`det`](https://universaldependencies.org/u/dep/det.html):
 
 ```conllu
 1	e	o	DET	_	_	2	det	_	Gloss=the

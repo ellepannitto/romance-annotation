@@ -129,7 +129,7 @@ Examples
 
 - [layered features](https://universaldependencies.org/u/overview/feat-layers.html) [Number[psor]]() and [Person[psor]]() are used on possessive personal determiners to indicate possessor related features.
  - `Number[cxtx]` and `Gender[cxtx]` when the corresponding feature is not morphologically marked but can be inferred from the context.
- - `Number[lex]` and `Gender[lex]` when the corresponding feature is lexical and not morphological , such as the [`Gender`](https://universaldependencies.org/languages/fr/feat/Gender) of nouns
+ - `Number[lex]` and `Gender[lex]` when the corresponding feature is lexical and not morphological , such as the [`Gender`](https://universaldependencies.org/fr/feat/Gender) of nouns
  - `Tense[denom]`, which is used for denominative features (associated with `VerbForm=Part`).
 
 **Dedicated `feat/` pages (2)**: [`Number:psor`](/languages/fr/feat/Number-psor), [`Person:psor`](/languages/fr/feat/Person-psor)

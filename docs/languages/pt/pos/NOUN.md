@@ -7,9 +7,9 @@
 
 Nouns are a part of speech typically denoting a person, place, thing, animal or idea.
 
-The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/languages/pt/pos/PROPN) for proper nouns and [`PRON`](https://universaldependencies.org/languages/pt/pos/PRON) for pronouns.
+The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/pt/pos/PROPN) for proper nouns and [`PRON`](https://universaldependencies.org/pt/pos/PRON) for pronouns.
 
-Portuguese nouns have the features [`Gender`](https://universaldependencies.org/languages/pt/feat/Gender) and [`Number`](https://universaldependencies.org/languages/pt/feat/Number).
+Portuguese nouns have the features [`Gender`](https://universaldependencies.org/pt/feat/Gender) and [`Number`](https://universaldependencies.org/pt/feat/Number).
 
 ### Examples
 

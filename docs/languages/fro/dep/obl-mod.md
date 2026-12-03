@@ -19,7 +19,7 @@ obl:mod(eut, en)
 
 <!-- **TO DO:** The two relations, `obl` and `advmod`, are actually functionally identical,
 but the former is used for nominals. The double label should thus be dissolved. If the
-UPOS tag is [`PRON`](https://universaldependencies.org/languages/fro/pos/PRON), the relation should be `obl`. If the UPOS tag is [`ADV`](https://universaldependencies.org/languages/fro/pos/ADV), the relation
+UPOS tag is [`PRON`](https://universaldependencies.org/fro/pos/PRON), the relation should be `obl`. If the UPOS tag is [`ADV`](https://universaldependencies.org/fro/pos/ADV), the relation
 should be `advmod`. Most of the occurrences are currently tagged `ADV`. -->
 
 

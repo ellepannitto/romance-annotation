@@ -1,4 +1,4 @@
-A nominal subject (`nsubj`) is a nominal phrase which is the syntactic subject of a clause. (See [`csubj`](https://universaldependencies.org/languages/fro/dep/csubj) for when the subject is clausal.)
+A nominal subject (`nsubj`) is a nominal phrase which is the syntactic subject of a clause. (See [`csubj`](https://universaldependencies.org/fro/dep/csubj) for when the subject is clausal.)
 When there is an empty argument in a grammatical subject position (expletive), it is labeled as `expl`.
 
 ```conllu

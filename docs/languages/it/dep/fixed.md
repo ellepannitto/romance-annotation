@@ -4,7 +4,7 @@
 
 
 The <code>fixed</code> relation is one of the three relations for multiword expressions (MWEs)
-(the other two being [`flat`](https://universaldependencies.org/languages/it/dep/flat) and [`compound`](https://universaldependencies.org/languages/it/dep/compound)). 
+(the other two being [`flat`](https://universaldependencies.org/it/dep/flat) and [`compound`](https://universaldependencies.org/it/dep/compound)). 
 It is used for certain fixed grammaticized expressions that behave
 like function words or short adverbials.
 Any grammatical class can take part in a multiword expression, but usually they are a combination of adverbials and prepositions (usually *a* or *di*).

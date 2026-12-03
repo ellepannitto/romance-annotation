@@ -1,4 +1,4 @@
-The specialization is used in KIParlaForest for tag questions: short elements added at the end of a clause that ask the interlocutor for confirmation or agreement (*no*, *giusto*). The tag is attached to the head of the clause it refers to. It does not contribute to the syntax of the clause and does not have an answer function of its own, unlike a [`discourse`](https://universaldependencies.org/languages/it/dep/discourse) particle used as an answer.
+The specialization is used in KIParlaForest for tag questions: short elements added at the end of a clause that ask the interlocutor for confirmation or agreement (*no*, *giusto*). The tag is attached to the head of the clause it refers to. It does not contribute to the syntax of the clause and does not have an answer function of its own, unlike a [`discourse`](https://universaldependencies.org/it/dep/discourse) particle used as an answer.
 
 ```conllu
 # text = perché eri piccolina e in famiglia no

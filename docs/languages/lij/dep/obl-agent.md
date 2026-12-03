@@ -51,9 +51,9 @@ The relation also occurs with passive participles modifying nouns.
 
 Oblique complements of adjectives instead take [obl:arg](/languages/lij/dep/obl-arg#adjectival-complement).
 
-Sources and instruments introduced by _da_ take [`obl`](https://universaldependencies.org/u/dep/obl.html) as modifiers or [`obl:arg`](https://universaldependencies.org/languages/lij/dep/obl-arg) as selected arguments.
+Sources and instruments introduced by _da_ take [`obl`](https://universaldependencies.org/u/dep/obl.html) as modifiers or [`obl:arg`](https://universaldependencies.org/lij/dep/obl-arg) as selected arguments.
 
-In non-passive causative or permissive constructions, an oblique causee takes [`obl:arg`](https://universaldependencies.org/languages/lij/dep/obl-arg). In _a fa lavâ a machina da seu maio_ “she has her husband wash the car”, _lavâ_ takes [`ccomp`](https://universaldependencies.org/u/dep/ccomp.html) because its actor is expressed separately by _da seu maio_, which attaches to the infinitive with `obl:arg`.
+In non-passive causative or permissive constructions, an oblique causee takes [`obl:arg`](https://universaldependencies.org/lij/dep/obl-arg). In _a fa lavâ a machina da seu maio_ “she has her husband wash the car”, _lavâ_ takes [`ccomp`](https://universaldependencies.org/u/dep/ccomp.html) because its actor is expressed separately by _da seu maio_, which attaches to the infinitive with `obl:arg`.
 
 ```conllu
 1	a	o	PRON	_	_	2	nsubj	_	Gloss=she

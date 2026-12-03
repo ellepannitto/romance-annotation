@@ -14,7 +14,7 @@ expressed inflectionally or using auxilliary verbs or particles.
 
 Note that the `VERB` tag covers main verbs _(content verbs)_ and
 _copulas_ but it does not cover _auxiliary verbs_, for which there is
-the [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_) tag. Auxiliares are verbs that are used in verb phrases expressing 
+the [`AUX`](https://universaldependencies.org/pt/pos/AUX_) tag. Auxiliares are verbs that are used in verb phrases expressing 
 only grammatical function (as tense or mood) and do not have semantic content. 
 For example, _estava comendo_ ("was eating"), where "estar/be" is the auxiliary verb.
 
@@ -30,14 +30,14 @@ where "parece" and "estar" would be tagged as auxiliaries.
 
 Note that _participles_ are word forms that may share properties and
 usage of adjectives and verbs. Depending on language and context, they
-may be classified as either `VERB` or [`ADJ`](https://universaldependencies.org/languages/pt/pos/ADJ), e.g. "nomeado/appointed".
+may be classified as either `VERB` or [`ADJ`](https://universaldependencies.org/pt/pos/ADJ), e.g. "nomeado/appointed".
 
 _Gerunds_ ("comendo/eating") and _infinitives_ ("nomear/appoint") are classified as `VERB`.
 
 <!-- Note that there are verb forms such as _transgressives_ or _adverbial
 participles_ that share properties and usage of adverbs and
 verbs. Depending on language and context, they may be classified as
-either `VERB` or [`ADV`](https://universaldependencies.org/languages/pt/pos/ADV). -->
+either `VERB` or [`ADV`](https://universaldependencies.org/pt/pos/ADV). -->
 
 ### Examples
 

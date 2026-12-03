@@ -34,7 +34,7 @@ Editable source on GitHub: [`docs/ud-structure/recap/dep/texts/obl.md`](https://
 *Shortdef: oblique nominal* · [Open original page](/languages/fr/dep/obl)
 
 In UDv2, the `obl` relation is used for a nominal dependent of a verb.
-However, this dependent is neither a subject (for which we use the [`nsubj`](https://universaldependencies.org/languages/fr/dep/nsubj) relation) nor a direct object (for which we use the [`obj`](https://universaldependencies.org/languages/fr/dep/obj) relation).
+However, this dependent is neither a subject (for which we use the [`nsubj`](https://universaldependencies.org/fr/dep/nsubj) relation) nor a direct object (for which we use the [`obj`](https://universaldependencies.org/fr/dep/obj) relation).
 
 ```sdparse
 Sara donne une fleur à Tom . \n Sara gives a flower to Tom.
@@ -42,11 +42,11 @@ obl(donne, Tom)
 case(Tom, à)
 ```
 
-In **UD_French-Sequoia**, the `obl` relation is not used but it is replaced by [`obl:mod`](https://universaldependencies.org/languages/fr/dep/obl-mod) or [`obl:arg`](https://universaldependencies.org/languages/fr/dep/obl-arg).
+In **UD_French-Sequoia**, the `obl` relation is not used but it is replaced by [`obl:mod`](https://universaldependencies.org/fr/dep/obl-mod) or [`obl:arg`](https://universaldependencies.org/fr/dep/obl-arg).
 
 In **UD_French-GSD**, the distinction `obl:mod` / `obl:arg` is not available everywhere, the `obl` relation is then used.
 
-**UD_French-Spoken** uses the `obl:mod` relation when the dependent is a modifier of the verb and the [`obl:arg`](https://universaldependencies.org/languages/fr/dep/obl-arg) relation when the dependent is a core argument of the verb.
+**UD_French-Spoken** uses the `obl:mod` relation when the dependent is a modifier of the verb and the [`obl:arg`](https://universaldependencies.org/fr/dep/obl-arg) relation when the dependent is a core argument of the verb.
 
 Here are a few examples:
 
@@ -86,7 +86,7 @@ obl(esterno, sito)
 case(sito, al)
 ```
 
-<code>obl</code> is also used for the agent of a passive verb with the subtype [`obl:agent`](https://universaldependencies.org/languages/it/dep/obl-agent):
+<code>obl</code> is also used for the agent of a passive verb with the subtype [`obl:agent`](https://universaldependencies.org/it/dep/obl-agent):
 
 ```sdparse
 La riunione è stata chiesta dagli stessi commissari 
@@ -117,7 +117,7 @@ case(atomica, dell')
 *Shortdef: oblique nominal* · [Open original page](/languages/pt/dep/obl)
 
 In UD, the `obl` relation is used for a nominal dependent of a verb. 
-However, this dependent is neither a subject (for which we use the [`nsubj`](https://universaldependencies.org/languages/pt/dep/nsubj) relation) nor a direct object (for which we use the [`obj`](https://universaldependencies.org/languages/pt/dep/obj) relation). The relation is specially useful for annotate the adjunct adverbials that are noun phrase or nouns:
+However, this dependent is neither a subject (for which we use the [`nsubj`](https://universaldependencies.org/pt/dep/nsubj) relation) nor a direct object (for which we use the [`obj`](https://universaldependencies.org/pt/dep/obj) relation). The relation is specially useful for annotate the adjunct adverbials that are noun phrase or nouns:
 
 ```sdparse
 Concentre-se nas suas aspirações e então siga com confiança na direção dos seus objetivos.

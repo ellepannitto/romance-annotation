@@ -11,7 +11,7 @@ Adjectives in Italian normally agree in number and gender with the noun they mod
 
 The class of adjectives in Italian UD also includes ordinal numbers and participial adjectives, both behaving as adjectives morphologically and syntactically.
 
-To conform to the UD guidelines, possessive adjectives are handled as determiners [`DET`](https://universaldependencies.org/languages/it/pos/DET).
+To conform to the UD guidelines, possessive adjectives are handled as determiners [`DET`](https://universaldependencies.org/it/pos/DET).
 
 
 ### Corresponding language-specific part-of-speech tags

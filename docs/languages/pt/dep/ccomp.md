@@ -20,7 +20,7 @@ ccomp(imagina, chegado)
 Such clausal complements may be finite or nonfinite. However, if the
 subject of the clausal complement is controlled (that is, must be the
 same as the higher subject or object, with no other possible
-interpretation) the appropriate relation is [`xcomp`](https://universaldependencies.org/languages/pt/dep/xcomp).
+interpretation) the appropriate relation is [`xcomp`](https://universaldependencies.org/pt/dep/xcomp).
 
 ```sdparse
 The boss said to start digging
@@ -57,7 +57,7 @@ considering adopting it in a revision of UD.)
 
 _Note:_ In earlier versions of SD/USD, complement clauses with nouns
 like *fact* or *report* were also analyzed as `ccomp`.  However, we
-now analyze them as [`acl`](https://universaldependencies.org/languages/pt/dep/acl). Hence, `ccomp` does not appear in
+now analyze them as [`acl`](https://universaldependencies.org/pt/dep/acl). Hence, `ccomp` does not appear in
 nominals.  This makes sense, since nominals normally do not take core
 arguments.
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:26 CET -->

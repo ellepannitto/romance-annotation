@@ -8,7 +8,7 @@ Dislocated elements are attached to the same governor as the dependent that they
 
 This construction is quite frequent in spoken French.
 
-Since 2.18, this relation is refined in the treebanks **French-GSD**, **French-ParisStories**, **French-Rhapsodie** and **French-Sequoia**, with the relations [`dislocated:subj`](https://universaldependencies.org/languages/fr/dep/dislocated-subj), [`dislocated:obj`](https://universaldependencies.org/languages/fr/dep/dislocated-obj), [`dislocated:obl`](https://universaldependencies.org/languages/fr/dep/dislocated-obl) and [`dislocated:mod`](https://universaldependencies.org/languages/fr/dep/dislocated-mod).
+Since 2.18, this relation is refined in the treebanks **French-GSD**, **French-ParisStories**, **French-Rhapsodie** and **French-Sequoia**, with the relations [`dislocated:subj`](https://universaldependencies.org/fr/dep/dislocated-subj), [`dislocated:obj`](https://universaldependencies.org/fr/dep/dislocated-obj), [`dislocated:obl`](https://universaldependencies.org/fr/dep/dislocated-obl) and [`dislocated:mod`](https://universaldependencies.org/fr/dep/dislocated-mod).
 
 ```sdparse
 Pierre je ne l' aime pas beaucoup  \n Peter I don't like him much

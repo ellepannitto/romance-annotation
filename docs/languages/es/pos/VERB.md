@@ -4,14 +4,14 @@ Spanish verbs play a central role in sentence structure and are characterized by
 reflect person, number, tense, mood, and aspect.
 
 It is important to note that the VERB tag is used for main verbs (content verbs) but not for auxiliary verbs and
-copulas. Instead, the [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_) tag is assigned to these verbs. Auxiliary verbs help form compound tenses, passive voice,
+copulas. Instead, the [`AUX`](https://universaldependencies.org/es/pos/AUX_) tag is assigned to these verbs. Auxiliary verbs help form compound tenses, passive voice,
 and other grammatical constructions, while copulas serve as linking verbs, often expressing states or conditions.
 In the case of Spanish, the copula verbs _ser_ and _estar_ "to be" are generally tagged as AUX when they function
 as linking verbs.
 
 Note that in Spanish, participles are word forms that may share properties and usage of adjectives and verbs.
-Depending on context, they may be classified as either VERB or [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ). Similarly, infinitives  can be either VERB or
-[`NOUN`](https://universaldependencies.org/languages/es/pos/NOUN); _comer_ "to eat" could be a verb (`VerbForm=Inf`) or a noun in a context like _el comer_ "the eating".
+Depending on context, they may be classified as either VERB or [`ADJ`](https://universaldependencies.org/es/pos/ADJ). Similarly, infinitives  can be either VERB or
+[`NOUN`](https://universaldependencies.org/es/pos/NOUN); _comer_ "to eat" could be a verb (`VerbForm=Inf`) or a noun in a context like _el comer_ "the eating".
 
 ### Spanish enclitics
 

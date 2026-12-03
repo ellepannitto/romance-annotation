@@ -24,7 +24,7 @@ case(ministère, devant)
 case(enseignement, de)
 ```
 
-When a preposition introduce a clause, the relation [`mark`](https://universaldependencies.org/languages/fr/dep/mark) is used
+When a preposition introduce a clause, the relation [`mark`](https://universaldependencies.org/fr/dep/mark) is used
 
 ```sdparse
 En attendant , asseyez-vous ici \n While waiting, seat down here

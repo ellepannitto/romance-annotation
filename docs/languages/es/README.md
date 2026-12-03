@@ -29,51 +29,51 @@ This is an overview only. For more detailed discussion and examples, see the lis
 * Spanish uses all 17 universal POS categories, including particles ([`PART`](https://universaldependencies.org/u/pos/PART.html)).
 * The only word to be tagged as particle is _no_ “not”.
 * TODO: rules for the PRON vs. DET distinction.
-* Spanish auxiliary verbs ([`AUX`](https://universaldependencies.org/languages/es/pos/AUX_)) are:
+* Spanish auxiliary verbs ([`AUX`](https://universaldependencies.org/es/pos/AUX_)) are:
   * _ser_ and _estar_ “to be”, used as copulas
   * _ser_ “to be” for the passive (_la sentencia fue publicada_ “the sentence was published”)
   * _estar_ “to be” for the progressive (_mis hijos están estudiando inglés_ “my children are studying English”)
   * _haber_ “to be/have” for the perfect tenses (_ha venido hoy_ “he came today”)
-* There are four main (de)verbal forms, distinguished by the UPOS tag and the value of the [`VerbForm`](https://universaldependencies.org/languages/es/feat/VerbForm) feature:
-  * Infinitive `Inf`, tagged [`VERB`](https://universaldependencies.org/languages/es/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_), e.g. _estudiar_ “to study”.
-  * Finite verb `Fin`, tagged [`VERB`](https://universaldependencies.org/languages/es/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_), e.g. _estudio_ “I study”.
-  * Participle `Part`, tagged [`VERB`](https://universaldependencies.org/languages/es/pos/VERB), [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_) or [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ), e.g. _estudiado_ “studied”.
+* There are four main (de)verbal forms, distinguished by the UPOS tag and the value of the [`VerbForm`](https://universaldependencies.org/es/feat/VerbForm) feature:
+  * Infinitive `Inf`, tagged [`VERB`](https://universaldependencies.org/es/pos/VERB) or [`AUX`](https://universaldependencies.org/es/pos/AUX_), e.g. _estudiar_ “to study”.
+  * Finite verb `Fin`, tagged [`VERB`](https://universaldependencies.org/es/pos/VERB) or [`AUX`](https://universaldependencies.org/es/pos/AUX_), e.g. _estudio_ “I study”.
+  * Participle `Part`, tagged [`VERB`](https://universaldependencies.org/es/pos/VERB), [`AUX`](https://universaldependencies.org/es/pos/AUX_) or [`ADJ`](https://universaldependencies.org/es/pos/ADJ), e.g. _estudiado_ “studied”.
   * Gerund `Ger` (Spanish _gerundio_) or present participle, e.g. _estudiando_ “studying”.
     The gerund can be used as a present participle together with the auxiliary _estar_:
     _Adidas está ayudando a limpiar los océanos._ “Adidas is helping to clean up the oceans.”
-    It can also be used with a pseudo-copular verb such as _seguir_, in which case it is attached to the pseudo-copula as its [`xcomp`](https://universaldependencies.org/languages/es/dep/xcomp):
+    It can also be used with a pseudo-copular verb such as _seguir_, in which case it is attached to the pseudo-copula as its [`xcomp`](https://universaldependencies.org/es/dep/xcomp):
     _Este gobierno seguirá teniendo que trabajar con él._ “This government will still have to work with him.”
-    Finally, it can be used as a converb, in which case it is attached to the main verb as [`advcl`](https://universaldependencies.org/languages/es/dep/advcl):
+    Finally, it can be used as a converb, in which case it is attached to the main verb as [`advcl`](https://universaldependencies.org/es/dep/advcl):
     _Lo obtiene viendo a sus amigos._ “She obtains it seeing her friends.”
 
 ### Nominal Features
 
-* Nominal words ([`NOUN`](https://universaldependencies.org/languages/es/pos/NOUN), [`PROPN`](https://universaldependencies.org/languages/es/pos/PROPN) and [`PRON`](https://universaldependencies.org/languages/es/pos/PRON)) have an inherent [`Gender`](https://universaldependencies.org/languages/es/feat/Gender) feature with one of two values: `Masc` or `Fem`.
-  * The following parts of speech inflect for `Gender` because they must agree with nouns: [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ), [`DET`](https://universaldependencies.org/languages/es/pos/DET).
+* Nominal words ([`NOUN`](https://universaldependencies.org/es/pos/NOUN), [`PROPN`](https://universaldependencies.org/es/pos/PROPN) and [`PRON`](https://universaldependencies.org/es/pos/PRON)) have an inherent [`Gender`](https://universaldependencies.org/es/feat/Gender) feature with one of two values: `Masc` or `Fem`.
+  * The following parts of speech inflect for `Gender` because they must agree with nouns: [`ADJ`](https://universaldependencies.org/es/pos/ADJ), [`DET`](https://universaldependencies.org/es/pos/DET).
     Only a subset of adjectives can inflect for gender, with the suffix _-o_ indicating the masculine
     and _-a_ the feminine. A large group of adjectives (e.g. _grande_ “big” or _feliz_ “happy”)
     have just one form regardless of the gender of the modified noun. These adjectives have the
     gender feature empty.
-* The two values of the [`Number`](https://universaldependencies.org/languages/es/feat/Number) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
-  [`NOUN`](https://universaldependencies.org/languages/es/pos/NOUN), [`PROPN`](https://universaldependencies.org/languages/es/pos/PROPN), [`PRON`](https://universaldependencies.org/languages/es/pos/PRON), [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ), [`DET`](https://universaldependencies.org/languages/es/pos/DET), [`VERB`](https://universaldependencies.org/languages/es/pos/VERB), [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_) (finite and participles).
-* [`Case`](https://universaldependencies.org/languages/es/feat/Case) has 4 possible values: `Nom`, `Dat`, `Acc`, `Com`.
-  It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/languages/es/pos/PRON)).
+* The two values of the [`Number`](https://universaldependencies.org/es/feat/Number) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
+  [`NOUN`](https://universaldependencies.org/es/pos/NOUN), [`PROPN`](https://universaldependencies.org/es/pos/PROPN), [`PRON`](https://universaldependencies.org/es/pos/PRON), [`ADJ`](https://universaldependencies.org/es/pos/ADJ), [`DET`](https://universaldependencies.org/es/pos/DET), [`VERB`](https://universaldependencies.org/es/pos/VERB), [`AUX`](https://universaldependencies.org/es/pos/AUX_) (finite and participles).
+* [`Case`](https://universaldependencies.org/es/feat/Case) has 4 possible values: `Nom`, `Dat`, `Acc`, `Com`.
+  It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/es/pos/PRON)).
   The “case” (i.e., role w.r.t. predicates or other phrases) of other nominals is expressed using prepositions, not morphologically.
-* [`Definite`](https://universaldependencies.org/languages/es/feat/Definite) has 2 values: `Ind`, `Def`. It is used to distinguish the indefinite and definite articles ([`DET`](https://universaldependencies.org/languages/es/pos/DET)).
+* [`Definite`](https://universaldependencies.org/es/feat/Definite) has 2 values: `Ind`, `Def`. It is used to distinguish the indefinite and definite articles ([`DET`](https://universaldependencies.org/es/pos/DET)).
 
 ### Degree and Polarity
 
-* [`Degree`](https://universaldependencies.org/languages/es/feat/Degree) applies to adjectives ([`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ)) and adverbs ([`ADV`](https://universaldependencies.org/languages/es/pos/ADV)) and has one of three possible values: `Pos`, `Cmp`, `Abs`.
+* [`Degree`](https://universaldependencies.org/es/feat/Degree) applies to adjectives ([`ADJ`](https://universaldependencies.org/es/pos/ADJ)) and adverbs ([`ADV`](https://universaldependencies.org/es/pos/ADV)) and has one of three possible values: `Pos`, `Cmp`, `Abs`.
   The absolute superlative is marked morphologically on adjectives.
   Otherwise, the comparative and superlative of most adjectives is formed periphrastically,
   and `Degree=Cmp` is only used with a few irregular forms.
-* [`Polarity`](https://universaldependencies.org/languages/es/feat/Polarity) is used to mark the negative particle _no,_ i.e., only the `Neg` value is used.
+* [`Polarity`](https://universaldependencies.org/es/feat/Polarity) is used to mark the negative particle _no,_ i.e., only the `Neg` value is used.
 
 ### Verbal Features
 
 * Infinitives have only the `VerbForm=Inf` feature.
-* Finite verbs always have one of four values of [`Mood`](https://universaldependencies.org/languages/es/feat/Mood): `Ind`, `Imp`, `Sub` and `Cnd`.
-* Finite verbs can have one of four values of [`Tense`](https://universaldependencies.org/languages/es/feat/Tense): `Past`, `Imp`, `Pres`, `Fut`.
+* Finite verbs always have one of four values of [`Mood`](https://universaldependencies.org/es/feat/Mood): `Ind`, `Imp`, `Sub` and `Cnd`.
+* Finite verbs can have one of four values of [`Tense`](https://universaldependencies.org/es/feat/Tense): `Past`, `Imp`, `Pres`, `Fut`.
   * Imperative and conditional forms do not have the `Tense` feature.
     (In Spanish grammar, the conditional is itself often classified as a tense.
     However, it is a mood in Universal Dependencies.)
@@ -83,25 +83,25 @@ This is an overview only. For more detailed discussion and examples, see the lis
   And it is not needed for the perfect tenses because they are constructed periphrastically.
 * The [`Voice`](https://universaldependencies.org/u/feat/Voice.html) feature is not used in Spanish because the passive voice is expressed periphrastically.
 * Gerunds have only the `VerbForm=Ger` feature. They do not inflect for gender or number; the suffix is always _-ndo_.
-* Participles have `VerbForm=Part`, `Tense=Past`, [`Gender`](https://universaldependencies.org/languages/es/feat/Gender) (`Masc` or `Fem`), and [`Number`](https://universaldependencies.org/languages/es/feat/Number) (`Sing` or `Plur`).
+* Participles have `VerbForm=Part`, `Tense=Past`, [`Gender`](https://universaldependencies.org/es/feat/Gender) (`Masc` or `Fem`), and [`Number`](https://universaldependencies.org/es/feat/Number) (`Sing` or `Plur`).
   The gender and number is annotated also in periphrastic perfect constructions, where the form is obligatorily masculine singular.
 
 ### Pronouns, Determiners, Quantifiers
 
-* [`PronType`](https://universaldependencies.org/languages/es/feat/PronType) is used with pronouns ([`PRON`](https://universaldependencies.org/languages/es/pos/PRON)) and determiners ([`DET`](https://universaldependencies.org/languages/es/pos/DET)).
-* [`NumType`](https://universaldependencies.org/languages/es/feat/NumType) is used with numerals ([`NUM`](https://universaldependencies.org/languages/es/pos/NUM)), adjectives ([`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ)) and determiners ([`DET`](https://universaldependencies.org/languages/es/pos/DET)).
-* [`NumForm`](https://universaldependencies.org/languages/es/feat/NumForm) is used with numerals ([`NUM`](https://universaldependencies.org/languages/es/pos/NUM)) and adjectives ([`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ)).
-* The [`Poss`](https://universaldependencies.org/languages/es/feat/Poss) feature marks possessive personal determiners (e.g. _mi_ “my”),
+* [`PronType`](https://universaldependencies.org/es/feat/PronType) is used with pronouns ([`PRON`](https://universaldependencies.org/es/pos/PRON)) and determiners ([`DET`](https://universaldependencies.org/es/pos/DET)).
+* [`NumType`](https://universaldependencies.org/es/feat/NumType) is used with numerals ([`NUM`](https://universaldependencies.org/es/pos/NUM)), adjectives ([`ADJ`](https://universaldependencies.org/es/pos/ADJ)) and determiners ([`DET`](https://universaldependencies.org/es/pos/DET)).
+* [`NumForm`](https://universaldependencies.org/es/feat/NumForm) is used with numerals ([`NUM`](https://universaldependencies.org/es/pos/NUM)) and adjectives ([`ADJ`](https://universaldependencies.org/es/pos/ADJ)).
+* The [`Poss`](https://universaldependencies.org/es/feat/Poss) feature marks possessive personal determiners (e.g. _mi_ “my”),
   possessive personal pronouns (e.g. _mío_ “mine”), and
   possessive interrogative or relative determiners (e.g. _cuyo_ “whose”).
-* The [`Reflex`](https://universaldependencies.org/languages/es/feat/Reflex) feature is always used together with `PronType=Prs` and it marks reflexive pronouns _(me, te, se, nos, os)._
+* The [`Reflex`](https://universaldependencies.org/es/feat/Reflex) feature is always used together with `PronType=Prs` and it marks reflexive pronouns _(me, te, se, nos, os)._
   Note that their forms in the first and second person are ambiguous with irreflexive accusative forms, and the `Reflex` feature
   must be decided by context.
-* [`Person`](https://universaldependencies.org/languages/es/feat/Person) is a lexical feature of personal pronouns ([`PRON`](https://universaldependencies.org/languages/es/pos/PRON)) and has three values, `1`, `2` and `3`.
-  With personal possessive determiners ([`DET`](https://universaldependencies.org/languages/es/pos/DET)), the feature actually encodes the person of the possessor.
+* [`Person`](https://universaldependencies.org/es/feat/Person) is a lexical feature of personal pronouns ([`PRON`](https://universaldependencies.org/es/pos/PRON)) and has three values, `1`, `2` and `3`.
+  With personal possessive determiners ([`DET`](https://universaldependencies.org/es/pos/DET)), the feature actually encodes the person of the possessor.
   Person is not marked on other types of pronouns and on nouns, although they can be almost always interpreted as the 3rd person.
-  * As a cross-reference to subject, person is also marked on finite verbs ([`VERB`](https://universaldependencies.org/languages/es/pos/VERB), [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_)).
-* The [`Polite`](https://universaldependencies.org/languages/es/feat/Polite) feature distinguishes informal second-person pronouns (_tú, vosotros,_ `Polite=Infm`)
+  * As a cross-reference to subject, person is also marked on finite verbs ([`VERB`](https://universaldependencies.org/es/pos/VERB), [`AUX`](https://universaldependencies.org/es/pos/AUX_)).
+* The [`Polite`](https://universaldependencies.org/es/feat/Polite) feature distinguishes informal second-person pronouns (_tú, vosotros,_ `Polite=Infm`)
   from the formal _usted, ustedes_ (`Polite=Form`).
 * There is one [layered feature](https://universaldependencies.org/u/overview/feat-layers.html), [Number[psor]]().
   It appears with possessive determiners and encodes the lexical number of the possessor.
@@ -119,12 +119,12 @@ This is an overview only. For more detailed discussion and examples, see the lis
 ### Core Arguments, Oblique Arguments and Adjuncts
 
 * The dominant word order in Spanish is SVO, but other word orders, especially OVS and SOV, are also possible.
-* Nominal subject ([`nsubj`](https://universaldependencies.org/languages/es/dep/nsubj)) is a bare noun phrase without preposition.
+* Nominal subject ([`nsubj`](https://universaldependencies.org/es/dep/nsubj)) is a bare noun phrase without preposition.
   If it is a personal pronoun, it must be in the nominative form
   (note however that Spanish is a pro-drop language, where pronominal subjects can be omitted).
   It typically occurs preverbally, but it can occur after the verb as well.
   The morphology of a finite verb (or auxiliary) cross-references the person and number of its subject.
-* Direct nominal object ([`obj`](https://universaldependencies.org/languages/es/dep/obj)) is either a bare noun phrase (for inanimate objects)
+* Direct nominal object ([`obj`](https://universaldependencies.org/es/dep/obj)) is either a bare noun phrase (for inanimate objects)
   or a prepositional phrase with the preposition _a_ (for animate objects)
   or a personal pronoun in the accusative form.
   Note that the preposition _a_ is otherwise used to mark a range of oblique dependents.
@@ -136,16 +136,16 @@ This is an overview only. For more detailed discussion and examples, see the lis
     infinitives and gerunds, it occurs immediately after the verb (or after a dative clitic, if both are present),
     and is written together with the verb as one multiword token; we still treat it as a separate syntactic word.
   * The accusative clitic may occur together with the full nominal if the full nominal is brought to the front to set
-    the topic of the clause. In such constructions, the fronted object is attached via the [`dislocated`](https://universaldependencies.org/languages/es/dep/dislocated) relation
-    and the accusative clitic keeps the [`obj`](https://universaldependencies.org/languages/es/dep/obj) relation.
+    the topic of the clause. In such constructions, the fronted object is attached via the [`dislocated`](https://universaldependencies.org/es/dep/dislocated) relation
+    and the accusative clitic keeps the [`obj`](https://universaldependencies.org/es/dep/obj) relation.
   * A different construction is clitic doubling, where the object is not fronted but it is still represented both
     by the clitic and by the full nominal (as in _Pedro la ayudaba a ella_). In this construction, the clitic
-    receives the [`expl`](https://universaldependencies.org/u/dep/expl.html) relation and the full nominal is attached as [`obj`](https://universaldependencies.org/languages/es/dep/obj). (Cf. with clitic doubling for
+    receives the [`expl`](https://universaldependencies.org/u/dep/expl.html) relation and the full nominal is attached as [`obj`](https://universaldependencies.org/es/dep/obj). (Cf. with clitic doubling for
     beneficiaries, which is described below.)
 * The term ‘indirect object’ is traditionally used in Spanish grammar for the argument that represents the
   recipient or beneficiary of an action. However, these participants are not core arguments (they use oblique
   marking, either a preposition or a dative pronoun), hence they cannot be called indirect objects in UD
-  and the relation [`iobj`](https://universaldependencies.org/languages/es/dep/iobj) has no use in Spanish. To distinguish them from temporal and local adjuncts, we
+  and the relation [`iobj`](https://universaldependencies.org/es/dep/iobj) has no use in Spanish. To distinguish them from temporal and local adjuncts, we
   use the relation [`obl:arg`](https://universaldependencies.org/u/dep/obl.html) for the recipients.
   * The dative clitic may occur together with the full nominal denoting the recipient (as in _Pedro le dio un libro
     a María_). This construction is called clitic doubling. Both the noun and the clitic are attached directly to the
@@ -254,7 +254,7 @@ This is an overview only. For more detailed discussion and examples, see the lis
 ```
 
 * Extra attention has to be paid to the reflexive pronoun _se_. It can function as:
-  * Core object ([`obj`](https://universaldependencies.org/languages/es/dep/obj)): _él <b>se</b> vio en el espejo_ “he sighted himself in the mirror.”
+  * Core object ([`obj`](https://universaldependencies.org/es/dep/obj)): _él <b>se</b> vio en el espejo_ “he sighted himself in the mirror.”
   * Dative oblique argument ([`obl:arg`](https://universaldependencies.org/u/dep/obl.html)): _ella <b>se</b> dio un regalo_ “she gave herself a gift.”
   * Reciprocal core objects (`obj`): _<b>se</b> besaron_ “they kissed each other.”
   * Reflexive passive ([`expl:pass`](https://universaldependencies.org/u/dep/expl.html)): _<b>se</b> celebran los cien años del club_ “hundred years of the club are celebrated” (lit.  “celebrate themselves”);
@@ -266,8 +266,8 @@ This is an overview only. For more detailed discussion and examples, see the lis
     between the verb and the clitic as [`expl:pv`](https://universaldependencies.org/u/dep/expl.html), not `compound`. Example: _<b>se</b> trataba de un negocio nuevo_ “the matter is a new contract.”
     * _Arrepentirse_ “regret” is an example of an inherently reflexive verb: There is no _*arrepentir_. <!-- from Cristina's talk at ÚFAL Monday seminar in April 2023 -->
     * _Acordarse_ “remember” is an example where the reflexive morpheme carries derivation: The meaning has significantly shifted from the irreflexive _acordar_  “agree on”.
-* In passive clauses, the subject is labeled with [`nsubj:pass`](https://universaldependencies.org/languages/es/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/languages/es/dep/csubj-pass), respectively.
-  * The auxiliary verb in periphrastic passive is labeled [`aux:pass`](https://universaldependencies.org/languages/es/dep/aux-pass).
+* In passive clauses, the subject is labeled with [`nsubj:pass`](https://universaldependencies.org/es/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/es/dep/csubj-pass), respectively.
+  * The auxiliary verb in periphrastic passive is labeled [`aux:pass`](https://universaldependencies.org/es/dep/aux-pass).
 
 ### Non-verbal Clauses
 
@@ -278,15 +278,15 @@ This is an overview only. For more detailed discussion and examples, see the lis
 ### Relations Overview
 
 * The following relation subtypes are used in Spanish:
-  * [`acl:relcl`](https://universaldependencies.org/languages/es/dep/acl) for relative clauses
-  * [`nsubj:pass`](https://universaldependencies.org/languages/es/dep/nsubj-pass) for nominal subjects of passive verbs
-  * [`csubj:pass`](https://universaldependencies.org/languages/es/dep/csubj-pass) for clausal subjects of passive verbs
-  * [`aux:pass`](https://universaldependencies.org/languages/es/dep/aux-pass) for passive auxiliaries
+  * [`acl:relcl`](https://universaldependencies.org/es/dep/acl) for relative clauses
+  * [`nsubj:pass`](https://universaldependencies.org/es/dep/nsubj-pass) for nominal subjects of passive verbs
+  * [`csubj:pass`](https://universaldependencies.org/es/dep/csubj-pass) for clausal subjects of passive verbs
+  * [`aux:pass`](https://universaldependencies.org/es/dep/aux-pass) for passive auxiliaries
   * [`expl:pv`](https://universaldependencies.org/u/dep/expl.html) for obligatory reflexive pronouns attached to pronominal (inherently reflexive) verbs
   * [`expl:pass`](https://universaldependencies.org/u/dep/expl.html) for reflexive pronouns in reflexive passive constructions
   * [`obl:arg`](https://universaldependencies.org/u/dep/obl.html) for oblique arguments, in particular recipients/beneficiaries coded as dative pronouns or phrases with the preposition _a_
 * The following relation types are not used in Spanish at all:
-  [`clf`](https://universaldependencies.org/u/dep/clf.html), [`iobj`](https://universaldependencies.org/languages/es/dep/iobj)
+  [`clf`](https://universaldependencies.org/u/dep/clf.html), [`iobj`](https://universaldependencies.org/es/dep/iobj)
 
 ## Treebanks
 

@@ -55,9 +55,9 @@ fixed(vale, a)
 fixed(vale, dire)
 ```
 
-**NB** For prepositional multiword expressions the correct relations are [`case`](https://universaldependencies.org/languages/it/dep/case) or [`mark`](https://universaldependencies.org/languages/it/dep/mark).
+**NB** For prepositional multiword expressions the correct relations are [`case`](https://universaldependencies.org/it/dep/case) or [`mark`](https://universaldependencies.org/it/dep/mark).
 
-Adverbials realized by noun phrases or adpositional phrases are instead covered by the relation [`obl`](https://universaldependencies.org/languages/it/dep/obl):
+Adverbials realized by noun phrases or adpositional phrases are instead covered by the relation [`obl`](https://universaldependencies.org/it/dep/obl):
 
 ```sdparse
 oggi la canto qui da voi

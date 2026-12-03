@@ -50,7 +50,7 @@ cc(alemão, ou)
 ```
 
 *appos* is also used to link key-value pairs in addresses, signatures,
-etc. (see also the [`list`](https://universaldependencies.org/languages/pt/dep/list) label):
+etc. (see also the [`list`](https://universaldependencies.org/pt/dep/list) label):
 
 ```sdparse
 Steve Jones Fone: 555-9814 Email: jones@abc.edf

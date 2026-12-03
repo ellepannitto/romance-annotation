@@ -35,7 +35,7 @@ Editable source on GitHub: [`docs/ud-structure/recap/dep/texts/csubj-pass.md`](h
 
 *Shortdef: clausal passive subject* · [Open original page](/languages/es/dep/csubj-pass)
 
-The relation `csubj:pass` is a subtype of [`csubj`](https://universaldependencies.org/languages/es/dep/csubj) and it is used for a clause that functions
+The relation `csubj:pass` is a subtype of [`csubj`](https://universaldependencies.org/es/dep/csubj) and it is used for a clause that functions
 as the subject of another, passive clause.
 
 

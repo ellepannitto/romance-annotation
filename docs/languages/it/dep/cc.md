@@ -34,7 +34,7 @@ Ma non è il caso di pensare
 cc(caso, Ma)
 ```
 
-Elements that can assume the role of <code>cc</code> are POS tagged as <code>CONJ</code> and <code>SCONJ</code>, but there are also some <code>ADV</code> elements that have the role of conjunctions because they are used in a multiword expressions (for more on that see [`fixed`](https://universaldependencies.org/languages/it/dep/fixed)).
+Elements that can assume the role of <code>cc</code> are POS tagged as <code>CONJ</code> and <code>SCONJ</code>, but there are also some <code>ADV</code> elements that have the role of conjunctions because they are used in a multiword expressions (for more on that see [`fixed`](https://universaldependencies.org/it/dep/fixed)).
 
 ```sdparse
 Il nome di Sartori , così come il quello di Alma , compare .
@@ -44,5 +44,5 @@ fixed(così, come)
 
 **NB** Note that punctuation is never treated as coordinating conjunction. 
 
-For more on coordination, see the [`conj`](https://universaldependencies.org/languages/it/dep/conj) relation.
+For more on coordination, see the [`conj`](https://universaldependencies.org/it/dep/conj) relation.
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:26 CET -->

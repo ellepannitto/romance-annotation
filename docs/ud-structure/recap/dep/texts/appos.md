@@ -18,7 +18,7 @@ Appelation d'origine contrôlée  ( AOC )
 appos(Appelation, AOC)
 ```
 
-In **UD_French-Spoken**, two relations are used: `appos` and [`nmod:appos`](https://universaldependencies.org/languages/fr/dep/nmod-appos).
+In **UD_French-Spoken**, two relations are used: `appos` and [`nmod:appos`](https://universaldependencies.org/fr/dep/nmod-appos).
 
 ```sdparse
 la place Voltaire
@@ -110,7 +110,7 @@ cc(alemão, ou)
 ```
 
 *appos* is also used to link key-value pairs in addresses, signatures,
-etc. (see also the [`list`](https://universaldependencies.org/languages/pt/dep/list) label):
+etc. (see also the [`list`](https://universaldependencies.org/pt/dep/list) label):
 
 ```sdparse
 Steve Jones Fone: 555-9814 Email: jones@abc.edf

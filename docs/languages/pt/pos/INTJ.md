@@ -14,7 +14,7 @@ language. In Portuguese, we have interjections that are multi word expressions, 
 
 Note that words primarily belonging to another part of speech retains
 their original category when used in exclamations. For example, _God_
-is a [`NOUN`](https://universaldependencies.org/languages/pt/pos/NOUN) even in exclamatory uses. (This is an issue in our current version.)
+is a [`NOUN`](https://universaldependencies.org/pt/pos/NOUN) even in exclamatory uses. (This is an issue in our current version.)
 
 As a special case of interjections, we recognize feedback particles
 such as _taí_, _não_, etc.

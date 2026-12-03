@@ -125,7 +125,7 @@ nsubj(apparenza, ricchezza)
 cop(apparenza, è)
 ```
 
-The <code>nsubj</code> role is only applied to semantic arguments of a predicate. When there is an empty argument in a grammatical subject position (sometimes called a pleonastic or expletive), it is labeled as [`expl`](https://universaldependencies.org/languages/it/dep/expl) or better [`expl:impers`](https://universaldependencies.org/languages/it/dep/expl-impers)
+The <code>nsubj</code> role is only applied to semantic arguments of a predicate. When there is an empty argument in a grammatical subject position (sometimes called a pleonastic or expletive), it is labeled as [`expl`](https://universaldependencies.org/it/dep/expl) or better [`expl:impers`](https://universaldependencies.org/it/dep/expl-impers)
 
 ```sdparse
 Si può procedere .
@@ -133,8 +133,8 @@ expl:impers(procedere, Si)
 ```
 
 **NB**
-Note that when the verb is used in the passive voice the nominal syntactic subject is marked with the subtype [`nsubj:pass`](https://universaldependencies.org/languages/it/dep/nsubj-pass).
-When the subject is clausal, it's preferable to use other specialized relations ([`csubj`](https://universaldependencies.org/languages/it/dep/csubj) or its subtype [`csubj:pass`](https://universaldependencies.org/languages/it/dep/csubj-pass)).
+Note that when the verb is used in the passive voice the nominal syntactic subject is marked with the subtype [`nsubj:pass`](https://universaldependencies.org/it/dep/nsubj-pass).
+When the subject is clausal, it's preferable to use other specialized relations ([`csubj`](https://universaldependencies.org/it/dep/csubj) or its subtype [`csubj:pass`](https://universaldependencies.org/it/dep/csubj-pass)).
 
 </details>
 
@@ -146,7 +146,7 @@ When the subject is clausal, it's preferable to use other specialized relations 
 A nominal subject (`nsubj`) is a nominal which is the syntactic subject and the proto-agent of a clause.
 That is, it is in the position that passes typical grammatical test for subjecthood, and this argument is the more agentive,
 the do-er, or the proto-agent of the clause.
-(See [`csubj`](https://universaldependencies.org/languages/pt/dep/csubj) for when the subject is clausal. See `nsubjpass` and `csubjpass` for when the subject is not
+(See [`csubj`](https://universaldependencies.org/pt/dep/csubj) for when the subject is clausal. See `nsubjpass` and `csubjpass` for when the subject is not
 the proto-agent argument due to valence changing operations.) This nominal may be headed by a noun,
 or it may be a pronoun or relative pronoun, or in ellipsis contexts, other things such as an adjective.
 
@@ -157,7 +157,7 @@ nsubj(fez, Euler)
 
 <<!- The `nsubj` role is only applied to semantic arguments of a predicate.
 When there is an empty argument in a grammatical subject position (sometimes called a pleonastic or expletive),
-it is labeled as [`expl`](https://universaldependencies.org/languages/pt/dep/expl). If there is then a displaced subject
+it is labeled as [`expl`](https://universaldependencies.org/pt/dep/expl). If there is then a displaced subject
 in the clause, as in the English existential _there_ construction, it will be labeled as `nsubj`.) -->
 
 The governor of the `nsubj` relation might not always be a verb: when
@@ -210,7 +210,7 @@ nsubj(citește, El)
 
 *Shortdef: nominal subject* · [Open original page](/languages/fro/dep/nsubj)
 
-A nominal subject (`nsubj`) is a nominal phrase which is the syntactic subject of a clause. (See [`csubj`](https://universaldependencies.org/languages/fro/dep/csubj) for when the subject is clausal.)
+A nominal subject (`nsubj`) is a nominal phrase which is the syntactic subject of a clause. (See [`csubj`](https://universaldependencies.org/fro/dep/csubj) for when the subject is clausal.)
 When there is an empty argument in a grammatical subject position (expletive), it is labeled as `expl`.
 
 ```conllu

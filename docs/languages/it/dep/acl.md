@@ -54,7 +54,7 @@ quello/PRON di agevolare/VERB[VerbForm=Inf]  l' accesso
 acl(quello, agevolare)
 ```
 
-* cases of secondary predication for non-core argument of a clausal predicate. For more on that and secondary predication of core arguments see the [`xcomp`](https://universaldependencies.org/languages/it/dep/xcomp) relation.
+* cases of secondary predication for non-core argument of a clausal predicate. For more on that and secondary predication of core arguments see the [`xcomp`](https://universaldependencies.org/it/dep/xcomp) relation.
 
 ```sdparse
 Sono stati ritrovati sani e salvi cinque americani .
@@ -63,7 +63,7 @@ cc(sani, e)
 conj(sani, salvi)
 ```
 
-* relative clauses. See [`acl:relcl`](https://universaldependencies.org/languages/it/dep/acl-relcl).
+* relative clauses. See [`acl:relcl`](https://universaldependencies.org/it/dep/acl-relcl).
 
-In Italian relative clauses get assigned a specific relation [`acl:relcl`](https://universaldependencies.org/languages/it/dep/acl-relcl), a specification of <code>acl</code>. Also note that the <code>acl</code> relation contrasts with the [`advcl`](https://universaldependencies.org/languages/it/dep/advcl) relation, which is used for adverbial clauses that modify a predicate.
+In Italian relative clauses get assigned a specific relation [`acl:relcl`](https://universaldependencies.org/it/dep/acl-relcl), a specification of <code>acl</code>. Also note that the <code>acl</code> relation contrasts with the [`advcl`](https://universaldependencies.org/it/dep/advcl) relation, which is used for adverbial clauses that modify a predicate.
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:09 CET -->

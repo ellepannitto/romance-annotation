@@ -13,7 +13,7 @@ Note that cardinal numerals are covered by `NUM` whether they are used
 as determiners or not (as in _Windows <b>Sete</b>_) and whether they
 are expressed as words _(quatro)_, digits _(4)_ or Roman numerals
 _(IV)_. Other words functioning as determiners (including quantifiers
-such as _muito_ and _pouco_) are tagged [`DET`](https://universaldependencies.org/languages/pt/pos/DET).
+such as _muito_ and _pouco_) are tagged [`DET`](https://universaldependencies.org/pt/pos/DET).
 
 Note that there are words that may be traditionally called numerals in
 some languages (e.g. Czech and Portuguese) but which are not tagged `NUM`. 

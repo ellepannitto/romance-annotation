@@ -17,7 +17,7 @@ Principally, `VerbForm` is an inflectional feature of [verbs](VERB) and [auxilia
 
 ### <a name="Fin">`Fin`</a>: finite verb
 
-Verbs that have a non-empty [`Mood`](https://universaldependencies.org/languages/es/feat/Mood) are considered finite.Verbs t Finite verbs are those that are inflected to show agreement with the subject and indicate tense, mood, and sometimes aspect. They typically represent actions or states that are performed or experienced by the subject.
+Verbs that have a non-empty [`Mood`](https://universaldependencies.org/es/feat/Mood) are considered finite.Verbs t Finite verbs are those that are inflected to show agreement with the subject and indicate tense, mood, and sometimes aspect. They typically represent actions or states that are performed or experienced by the subject.
 
 #### Examples
 

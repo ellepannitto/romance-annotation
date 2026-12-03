@@ -5,7 +5,7 @@
 
 `acl` is used for finite and non-finite clauses that modify a
 noun. Note that in Spanish relative clauses get assigned a specific
-relation [`acl:relcl`](https://universaldependencies.org/languages/es/dep/acl), a subtype of `acl`.
+relation [`acl:relcl`](https://universaldependencies.org/es/dep/acl), a subtype of `acl`.
 
 ```sdparse
 una buena opción a tener en cuenta \n a good option to take into account

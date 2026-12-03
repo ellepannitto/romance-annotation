@@ -80,16 +80,16 @@
   adjectives and determiners and encode the lexical gender/number of the possessor. The extra layer
   is needed to distinguish these lexical features from the inflectional gender and number that mark
   agreement with the modified (possessed) noun.
-* [`Strength`](https://universaldependencies.org/languages/ro/feat/Strength) distinguishes strong (independent) and weak (clitic) forms of personal pronouns.
+* [`Strength`](https://universaldependencies.org/ro/feat/Strength) distinguishes strong (independent) and weak (clitic) forms of personal pronouns.
 
 ### Other Features
 
 * Besides the layered features listed above, there are several other language-specific features:
-  * [`Compound`](https://universaldependencies.org/languages/ro/feat/Compound) is a boolean feature that marks prepositions and conjunctions that can be
+  * [`Compound`](https://universaldependencies.org/ro/feat/Compound) is a boolean feature that marks prepositions and conjunctions that can be
     etymologically explained as fusions of multiple words.
-  * [`PartType`](https://universaldependencies.org/languages/ro/feat/PartType) distinguishes particles that mark the infinitive and those that mark the subjunctive.
-  * [`Position`](https://universaldependencies.org/languages/ro/feat/Position) distinguishes prenominal and postnominal determiners.
-  * [`Variant`](https://universaldependencies.org/languages/ro/feat/Variant)
+  * [`PartType`](https://universaldependencies.org/ro/feat/PartType) distinguishes particles that mark the infinitive and those that mark the subjunctive.
+  * [`Position`](https://universaldependencies.org/ro/feat/Position) distinguishes prenominal and postnominal determiners.
+  * [`Variant`](https://universaldependencies.org/ro/feat/Variant)
     * `Variant=Long` distinguishes long forms of infinitives and negative imperatives in nonstandard Romanian.
     * `Variant=Short` distinguishes the words written with hyphen, whish loss some characters in RRT.
 
@@ -97,26 +97,26 @@
 
 ### Core Arguments, Oblique Arguments and Adjuncts
 
-* Nominal subject ([`nsubj`](https://universaldependencies.org/languages/ro/dep/nsubj)) is a noun phrase in the nominative case, without preposition.
-  * An infinitive verb may serve as the subject and is labeled as clausal subject, [`csubj`](https://universaldependencies.org/languages/ro/dep/csubj).
+* Nominal subject ([`nsubj`](https://universaldependencies.org/ro/dep/nsubj)) is a noun phrase in the nominative case, without preposition.
+  * An infinitive verb may serve as the subject and is labeled as clausal subject, [`csubj`](https://universaldependencies.org/ro/dep/csubj).
   * A finite subordinate clause may serve as the subject and is labeled `csubj`.
-* For the purpose of UD the objects are divided to core objects, labeled [`obj`](https://universaldependencies.org/languages/ro/dep/obj) or [`iobj`](https://universaldependencies.org/languages/ro/dep/iobj), and oblique objects, labeled [`obl`](https://universaldependencies.org/u/dep/obl.html).
+* For the purpose of UD the objects are divided to core objects, labeled [`obj`](https://universaldependencies.org/ro/dep/obj) or [`iobj`](https://universaldependencies.org/ro/dep/iobj), and oblique objects, labeled [`obl`](https://universaldependencies.org/u/dep/obl.html).
   * All prepositional objects are considered oblique.
-  * Accusative objects of some verbs alternate with finite clausal complements, which are labeled [`ccomp`](https://universaldependencies.org/languages/ro/dep/ccomp).
+  * Accusative objects of some verbs alternate with finite clausal complements, which are labeled [`ccomp`](https://universaldependencies.org/ro/dep/ccomp).
   * If a verbal construction expands the `iobj`, it is labeled [`xcomp`](https://universaldependencies.org/u/dep/xcomp.html).
   * If a verb subcategorizes for two core objects, one of them accusative (or ccomp) and the other non-accusative,
     then the non-accusative object is labeled `iobj`. Core nominal objects in other situations are labeled just `obj`.
 * Adjuncts are usually prepositional phrases, but they can be bare noun phrases as well. They are labeled `obl`.
-* For the prepositional objects which cannot be omitted we used the label [`nmod:pmod`](https://universaldependencies.org/languages/ro/dep/nmod).
+* For the prepositional objects which cannot be omitted we used the label [`nmod:pmod`](https://universaldependencies.org/ro/dep/nmod).
 * This label is also used for the direct object which in Romanian language is preceded by the preposition _pe_
   to show that it names a person.
-  * Temporal modifiers are annotated as: [`nmod:tmod`](https://universaldependencies.org/languages/ro/dep/nmod); [`advmod:tmod`](https://universaldependencies.org/languages/ro/dep/advmod-tmod) or [`advcl:tcl`](https://universaldependencies.org/languages/ro/dep/advcl-tcl).
+  * Temporal modifiers are annotated as: [`nmod:tmod`](https://universaldependencies.org/ro/dep/nmod); [`advmod:tmod`](https://universaldependencies.org/ro/dep/advmod-tmod) or [`advcl:tcl`](https://universaldependencies.org/ro/dep/advcl-tcl).
 * Extra attention has to be paid to clitic forms of pronouns (accusative) and (dative). They can function as:
   * Core objects with weak form can be (`obj` or `iobj`): or `expl` if the `obj`. `iobj` is named also by a noun or another pronoun.
-  * The reflexive can be [`expl:pv`](https://universaldependencies.org/languages/ro/dep/expl), [`expl:impers`](https://universaldependencies.org/languages/ro/dep/expl), [`expl:poss`](https://universaldependencies.org/languages/ro/dep/expl-poss), [`expl:pass`](https://universaldependencies.org/languages/ro/dep/expl).
-* In passive clauses (both reflexive and periphrastic passive), the subject is labeled with [`nsubj:pass`](https://universaldependencies.org/languages/ro/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/languages/ro/dep/csubj-pass), respectively.
-  * The auxiliary verb in periphrastic passive is labeled [`aux:pass`](https://universaldependencies.org/languages/ro/dep/aux-pass).
-  * If the demoted agent is present, it has the form of a bare instrumental phrase and its relation is labeled [`nmod:agent`](https://universaldependencies.org/languages/ro/dep/nmod).
+  * The reflexive can be [`expl:pv`](https://universaldependencies.org/ro/dep/expl), [`expl:impers`](https://universaldependencies.org/ro/dep/expl), [`expl:poss`](https://universaldependencies.org/ro/dep/expl-poss), [`expl:pass`](https://universaldependencies.org/ro/dep/expl).
+* In passive clauses (both reflexive and periphrastic passive), the subject is labeled with [`nsubj:pass`](https://universaldependencies.org/ro/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/ro/dep/csubj-pass), respectively.
+  * The auxiliary verb in periphrastic passive is labeled [`aux:pass`](https://universaldependencies.org/ro/dep/aux-pass).
+  * If the demoted agent is present, it has the form of a bare instrumental phrase and its relation is labeled [`nmod:agent`](https://universaldependencies.org/ro/dep/nmod).
 
 ## Non-verbal Clauses
 
@@ -127,19 +127,19 @@
 ## Relations Overview
 
 * The following relation subtypes are used in Romanian:
-  * [`nsubj:pass`](https://universaldependencies.org/languages/ro/dep/nsubj-pass) for nominal subjects of passive verbs
-  * [`csubj:pass`](https://universaldependencies.org/languages/ro/dep/csubj-pass) for clausal subjects of passive verbs
-  * [`nmod:agent`](https://universaldependencies.org/languages/ro/dep/nmod) for agents of passive verbs
-  * [`nmod:pmod`](https://universaldependencies.org/languages/ro/dep/nmod) for prepositional objects which cannot be omitted as determiners of some verbs.
-  * [`expl:impers`](https://universaldependencies.org/languages/ro/dep/expl) for impersonal value of the reflexive
-  * [`expl:pv`](https://universaldependencies.org/languages/ro/dep/expl) for reflexive clitics of inherently reflexive verbs
-  * [`expl:pass`](https://universaldependencies.org/languages/ro/dep/expl) for reflexive clitics with passive value
-  * [`expl:poss`](https://universaldependencies.org/languages/ro/dep/expl-poss) for reflexive clitics with possessive value
-  * [`aux:pass`](https://universaldependencies.org/languages/ro/dep/aux-pass) for passive auxiliaries
-  * [`nmod:tmod`](https://universaldependencies.org/languages/ro/dep/nmod) for prepositional nouns with temporal value
-  * [`advcl:tcl`](https://universaldependencies.org/languages/ro/dep/advcl-tcl)  for adverbial clauses with temporal value
-  * [`advmod:tmod`](https://universaldependencies.org/languages/ro/dep/advmod-tmod) for adverbs with temporal value
-* The following main types are also used alone: [`expl`](https://universaldependencies.org/languages/ro/dep/expl) if a [`nsubj`](https://universaldependencies.org/languages/ro/dep/nsubj), [`obj`](https://universaldependencies.org/languages/ro/dep/obj) or [`iobj`](https://universaldependencies.org/languages/ro/dep/iobj) is repeated by a pronoun.
+  * [`nsubj:pass`](https://universaldependencies.org/ro/dep/nsubj-pass) for nominal subjects of passive verbs
+  * [`csubj:pass`](https://universaldependencies.org/ro/dep/csubj-pass) for clausal subjects of passive verbs
+  * [`nmod:agent`](https://universaldependencies.org/ro/dep/nmod) for agents of passive verbs
+  * [`nmod:pmod`](https://universaldependencies.org/ro/dep/nmod) for prepositional objects which cannot be omitted as determiners of some verbs.
+  * [`expl:impers`](https://universaldependencies.org/ro/dep/expl) for impersonal value of the reflexive
+  * [`expl:pv`](https://universaldependencies.org/ro/dep/expl) for reflexive clitics of inherently reflexive verbs
+  * [`expl:pass`](https://universaldependencies.org/ro/dep/expl) for reflexive clitics with passive value
+  * [`expl:poss`](https://universaldependencies.org/ro/dep/expl-poss) for reflexive clitics with possessive value
+  * [`aux:pass`](https://universaldependencies.org/ro/dep/aux-pass) for passive auxiliaries
+  * [`nmod:tmod`](https://universaldependencies.org/ro/dep/nmod) for prepositional nouns with temporal value
+  * [`advcl:tcl`](https://universaldependencies.org/ro/dep/advcl-tcl)  for adverbial clauses with temporal value
+  * [`advmod:tmod`](https://universaldependencies.org/ro/dep/advmod-tmod) for adverbs with temporal value
+* The following main types are also used alone: [`expl`](https://universaldependencies.org/ro/dep/expl) if a [`nsubj`](https://universaldependencies.org/ro/dep/nsubj), [`obj`](https://universaldependencies.org/ro/dep/obj) or [`iobj`](https://universaldependencies.org/ro/dep/iobj) is repeated by a pronoun.
 
 
 ## Treebanks

@@ -57,7 +57,7 @@ cc(simpática, y)
 A coordinating conjunction relation holds between the head conjunct of a coordinate structure and any of the coordinating conjunction involved in the structure.
 This also includes the first element in paired conjunctions like _ni_…_ni_ (_neither_…_nor_).
 Note that we never treat punctuation as coordinating conjunctions.
-For more on coordination, see the French [`conj`](https://universaldependencies.org/languages/fr/dep/conj) relation as well as the universal dependency page (`u-dep/conj`).
+For more on coordination, see the French [`conj`](https://universaldependencies.org/fr/dep/conj) relation as well as the universal dependency page (`u-dep/conj`).
 
 ```sdparse
 1500 euros par an et par enfant \n 1500 euros per child and per year
@@ -119,7 +119,7 @@ Ma non è il caso di pensare
 cc(caso, Ma)
 ```
 
-Elements that can assume the role of <code>cc</code> are POS tagged as <code>CONJ</code> and <code>SCONJ</code>, but there are also some <code>ADV</code> elements that have the role of conjunctions because they are used in a multiword expressions (for more on that see [`fixed`](https://universaldependencies.org/languages/it/dep/fixed)).
+Elements that can assume the role of <code>cc</code> are POS tagged as <code>CONJ</code> and <code>SCONJ</code>, but there are also some <code>ADV</code> elements that have the role of conjunctions because they are used in a multiword expressions (for more on that see [`fixed`](https://universaldependencies.org/it/dep/fixed)).
 
 ```sdparse
 Il nome di Sartori , così come il quello di Alma , compare .
@@ -129,7 +129,7 @@ fixed(così, come)
 
 **NB** Note that punctuation is never treated as coordinating conjunction. 
 
-For more on coordination, see the [`conj`](https://universaldependencies.org/languages/it/dep/conj) relation.
+For more on coordination, see the [`conj`](https://universaldependencies.org/it/dep/conj) relation.
 
 </details>
 
@@ -138,7 +138,7 @@ For more on coordination, see the [`conj`](https://universaldependencies.org/lan
 
 *Shortdef: coordinating conjunction* · [Open original page](/languages/pt/dep/cc)
 
-For more on coordination, see the [`conj`](https://universaldependencies.org/languages/pt/dep/conj) relation.
+For more on coordination, see the [`conj`](https://universaldependencies.org/pt/dep/conj) relation.
 A `cc` is the relation between a conjunct and
 the preceding [coordinating conjunction](../pos/CCONJ) delimiting another conjunct.
 (Note: different dependency grammars have different treatments of coordination.

@@ -7,7 +7,7 @@
 
 `acl` is used for finite and non-finite clauses that modify a
 noun. Note that in Spanish relative clauses get assigned a specific
-relation [`acl:relcl`](https://universaldependencies.org/languages/es/dep/acl), a subtype of `acl`.
+relation [`acl:relcl`](https://universaldependencies.org/es/dep/acl), a subtype of `acl`.
 
 ```sdparse
 una buena opción a tener en cuenta \n a good option to take into account
@@ -27,7 +27,7 @@ acl(location, situated)
 *Shortdef: clausal modifier of noun* · [Open original page](/languages/fr/dep/acl)
 
 `acl` is used for finite and non-finite clauses that modify a noun, including cases of secondary predication.
-Note that in French relative clauses get assigned a specific relation [`acl:relcl`](https://universaldependencies.org/languages/fr/dep/acl-relcl), a subtype of `acl`.
+Note that in French relative clauses get assigned a specific relation [`acl:relcl`](https://universaldependencies.org/fr/dep/acl-relcl), a subtype of `acl`.
 
 Non-relative clausal dependents of nouns are limited to complement clauses with a subset of nouns like *fait (fact)*.
 We analyze them as `acl` (parallel to the analysis of this class as "content clauses" in Huddleston and Pullum 2002).
@@ -133,7 +133,7 @@ quello/PRON di agevolare/VERB[VerbForm=Inf]  l' accesso
 acl(quello, agevolare)
 ```
 
-* cases of secondary predication for non-core argument of a clausal predicate. For more on that and secondary predication of core arguments see the [`xcomp`](https://universaldependencies.org/languages/it/dep/xcomp) relation.
+* cases of secondary predication for non-core argument of a clausal predicate. For more on that and secondary predication of core arguments see the [`xcomp`](https://universaldependencies.org/it/dep/xcomp) relation.
 
 ```sdparse
 Sono stati ritrovati sani e salvi cinque americani .
@@ -142,9 +142,9 @@ cc(sani, e)
 conj(sani, salvi)
 ```
 
-* relative clauses. See [`acl:relcl`](https://universaldependencies.org/languages/it/dep/acl-relcl).
+* relative clauses. See [`acl:relcl`](https://universaldependencies.org/it/dep/acl-relcl).
 
-In Italian relative clauses get assigned a specific relation [`acl:relcl`](https://universaldependencies.org/languages/it/dep/acl-relcl), a specification of <code>acl</code>. Also note that the <code>acl</code> relation contrasts with the [`advcl`](https://universaldependencies.org/languages/it/dep/advcl) relation, which is used for adverbial clauses that modify a predicate.
+In Italian relative clauses get assigned a specific relation [`acl:relcl`](https://universaldependencies.org/it/dep/acl-relcl), a specification of <code>acl</code>. Also note that the <code>acl</code> relation contrasts with the [`advcl`](https://universaldependencies.org/it/dep/advcl) relation, which is used for adverbial clauses that modify a predicate.
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:09 CET -->
 
 ## Portuguese (`pt`)
@@ -152,7 +152,7 @@ In Italian relative clauses get assigned a specific relation [`acl:relcl`](https
 *Shortdef: clausal modifier of noun (adjectival clause)* · [Open original page](/languages/pt/dep/acl)
 
 `acl` stands for finite and non-finite clauses that modify a nominal.
-The `acl` relation contrasts with the [`advcl`](https://universaldependencies.org/languages/pt/dep/advcl) relation, which is
+The `acl` relation contrasts with the [`advcl`](https://universaldependencies.org/pt/dep/advcl) relation, which is
 used for adverbial clauses that modify a predicate. The head of the
 `acl` relation is the noun that is modified, and the dependent is the
 head of the clause that modifies the noun.

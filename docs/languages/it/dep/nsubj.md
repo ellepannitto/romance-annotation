@@ -24,7 +24,7 @@ nsubj(apparenza, ricchezza)
 cop(apparenza, è)
 ```
 
-The <code>nsubj</code> role is only applied to semantic arguments of a predicate. When there is an empty argument in a grammatical subject position (sometimes called a pleonastic or expletive), it is labeled as [`expl`](https://universaldependencies.org/languages/it/dep/expl) or better [`expl:impers`](https://universaldependencies.org/languages/it/dep/expl-impers)
+The <code>nsubj</code> role is only applied to semantic arguments of a predicate. When there is an empty argument in a grammatical subject position (sometimes called a pleonastic or expletive), it is labeled as [`expl`](https://universaldependencies.org/it/dep/expl) or better [`expl:impers`](https://universaldependencies.org/it/dep/expl-impers)
 
 ```sdparse
 Si può procedere .
@@ -32,6 +32,6 @@ expl:impers(procedere, Si)
 ```
 
 **NB**
-Note that when the verb is used in the passive voice the nominal syntactic subject is marked with the subtype [`nsubj:pass`](https://universaldependencies.org/languages/it/dep/nsubj-pass).
-When the subject is clausal, it's preferable to use other specialized relations ([`csubj`](https://universaldependencies.org/languages/it/dep/csubj) or its subtype [`csubj:pass`](https://universaldependencies.org/languages/it/dep/csubj-pass)).
+Note that when the verb is used in the passive voice the nominal syntactic subject is marked with the subtype [`nsubj:pass`](https://universaldependencies.org/it/dep/nsubj-pass).
+When the subject is clausal, it's preferable to use other specialized relations ([`csubj`](https://universaldependencies.org/it/dep/csubj) or its subtype [`csubj:pass`](https://universaldependencies.org/it/dep/csubj-pass)).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:57 CET -->

@@ -10,7 +10,7 @@ meant to be interpreted as lists but are parsed as single
 sentences. Email signatures often contain these structures, in the
 form of contact information: the different contact information items
 are labeled as `list`; the key-value pair relations are labeled
-as [`appos`](https://universaldependencies.org/languages/pt/dep/appos).
+as [`appos`](https://universaldependencies.org/pt/dep/appos).
 
 ```sdparse
 Steve Jones Phone: 555-9814 Email: jones@abc.edf

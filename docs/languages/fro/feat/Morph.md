@@ -23,17 +23,17 @@ have the form marked in the `Morph` feature.
 
 #### Examples
 
-* _Tut fol pur quei t' <b>esrages</b>_ ([`NOUN`](https://universaldependencies.org/languages/fro/pos/NOUN))
+* _Tut fol pur quei t' <b>esrages</b>_ ([`NOUN`](https://universaldependencies.org/fro/pos/NOUN))
 
 ### <a name="VInf">`VInf`</a>: infinitive
 
 #### Examples
 
-* _Icest lieu seintefied fud li bers Helchana <b>ácustumiers</b> á visiter pur Deu depreier oblatiuns faire é sacrifier..._ ([`ADJ`](https://universaldependencies.org/languages/fro/pos/ADJ))
+* _Icest lieu seintefied fud li bers Helchana <b>ácustumiers</b> á visiter pur Deu depreier oblatiuns faire é sacrifier..._ ([`ADJ`](https://universaldependencies.org/fro/pos/ADJ))
 
 ### <a name="VPar">`VPar`</a>: participle
 
 #### Examples
 
-* _Sovent vienent a parlement Et a celé et <b>voiant</b> gent_ ([`ADP`](https://universaldependencies.org/languages/fro/pos/ADP))
+* _Sovent vienent a parlement Et a celé et <b>voiant</b> gent_ ([`ADP`](https://universaldependencies.org/fro/pos/ADP))
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:48 CET -->

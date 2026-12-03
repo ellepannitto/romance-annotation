@@ -17,7 +17,7 @@ expl:pass(installe,s')
 
 *Shortdef: expletive passive* · [Open original page](/languages/it/dep/expl-pass)
 
-The relation <code>expl:pass</code> is a sub-class of <code>expl</code>, specific for the passivizing use of the clitic *si*. We can have this construction only for transitive verbs at the 3° singular or plural person form. The verb comes with the clitic pronoun, which does not cover any syntactic or semantic role of the verb. The role of subject is played by the syntactic object, which becomes a passive subject ([`nsubj:pass`](https://universaldependencies.org/languages/it/dep/nsubj-pass)).
+The relation <code>expl:pass</code> is a sub-class of <code>expl</code>, specific for the passivizing use of the clitic *si*. We can have this construction only for transitive verbs at the 3° singular or plural person form. The verb comes with the clitic pronoun, which does not cover any syntactic or semantic role of the verb. The role of subject is played by the syntactic object, which becomes a passive subject ([`nsubj:pass`](https://universaldependencies.org/it/dep/nsubj-pass)).
 
 ```sdparse
 Fra quattro giorni si aprirà il Salone internazionale di l' automobile
@@ -54,7 +54,7 @@ and direct object (and even indirect object) slots, as in the examples below.
 
 *Shortdef: reflexive passive marker* · [Open original page](/languages/lij/dep/expl-pass)
 
-The `expl:pass` relation is used for _se_ when it functions as a passivising clitic in a reflexive passive or mediopassive construction. The clause has a passive subject, annotated [`nsubj:pass`](https://universaldependencies.org/languages/lij/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/languages/lij/dep/csubj-pass).
+The `expl:pass` relation is used for _se_ when it functions as a passivising clitic in a reflexive passive or mediopassive construction. The clause has a passive subject, annotated [`nsubj:pass`](https://universaldependencies.org/lij/dep/nsubj-pass) or [`csubj:pass`](https://universaldependencies.org/lij/dep/csubj-pass).
 
 ```conllu
 1	i	o	DET	_	_	2	det	_	Gloss=the
@@ -66,5 +66,5 @@ The `expl:pass` relation is used for _se_ when it functions as a passivising cli
 
 ```
 
-Impersonal _se_ takes [`expl:impers`](https://universaldependencies.org/languages/lij/dep/expl-impers). An inherently reflexive clitic takes [`expl:pv`](https://universaldependencies.org/languages/lij/dep/expl-pv), while a reflexive clitic that realises an argument takes [`obj`](https://universaldependencies.org/u/dep/obj.html) or [`iobj`](https://universaldependencies.org/languages/lij/dep/iobj).
+Impersonal _se_ takes [`expl:impers`](https://universaldependencies.org/lij/dep/expl-impers). An inherently reflexive clitic takes [`expl:pv`](https://universaldependencies.org/lij/dep/expl-pv), while a reflexive clitic that realises an argument takes [`obj`](https://universaldependencies.org/u/dep/obj.html) or [`iobj`](https://universaldependencies.org/lij/dep/iobj).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:45 CET -->

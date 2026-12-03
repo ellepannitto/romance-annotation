@@ -106,7 +106,7 @@ nsubj(è, Presidente)
 nmod(è, mirino)
 ```
 
-* the predicate is a prepositional phrase, in which case the nominal part of the prepositional phrase is the head of a [`nmod`](https://universaldependencies.org/languages/it/dep/nmod) relation, with a few exception in case of idiomatic forms, such as *in forma* (in shape).
+* the predicate is a prepositional phrase, in which case the nominal part of the prepositional phrase is the head of a [`nmod`](https://universaldependencies.org/it/dep/nmod) relation, with a few exception in case of idiomatic forms, such as *in forma* (in shape).
 
 ```sdparse
 ROOT La scultura è di il pachistano Hamad Butt

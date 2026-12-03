@@ -55,7 +55,7 @@ list(TT, Prince)
 list(TT, Lega)
 ```
 
-<code>list</code> covers bullet points, numbered lists and similar cases, as illustrated above. However it does **not** cover list items constructed with coordinating conjunctions and punctuation: those cases are covered by the dependency relations [`cc`](https://universaldependencies.org/languages/it/dep/cc) and [`conj`](https://universaldependencies.org/languages/it/dep/conj).
+<code>list</code> covers bullet points, numbered lists and similar cases, as illustrated above. However it does **not** cover list items constructed with coordinating conjunctions and punctuation: those cases are covered by the dependency relations [`cc`](https://universaldependencies.org/it/dep/cc) and [`conj`](https://universaldependencies.org/it/dep/conj).
 
 </details>
 
@@ -71,7 +71,7 @@ meant to be interpreted as lists but are parsed as single
 sentences. Email signatures often contain these structures, in the
 form of contact information: the different contact information items
 are labeled as `list`; the key-value pair relations are labeled
-as [`appos`](https://universaldependencies.org/languages/pt/dep/appos).
+as [`appos`](https://universaldependencies.org/pt/dep/appos).
 
 ```sdparse
 Steve Jones Phone: 555-9814 Email: jones@abc.edf

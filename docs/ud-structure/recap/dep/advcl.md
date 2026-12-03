@@ -63,7 +63,7 @@ advcl(cansado, vi)
 
 An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement.
 This includes things such as a temporal clause, consequence, conditional clause, purpose clause, etc.
-The dependent must be clausal (or else it is an [`advmod`](https://universaldependencies.org/languages/fr/dep/advmod)) and the dependent is the main predicate of the clause.
+The dependent must be clausal (or else it is an [`advmod`](https://universaldependencies.org/fr/dep/advmod)) and the dependent is the main predicate of the clause.
 
 ```sdparse
 L'accident s'est produit quand il faisait noir \n The accident happened when it was dark
@@ -137,7 +137,7 @@ An adverbial clause modifier is a clause which modifies a verb or
 other predicate (adjective, etc.), as a modifier not as a core
 complement. This includes things such as a temporal clause,
 consequence, conditional clause, purpose clause, etc. The dependent
-must be clausal (or else it is an [`advmod`](https://universaldependencies.org/languages/pt/dep/advmod)) and the dependent is the
+must be clausal (or else it is an [`advmod`](https://universaldependencies.org/pt/dep/advmod)) and the dependent is the
 main predicate of the clause.
 
 ```sdparse

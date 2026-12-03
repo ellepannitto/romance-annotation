@@ -32,9 +32,9 @@ Editable source on GitHub: [`docs/ud-structure/recap/dep/texts/advcl-tcl.md`](ht
 
 *Shortdef: temporal adverbial clause* · [Open original page](/languages/ro/dep/advcl-tcl)
 
-A temporal clause is a subtype of the [`advcl`](https://universaldependencies.org/languages/ro/dep/advcl) relation: if the subordinate clause is specifying a time, it is labeled as `tcl`.
+A temporal clause is a subtype of the [`advcl`](https://universaldependencies.org/ro/dep/advcl) relation: if the subordinate clause is specifying a time, it is labeled as `tcl`.
 This is parallel to [`obl:tmod`](https://universaldependencies.org/u/dep/obl.html), which covers temporal modifiers that are realized as nominals,
-and [`advmod:tmod`](https://universaldependencies.org/languages/ro/dep/advmod-tmod), which covers temporal modifiers that are realized as adverbs.
+and [`advmod:tmod`](https://universaldependencies.org/ro/dep/advmod-tmod), which covers temporal modifiers that are realized as adverbs.
 
 ```sdparse
 De când am urcat , n-am mai coborât .

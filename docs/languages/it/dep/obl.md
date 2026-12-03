@@ -26,7 +26,7 @@ obl(esterno, sito)
 case(sito, al)
 ```
 
-<code>obl</code> is also used for the agent of a passive verb with the subtype [`obl:agent`](https://universaldependencies.org/languages/it/dep/obl-agent):
+<code>obl</code> is also used for the agent of a passive verb with the subtype [`obl:agent`](https://universaldependencies.org/it/dep/obl-agent):
 
 ```sdparse
 La riunione è stata chiesta dagli stessi commissari 

@@ -15,7 +15,7 @@ do, the articles must agree with the proper noun's gender and number.
 
 Names of entities often consist of multiple words. It is important to note that the UPOS tag `PROPN` always pertains
 to a single word and is not automatically used for all words in a multiword name. A word may occur in a multiword
-name while being a common [`NOUN`](https://universaldependencies.org/languages/es/pos/NOUN), an [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ), [`DET`](https://universaldependencies.org/languages/es/pos/DET), [`ADP`](https://universaldependencies.org/languages/es/pos/ADP) etc. The status of a multiword named entity can
+name while being a common [`NOUN`](https://universaldependencies.org/es/pos/NOUN), an [`ADJ`](https://universaldependencies.org/es/pos/ADJ), [`DET`](https://universaldependencies.org/es/pos/DET), [`ADP`](https://universaldependencies.org/es/pos/ADP) etc. The status of a multiword named entity can
 be optionally indicated on a separate annotation layer but it is not the focus of morphosyntax. Therefore, we need
 to formulate rules when we classify a word as `PROPN` by itself.
 
@@ -23,7 +23,7 @@ to formulate rules when we classify a word as `PROPN` by itself.
 
 * Given name of a person is `PROPN` (_<b>Juan</b>, <b>María</b>, <b>William</b>_).
 * Surname of a person is `PROPN` (_<b>Sánchez</b>, <b>Clinton</b>_), even if it is derived from a common noun or an adjective (_<b>Bueno</b>_).
-* Spanish function words in Spanish personal names keep their original UPOS: in _<b>Miguel</b> de <b>Cervantes</b> y <b>Saavedra</b>_, _de_ is [`ADP`](https://universaldependencies.org/languages/es/pos/ADP) and _y_ is [`CCONJ`](https://universaldependencies.org/languages/es/pos/CCONJ).
+* Spanish function words in Spanish personal names keep their original UPOS: in _<b>Miguel</b> de <b>Cervantes</b> y <b>Saavedra</b>_, _de_ is [`ADP`](https://universaldependencies.org/es/pos/ADP) and _y_ is [`CCONJ`](https://universaldependencies.org/es/pos/CCONJ).
   * Annotation of foreign function words in foreign personal names depends on how the corpus generally approaches annotation of [foreign material](https://universaldependencies.org/foreign.html).
 * Similar approach applies to names of individual animals (not species), non-human characters in literature etc.
 
@@ -33,9 +33,9 @@ to formulate rules when we classify a word as `PROPN` by itself.
   whether they are Spanish or foreign and whether they look like a Spanish common noun or adjective (_<b>Madrid</b>,
   <b>India</b>, <b>Huascarán</b>, <b>Cuenca</b>_).
 * Spanish function words keep their original UPOS just like in personal names; for foreign function words it depends
-  on the overall approach to foreign material. So, in _Los Ángeles_, the first word is [`DET`](https://universaldependencies.org/languages/es/pos/DET) (the name is Spanish,
+  on the overall approach to foreign material. So, in _Los Ángeles_, the first word is [`DET`](https://universaldependencies.org/es/pos/DET) (the name is Spanish,
   although the city now belongs to USA and is spelled without the accent in English); on the other hand, _de_ in
-  _Rio de Janeiro_ does not have to be [`ADP`](https://universaldependencies.org/languages/es/pos/ADP), as the name is Portuguese.
+  _Rio de Janeiro_ does not have to be [`ADP`](https://universaldependencies.org/es/pos/ADP), as the name is Portuguese.
 * A combination of a Spanish adjective and common noun such as _Buenos Aires_ is annotated `ADJ NOUN`.
 * If a multiword name of a natural feature contains a common noun that denotes the type of the feature, that common
   name is not `PROPN`. For example, in _Pico de <b>Teide</b>_, the UPOS tags are `NOUN` for _Pico_, `ADP` for _de_,
@@ -72,7 +72,7 @@ any other words within a multi-word proper noun, such as place or organization n
 * _<b>Río de la Plata</b>_ “La Plata River”
 * _<b>Universidad de Salamanca</b>_ “University of Salamanca”
 
-Note that when proper nouns are used in an adjectival form, they may lose their capitalization and be tagged as [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ)
+Note that when proper nouns are used in an adjectival form, they may lose their capitalization and be tagged as [`ADJ`](https://universaldependencies.org/es/pos/ADJ)
 as in _vino <b>francés</b>_ “French wine” (instead of "vino Francés")
 
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:29 CET -->

@@ -72,7 +72,7 @@ Spanish nouns have the lexical feature `ca-feat/Gender`. Furthermore, the nouns 
 
 Nouns are a part of speech typically denoting a person, place, thing, animal or idea.
 
-The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/languages/es/pos/PROPN) for proper nouns and [`PRON`](https://universaldependencies.org/languages/es/pos/PRON) for pronouns.
+The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/es/pos/PROPN) for proper nouns and [`PRON`](https://universaldependencies.org/es/pos/PRON) for pronouns.
 
 Spanish nouns have the lexical feature `es-feat/Gender`. Furthermore, the nouns inflect for `es-feat/Number`.
 
@@ -119,8 +119,8 @@ Nouns are a part of speech typically denoting a person, place, thing, animal or 
 
 Nouns are a part of speech typically denoting a person, place, thing, animal or idea.
 
-The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/languages/it/pos/PROPN) for
-proper nouns and [`PRON`](https://universaldependencies.org/languages/it/pos/PRON) for pronouns.
+The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/it/pos/PROPN) for
+proper nouns and [`PRON`](https://universaldependencies.org/it/pos/PRON) for pronouns.
 
 
 **Corresponding language-specific part-of-speech tags**
@@ -147,9 +147,9 @@ S:	Common noun
 
 Nouns are a part of speech typically denoting a person, place, thing, animal or idea.
 
-The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/languages/pt/pos/PROPN) for proper nouns and [`PRON`](https://universaldependencies.org/languages/pt/pos/PRON) for pronouns.
+The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/pt/pos/PROPN) for proper nouns and [`PRON`](https://universaldependencies.org/pt/pos/PRON) for pronouns.
 
-Portuguese nouns have the features [`Gender`](https://universaldependencies.org/languages/pt/feat/Gender) and [`Number`](https://universaldependencies.org/languages/pt/feat/Number).
+Portuguese nouns have the features [`Gender`](https://universaldependencies.org/pt/feat/Gender) and [`Number`](https://universaldependencies.org/pt/feat/Number).
 
 **Examples**
 

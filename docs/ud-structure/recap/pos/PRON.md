@@ -66,8 +66,8 @@ indefinite (e.g., _alguien_, _algo_, _ninguno_), or possessive (e.g., _mío_, _t
 
 Pronouns in Spanish agree in gender, number, and sometimes case with the noun or noun phrase they replace or refer to.
 Pronouns can also take on different forms based on their syntactic function, such as subject, object, or possessive.
-Possessive pronouns always function as determiners and are denoted by the [`DET`](https://universaldependencies.org/languages/es/pos/DET) tag. They agree in gender and number
-with the noun they modify and receive the feature [`Poss`](https://universaldependencies.org/languages/es/feat/Poss)`=Yes` to indicate their possessive nature.
+Possessive pronouns always function as determiners and are denoted by the [`DET`](https://universaldependencies.org/es/pos/DET) tag. They agree in gender and number
+with the noun they modify and receive the feature [`Poss`](https://universaldependencies.org/es/feat/Poss)`=Yes` to indicate their possessive nature.
 
 </details>
 
@@ -100,7 +100,7 @@ Pronouns are words that substitute for [nouns](NOUN) or noun phrases,
 whose meaning is recoverable from the linguistic or extralinguistic
 context.
 
-Specializations of pronouns correspond to different language specific PoS leading to different values for the [`PronType`](https://universaldependencies.org/languages/it/feat/PronType) feature.
+Specializations of pronouns correspond to different language specific PoS leading to different values for the [`PronType`](https://universaldependencies.org/it/feat/PronType) feature.
 
 **Correspondance between language specific PoS and PronTypes**
 

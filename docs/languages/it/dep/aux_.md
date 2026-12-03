@@ -37,5 +37,5 @@ dovrà sparire la figura
 aux(sparire, dovrà)
 ```
 
-Note that the auxiliary verb used to construct the passive voice is not labeled <code>aux</code> but [`aux:pass`](https://universaldependencies.org/languages/it/dep/aux-pass).
+Note that the auxiliary verb used to construct the passive voice is not labeled <code>aux</code> but [`aux:pass`](https://universaldependencies.org/it/dep/aux-pass).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:24 CET -->

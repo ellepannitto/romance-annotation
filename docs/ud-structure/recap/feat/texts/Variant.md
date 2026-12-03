@@ -26,7 +26,7 @@
 
 Clitics are often written in a contracted form, with some characters omitted, and attached via
 a hyphen to a neighboring word. Such form is annotated as `Variant=Short`. Note that this is not
-the same as [`Strength`](https://universaldependencies.org/languages/ro/feat/Strength)`=Weak`, although the two features interact.
+the same as [`Strength`](https://universaldependencies.org/ro/feat/Strength)`=Weak`, although the two features interact.
 
 **Examples**
 

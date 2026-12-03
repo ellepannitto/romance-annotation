@@ -220,7 +220,7 @@ distinguished by the [`Poss`](https://universaldependencies.org/u/feat/Poss.html
 Negative pronominal words are distinguished from negating [particles](u-pos/PART)
 and from words that inflect for polarity (verbs, adjectives etc.) Those words
 do not use `PronType=Neg`, they use `Polarity=Neg` instead. See the
-[`Polarity`](https://universaldependencies.org/languages/fr/feat/Polarity) feature for further details.
+[`Polarity`](https://universaldependencies.org/fr/feat/Polarity) feature for further details.
 
 **Examples:**
 
@@ -261,10 +261,10 @@ This feature typically applies to [pronouns](u-pos/PRON),
 
 **<a name="Prs">`Prs`</a>: personal or possessive personal pronoun or determiner**
 
-See also the [`Poss`](https://universaldependencies.org/languages/it/feat/Poss) feature that distinguishes normal personal
-pronouns from possessives and the [`Clitic`](https://universaldependencies.org/languages/it/feat/Clitic) feature that tells
+See also the [`Poss`](https://universaldependencies.org/it/feat/Poss) feature that distinguishes normal personal
+pronouns from possessives and the [`Clitic`](https://universaldependencies.org/it/feat/Clitic) feature that tells
 whether the pronoun is a clitic. Note that `Prs` also includes reflexive
-personal/possessive pronouns (see the [`Reflex`](https://universaldependencies.org/languages/it/feat/Reflex) feature).
+personal/possessive pronouns (see the [`Reflex`](https://universaldependencies.org/it/feat/Reflex) feature).
 
 **Examples**
 
@@ -286,7 +286,7 @@ Article is a special case of determiner that bears the feature of
 **<a name="Int">`Int`</a>: interrogative pronoun, determiner, numeral or adverb**
 
 Note that possessive interrogative determiners (_whose_) can be
-distinguished by the [`Poss`](https://universaldependencies.org/languages/it/feat/Poss) feature.
+distinguished by the [`Poss`](https://universaldependencies.org/it/feat/Poss) feature.
 
 **Examples:**
 

@@ -39,7 +39,7 @@ Editable source on GitHub: [`docs/ud-structure/recap/dep/texts/compound.md`](htt
 
 *Shortdef: compound* · [Open original page](/languages/fr/dep/compound)
 
-The `compound` relation is one of three relations for multiword expressions (MWEs) (the other two being [`fixed`](https://universaldependencies.org/languages/fr/dep/fixed) and [`flat`](https://universaldependencies.org/languages/fr/dep/flat)).
+The `compound` relation is one of three relations for multiword expressions (MWEs) (the other two being [`fixed`](https://universaldependencies.org/fr/dep/fixed) and [`flat`](https://universaldependencies.org/fr/dep/flat)).
 It is rarely used in French corpora and not used at all in **UD_French-FTB** and in **UD_French-Sequoia**.
 
 ```sdparse
@@ -152,8 +152,8 @@ compound(milhões, 150)
 
 The two other compounding relations are:
 
-- [`fixed`](https://universaldependencies.org/languages/pt/dep/fixed) for fixed grammaticized expressions with function words
-- [`flat`](https://universaldependencies.org/languages/pt/dep/flat) for proper nouns constituted of multiple nominal elements
+- [`fixed`](https://universaldependencies.org/pt/dep/fixed) for fixed grammaticized expressions with function words
+- [`flat`](https://universaldependencies.org/pt/dep/flat) for proper nouns constituted of multiple nominal elements
 
 </details>
 

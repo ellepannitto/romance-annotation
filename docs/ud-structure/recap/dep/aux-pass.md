@@ -118,7 +118,7 @@ La sua immagine viene liquidata
 aux:pass(liquidata, viene)
 ```
 
-Note that periphrastic tenses in passive constructions are marked as follows, by distinguishing between the passive auxiliary (i.e. that immediately preceding the verbal head) which is marked as <code>aux:pass</code> and the tense auxiliaries (the preceding ones) which are marked as [`aux`](https://universaldependencies.org/languages/it/dep/aux_).
+Note that periphrastic tenses in passive constructions are marked as follows, by distinguishing between the passive auxiliary (i.e. that immediately preceding the verbal head) which is marked as <code>aux:pass</code> and the tense auxiliaries (the preceding ones) which are marked as [`aux`](https://universaldependencies.org/it/dep/aux_).
 
 ```sdparse
 è stato trovato
@@ -191,7 +191,7 @@ The `aux:pass` relation links an auxiliary marking the passive voice to the main
 
 ```
 
-In an auxiliary chain, only the auxiliary marking the passive voice takes [`aux:pass`](https://universaldependencies.org/languages/lij/dep/aux-pass); preceding tense, aspect or modal auxiliaries take plain [`aux`](https://universaldependencies.org/u/dep/aux.html). When the participle is an adjectival predicate, _ëse_ takes [`cop`](https://universaldependencies.org/languages/lij/dep/cop) instead.
+In an auxiliary chain, only the auxiliary marking the passive voice takes [`aux:pass`](https://universaldependencies.org/lij/dep/aux-pass); preceding tense, aspect or modal auxiliaries take plain [`aux`](https://universaldependencies.org/u/dep/aux.html). When the participle is an adjectival predicate, _ëse_ takes [`cop`](https://universaldependencies.org/lij/dep/cop) instead.
 
 </details>
 

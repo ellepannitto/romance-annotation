@@ -3,7 +3,7 @@
 *French (`fr`) · Dependency Relations*
 
 
-In French spoken treebanks, the `discourse:tag` subtype of the [`discourse`](https://universaldependencies.org/languages/fr/dep/discourse) relation is used for questions tags.
+In French spoken treebanks, the `discourse:tag` subtype of the [`discourse`](https://universaldependencies.org/fr/dep/discourse) relation is used for questions tags.
 Most frequent questions tags are _…, hein ?_ or _…, non ?_
 
 

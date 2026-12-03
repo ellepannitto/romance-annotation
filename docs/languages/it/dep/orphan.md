@@ -28,8 +28,8 @@ obl(slepiasi, po)
 obl(is-hiding, underneath)
 ```
 
-If the main predicate is elided, we use simple promotion only if there is an [`aux`](https://universaldependencies.org/languages/it/dep/aux_),
-[`aux:pass`](https://universaldependencies.org/languages/it/dep/aux-pass) or [`cop`](https://universaldependencies.org/languages/it/dep/cop).
+If the main predicate is elided, we use simple promotion only if there is an [`aux`](https://universaldependencies.org/it/dep/aux_),
+[`aux:pass`](https://universaldependencies.org/it/dep/aux-pass) or [`cop`](https://universaldependencies.org/it/dep/cop).
 
 ```sdparse
 Jis buvo jaunas , o ji nebuvo . \n He was young , and she was-not .
@@ -39,7 +39,7 @@ conj(young, was-not)
 nsubj(was-not, she)
 ```
 
-When the predicate is omitted but the sentence does not contain [`aux`](https://universaldependencies.org/languages/it/dep/aux_), [`aux:pass`](https://universaldependencies.org/languages/it/dep/aux-pass) or [`cop`](https://universaldependencies.org/languages/it/dep/cop), transferring the syntactic function of the predicate to
+When the predicate is omitted but the sentence does not contain [`aux`](https://universaldependencies.org/it/dep/aux_), [`aux:pass`](https://universaldependencies.org/it/dep/aux-pass) or [`cop`](https://universaldependencies.org/it/dep/cop), transferring the syntactic function of the predicate to
 other words without using the `orphan` relation can appear unnatural. To show
 syntactically that the dependency structure of the sentence is incomplete, the relation `orphan` is used. This indicates that a predicate was omitted in the sentence.
 Words inherit the syntactic function of an omitted predicate according to the following priority

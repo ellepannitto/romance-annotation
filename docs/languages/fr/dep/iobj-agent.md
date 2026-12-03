@@ -5,7 +5,7 @@
 
 In a causative construction, the `iobj:agent` relation attaches the infinitive verb to his agent, when the latter is the syntactical indirect object of the sentence
 (this initial agent has been demoted and became an indirect object in the causative construction).
-For example, in the following sentences, the use of the pronouns _leur_ and _lui_ shows that these pronouns are indirect objects (see the page on the [`iobj`](https://universaldependencies.org/languages/fr/dep/iobj) relation).
+For example, in the following sentences, the use of the pronouns _leur_ and _lui_ shows that these pronouns are indirect objects (see the page on the [`iobj`](https://universaldependencies.org/fr/dep/iobj) relation).
 
 ```sdparse
 Marie leur fait manger des épinards pour la première fois. \n Marie made them eat spinach for the first time.
@@ -21,7 +21,7 @@ nsubj:caus(vivre,Ils)
 iobj:agent(vivre,lui)
 ```
 
-The infinitive verb governs the syntactical subject of the sentence (i.e. the causer) with a [`nsubj:caus`](https://universaldependencies.org/languages/fr/dep/nsubj-caus) relation and the causative verb with an [`aux:caus`](https://universaldependencies.org/languages/fr/dep/aux-caus) relation.
+The infinitive verb governs the syntactical subject of the sentence (i.e. the causer) with a [`nsubj:caus`](https://universaldependencies.org/fr/dep/nsubj-caus) relation and the causative verb with an [`aux:caus`](https://universaldependencies.org/fr/dep/aux-caus) relation.
 
 N.B.: For more details about the analysis of causatives see [this page](http://universaldependencies.org/fr/specific-syntax.html#causative).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:49 CET -->

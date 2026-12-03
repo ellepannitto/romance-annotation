@@ -40,7 +40,7 @@ expl(è, C')
 ```
 
 **NB** Whenever possible, clitic pronouns are assigned a label that reflect their grammatical function. For this reason, if the pronoun appears in a reflexive construction of a transitive or intransitive active verb, than it's treated as <code>dobj</code> or <code>iobj</code>. 
-In Italian clitics also appears in passive and impersonal constructions. For that, see the subclasses [`expl:pass`](https://universaldependencies.org/languages/it/dep/expl-pass) and [`expl:impers`](https://universaldependencies.org/languages/it/dep/expl-impers).
+In Italian clitics also appears in passive and impersonal constructions. For that, see the subclasses [`expl:pass`](https://universaldependencies.org/it/dep/expl-pass) and [`expl:impers`](https://universaldependencies.org/it/dep/expl-impers).
 
 
 The relation <code>expl:impers</code> is a sub-class of <code>expl</code>, specific for the impersonal use of the clitic pronoun *si*. We can have an impersonal construction for every verb (transitive or intransitive) when the role of subject is played by the clitic itself, as an undefined subject.

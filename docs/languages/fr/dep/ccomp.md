@@ -4,7 +4,7 @@
 
 
 A clausal complement of a verb or adjective is a dependent clause (which is a core argument) where the subject is not determined by obligatory control, either because the clause has its own overt subject or because the subject is arbitrary or determined anaphorically.
-This contrasts with the [`xcomp`](https://universaldependencies.org/languages/fr/dep/xcomp) relation, which is used for clausal complements with obligatory control.
+This contrasts with the [`xcomp`](https://universaldependencies.org/fr/dep/xcomp) relation, which is used for clausal complements with obligatory control.
 
 ```sdparse
 Il dit que tu aimes nager \n He says that you like to swim

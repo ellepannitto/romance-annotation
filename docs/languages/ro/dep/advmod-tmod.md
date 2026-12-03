@@ -3,7 +3,7 @@
 *Romanian (`ro`) · Dependency Relations*
 
 
-A temporal modifier is a subtype of the [`advmod`](https://universaldependencies.org/languages/ro/dep/advmod) relation: if the modifier is specifying a time, it is labeled as `tmod`.
+A temporal modifier is a subtype of the [`advmod`](https://universaldependencies.org/ro/dep/advmod) relation: if the modifier is specifying a time, it is labeled as `tmod`.
 This is parallel to [`obl:tmod`](https://universaldependencies.org/u/dep/obl.html), which covers temporal modifiers that are realized as nominals.
 
 ```sdparse

@@ -157,9 +157,9 @@ fixed(vale, a)
 fixed(vale, dire)
 ```
 
-**NB** For prepositional multiword expressions the correct relations are [`case`](https://universaldependencies.org/languages/it/dep/case) or [`mark`](https://universaldependencies.org/languages/it/dep/mark).
+**NB** For prepositional multiword expressions the correct relations are [`case`](https://universaldependencies.org/it/dep/case) or [`mark`](https://universaldependencies.org/it/dep/mark).
 
-Adverbials realized by noun phrases or adpositional phrases are instead covered by the relation [`obl`](https://universaldependencies.org/languages/it/dep/obl):
+Adverbials realized by noun phrases or adpositional phrases are instead covered by the relation [`obl`](https://universaldependencies.org/it/dep/obl):
 
 ```sdparse
 oggi la canto qui da voi
@@ -183,7 +183,7 @@ modifier_ covers constituents that function like adverbs regardless
 whether they are realized by adverbs, adpositional phrases, or nouns
 in particular morphological [cases](u-feat/Case).  We differentiate
 adverbials realized as adverbs _(advmod)_ and adverbials realized by
-noun phrases or adpositional phrases ([`nmod`](https://universaldependencies.org/languages/pt/dep/nmod)).
+noun phrases or adpositional phrases ([`nmod`](https://universaldependencies.org/pt/dep/nmod)).
 
 ```sdparse
 Seca afeta pouco a produção de grãos.

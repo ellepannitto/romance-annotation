@@ -11,14 +11,14 @@ Spanish verbs play a central role in sentence structure and are characterized by
 reflect person, number, tense, mood, and aspect.
 
 It is important to note that the VERB tag is used for main verbs (content verbs) but not for auxiliary verbs and
-copulas. Instead, the [`AUX`](https://universaldependencies.org/languages/es/pos/AUX_) tag is assigned to these verbs. Auxiliary verbs help form compound tenses, passive voice,
+copulas. Instead, the [`AUX`](https://universaldependencies.org/es/pos/AUX_) tag is assigned to these verbs. Auxiliary verbs help form compound tenses, passive voice,
 and other grammatical constructions, while copulas serve as linking verbs, often expressing states or conditions.
 In the case of Spanish, the copula verbs _ser_ and _estar_ "to be" are generally tagged as AUX when they function
 as linking verbs.
 
 Note that in Spanish, participles are word forms that may share properties and usage of adjectives and verbs.
-Depending on context, they may be classified as either VERB or [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ). Similarly, infinitives  can be either VERB or
-[`NOUN`](https://universaldependencies.org/languages/es/pos/NOUN); _comer_ "to eat" could be a verb (`VerbForm=Inf`) or a noun in a context like _el comer_ "the eating".
+Depending on context, they may be classified as either VERB or [`ADJ`](https://universaldependencies.org/es/pos/ADJ). Similarly, infinitives  can be either VERB or
+[`NOUN`](https://universaldependencies.org/es/pos/NOUN); _comer_ "to eat" could be a verb (`VerbForm=Inf`) or a noun in a context like _el comer_ "the eating".
 
 **Spanish enclitics**
 
@@ -73,9 +73,9 @@ The tag `VERB` is reserved for full lexical verbs, while auxiliary verbs are tag
 
 A verb is a member of the syntactic class of words typically denoting events and actions, constituting a minimal predicate in a clause, governing the number and types of dependents which may occur in the clause. In Italian verbs are associated with grammatical properties such as: tense, mood and person, which can either be expressed inflectionally or using auxiliary verbs or particles.
 
-Note that the `VERB` tag covers main verbs (content verbs) but it does not cover auxiliary verbs and, **from version 2**, copulas, for which the [`AUX`](https://universaldependencies.org/languages/it/pos/AUX_) tag is used. 
+Note that the `VERB` tag covers main verbs (content verbs) but it does not cover auxiliary verbs and, **from version 2**, copulas, for which the [`AUX`](https://universaldependencies.org/it/pos/AUX_) tag is used. 
 
-Participles used as adjectives are classified as [`ADJ`](https://universaldependencies.org/languages/it/pos/ADJ).
+Participles used as adjectives are classified as [`ADJ`](https://universaldependencies.org/it/pos/ADJ).
 
 
 **Corresponding language-specific part-of-speech tags**
@@ -106,7 +106,7 @@ expressed inflectionally or using auxilliary verbs or particles.
 
 Note that the `VERB` tag covers main verbs _(content verbs)_ and
 _copulas_ but it does not cover _auxiliary verbs_, for which there is
-the [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_) tag. Auxiliares are verbs that are used in verb phrases expressing 
+the [`AUX`](https://universaldependencies.org/pt/pos/AUX_) tag. Auxiliares are verbs that are used in verb phrases expressing 
 only grammatical function (as tense or mood) and do not have semantic content. 
 For example, _estava comendo_ ("was eating"), where "estar/be" is the auxiliary verb.
 
@@ -122,14 +122,14 @@ where "parece" and "estar" would be tagged as auxiliaries.
 
 Note that _participles_ are word forms that may share properties and
 usage of adjectives and verbs. Depending on language and context, they
-may be classified as either `VERB` or [`ADJ`](https://universaldependencies.org/languages/pt/pos/ADJ), e.g. "nomeado/appointed".
+may be classified as either `VERB` or [`ADJ`](https://universaldependencies.org/pt/pos/ADJ), e.g. "nomeado/appointed".
 
 _Gerunds_ ("comendo/eating") and _infinitives_ ("nomear/appoint") are classified as `VERB`.
 
 <!-- Note that there are verb forms such as _transgressives_ or _adverbial
 participles_ that share properties and usage of adverbs and
 verbs. Depending on language and context, they may be classified as
-either `VERB` or [`ADV`](https://universaldependencies.org/languages/pt/pos/ADV). -->
+either `VERB` or [`ADV`](https://universaldependencies.org/pt/pos/ADV). -->
 
 **Examples**
 

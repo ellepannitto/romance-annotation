@@ -63,7 +63,7 @@ discourse:filler(cuidao, eh-13)
 
 *Shortdef: filler sound in spoken data* · [Open original page](/languages/fr/dep/discourse-filler)
 
-The `discourse:filler` subtype of the [`discourse`](https://universaldependencies.org/languages/fr/dep/discourse) relation is used in spoken data for speaker sounds acting as filled pauses to prolong planning time (they correspond to a pause rather than a real word).
+The `discourse:filler` subtype of the [`discourse`](https://universaldependencies.org/fr/dep/discourse) relation is used in spoken data for speaker sounds acting as filled pauses to prolong planning time (they correspond to a pause rather than a real word).
 
 ```sdparse
 alors, euh, c'est pas compliqué . \n then, um, it's not complicated 
@@ -84,7 +84,7 @@ discourse:filler(traverser,euh)
 
 The specialization is used in KIParla, a corpus of spoken Italian, for fillers: filled pauses (*eh*, *ehm*) and function words (typically *e*) that fill a pause while the speaker plans the continuation and do not contribute to the syntax of the clause. The filler is attached to the word it precedes.
 
-It differs from [`discourse`](https://universaldependencies.org/languages/it/dep/discourse), which covers discourse particles and markers with a pragmatic function (*allora*, *appunto*, *diciamo*), and from [`reparandum`](https://universaldependencies.org/u/dep/reparandum.html), which marks material that is repaired.
+It differs from [`discourse`](https://universaldependencies.org/it/dep/discourse), which covers discourse particles and markers with a pragmatic function (*allora*, *appunto*, *diciamo*), and from [`reparandum`](https://universaldependencies.org/u/dep/reparandum.html), which marks material that is repaired.
 
 ```conllu
 **text = eh sì**

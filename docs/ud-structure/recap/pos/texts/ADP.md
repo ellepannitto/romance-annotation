@@ -91,9 +91,9 @@ In Italian, there are only _prepositions_.
 Italian prepositions can take the form of fixed multi-word
 expressions, such as _invece di_ "instead of", _a causa di_ "because of", _davanti a_ "in front of". The
 component words are then still tagged according to their basic use
-(i.e. _a_ is `ADP`, _causa_ is [`NOUN`](https://universaldependencies.org/languages/it/pos/NOUN), _di_ is `ADP`) and their status as a
+(i.e. _a_ is `ADP`, _causa_ is [`NOUN`](https://universaldependencies.org/it/pos/NOUN), _di_ is `ADP`) and their status as a
 multi-word expression is accounted for at the level of syntactic annotation.
-See [`fixed`](https://universaldependencies.org/languages/it/dep/fixed) for more details on the representation of multi-word expressions.
+See [`fixed`](https://universaldependencies.org/it/dep/fixed) for more details on the representation of multi-word expressions.
 
 Italian prepositions are also used for introducing non-finite clausal complements, as in _Maria ha deciso <b>di</b> partire_ "Mary decided to leave" or _Maria è andata <b>a</b> congratularsi con loro_ "Mary went to congratulate them".
 
@@ -128,7 +128,7 @@ grammatical and semantic relation to another unit within a clause.
 In many languages, as Portuguese, adpositions can take the form of fixed multiword
 expressions, such as _graças a_, _por causa de_ ("thanks to", "because of"). 
 <!-- The component words are then still tagged according to their basic use
-(_in_ is `ADP`, _spite_ is [`NOUN`](https://universaldependencies.org/languages/pt/pos/NOUN), etc.) and their status as
+(_in_ is `ADP`, _spite_ is [`NOUN`](https://universaldependencies.org/pt/pos/NOUN), etc.) and their status as
 multiword expressions are accounted for in the syntactic annotation. -->
 
 

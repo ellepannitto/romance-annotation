@@ -4,7 +4,7 @@
 
 
 `flat` is one of the three relations for compounding in UD (together
-with [`compound`](https://universaldependencies.org/languages/pt/dep/compound) and [`fixed`](https://universaldependencies.org/languages/pt/dep/fixed)).
+with [`compound`](https://universaldependencies.org/pt/dep/compound) and [`fixed`](https://universaldependencies.org/pt/dep/fixed)).
 It is used for proper nouns constituted of multiple nominal
 elements. For example, `flat` would be used between the words of
 _Hillary Clinton, Rio de Janeiro,_ or _Dom Pedro I_ but not to
@@ -12,7 +12,7 @@ replace the usual relations in a phrasal or clausal name like _O rei da Suécia_
 Words joined by `flat` should all be part of a minimal noun phrase;
 otherwise regular syntactic relations should be used.  This is
 basically similar to the treatment of noun compounds with
-[`compound`](https://universaldependencies.org/languages/pt/dep/compound), except that in many cases parts of the name may be
+[`compound`](https://universaldependencies.org/pt/dep/compound), except that in many cases parts of the name may be
 another nominal element such as an adjective _(Páginas Amarelas)._
 
 In general, names are annotated in a flat, head-initial structure, in

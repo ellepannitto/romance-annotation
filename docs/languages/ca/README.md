@@ -42,13 +42,13 @@
 
 ### Nominal Features
 
-* Nominal words ([`NOUN`](https://universaldependencies.org/languages/ca/pos/NOUN), [`PROPN`](https://universaldependencies.org/u/pos/PROPN.html) and [`PRON`](https://universaldependencies.org/u/pos/PRON.html)) have an inherent [`Gender`](https://universaldependencies.org/u/feat/Gender.html) feature with one of two values: `Masc` or `Fem`.
-  * The following parts of speech inflect for `Gender` because they must agree with nouns: [`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ), [`DET`](https://universaldependencies.org/u/pos/DET.html).
+* Nominal words ([`NOUN`](https://universaldependencies.org/ca/pos/NOUN), [`PROPN`](https://universaldependencies.org/u/pos/PROPN.html) and [`PRON`](https://universaldependencies.org/u/pos/PRON.html)) have an inherent [`Gender`](https://universaldependencies.org/u/feat/Gender.html) feature with one of two values: `Masc` or `Fem`.
+  * The following parts of speech inflect for `Gender` because they must agree with nouns: [`ADJ`](https://universaldependencies.org/ca/pos/ADJ), [`DET`](https://universaldependencies.org/u/pos/DET.html).
     Only a subset of adjectives can inflect for gender. A large group of adjectives (e.g. _firal_ “fair” or _gran_ “big”)
     have just one form regardless of the gender of the modified noun. These adjectives have the
     gender feature empty.
 * The two values of the [`Number`](https://universaldependencies.org/u/feat/Number.html) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
-  [`NOUN`](https://universaldependencies.org/languages/ca/pos/NOUN), [`PROPN`](https://universaldependencies.org/u/pos/PROPN.html), [`PRON`](https://universaldependencies.org/u/pos/PRON.html), [`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ), [`DET`](https://universaldependencies.org/u/pos/DET.html), [`VERB`](https://universaldependencies.org/u/pos/VERB.html), [`AUX`](https://universaldependencies.org/u/pos/AUX.html) (finite and participles).
+  [`NOUN`](https://universaldependencies.org/ca/pos/NOUN), [`PROPN`](https://universaldependencies.org/u/pos/PROPN.html), [`PRON`](https://universaldependencies.org/u/pos/PRON.html), [`ADJ`](https://universaldependencies.org/ca/pos/ADJ), [`DET`](https://universaldependencies.org/u/pos/DET.html), [`VERB`](https://universaldependencies.org/u/pos/VERB.html), [`AUX`](https://universaldependencies.org/u/pos/AUX.html) (finite and participles).
 * [`Case`](https://universaldependencies.org/u/feat/Case.html) has three possible values: `Nom`, `Dat`, `Acc`.
   It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/u/pos/PRON.html)).
   The “case” (i.e., role w.r.t. predicates or other phrases) of other nominals is expressed using prepositions, not morphologically.
@@ -56,7 +56,7 @@
 
 ### Degree and Polarity
 
-* [`Degree`](https://universaldependencies.org/u/feat/Degree.html) applies to adjectives ([`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ)) and adverbs ([`ADV`](https://universaldependencies.org/languages/ca/pos/ADV)) and has one of three possible values: `Pos`, `Cmp`, `Abs`.
+* [`Degree`](https://universaldependencies.org/u/feat/Degree.html) applies to adjectives ([`ADJ`](https://universaldependencies.org/ca/pos/ADJ)) and adverbs ([`ADV`](https://universaldependencies.org/ca/pos/ADV)) and has one of three possible values: `Pos`, `Cmp`, `Abs`.
   The absolute superlative is marked morphologically on adjectives.
   Otherwise, the comparative and superlative of most adjectives is formed periphrastically,
   and `Degree=Cmp` is only used with a few irregular forms.
@@ -78,8 +78,8 @@
 ### Pronouns, Determiners, Quantifiers
 
 * [`PronType`](https://universaldependencies.org/u/feat/PronType.html) is used with pronouns ([`PRON`](https://universaldependencies.org/u/pos/PRON.html)) and determiners ([`DET`](https://universaldependencies.org/u/pos/DET.html)).
-* [`NumType`](https://universaldependencies.org/u/feat/NumType.html) is used with numerals ([`NUM`](https://universaldependencies.org/u/pos/NUM.html)), adjectives ([`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ)) and determiners ([`DET`](https://universaldependencies.org/u/pos/DET.html)).
-* `NumForm` is used with numerals ([`NUM`](https://universaldependencies.org/u/pos/NUM.html)) and adjectives ([`ADJ`](https://universaldependencies.org/languages/ca/pos/ADJ)).
+* [`NumType`](https://universaldependencies.org/u/feat/NumType.html) is used with numerals ([`NUM`](https://universaldependencies.org/u/pos/NUM.html)), adjectives ([`ADJ`](https://universaldependencies.org/ca/pos/ADJ)) and determiners ([`DET`](https://universaldependencies.org/u/pos/DET.html)).
+* `NumForm` is used with numerals ([`NUM`](https://universaldependencies.org/u/pos/NUM.html)) and adjectives ([`ADJ`](https://universaldependencies.org/ca/pos/ADJ)).
 * The [`Poss`](https://universaldependencies.org/u/feat/Poss.html) feature marks possessive personal determiners (e.g. _meu_ “my”),
   possessive personal pronouns (e.g. _meva_ “mine”).
 * The [`Reflex`](https://universaldependencies.org/u/feat/Reflex.html) feature is always used together with `PronType=Prs` and it marks reflexive pronouns.

@@ -21,7 +21,7 @@ det(vigilance,la)
 det(moment,ce)
 ```
 
-Possessive determiners are marked as `det` in French (unlike the English data whet the [`nmod:poss`](https://universaldependencies.org/languages/fr/dep/nmod) relation is used):
+Possessive determiners are marked as `det` in French (unlike the English data whet the [`nmod:poss`](https://universaldependencies.org/fr/dep/nmod) relation is used):
 
 ```sdparse
 Mon ami  \n My friend

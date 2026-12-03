@@ -5,7 +5,7 @@ Monti è sempre più forte temo
 parataxis:insert(forte, temo)
 ```
 
-In KIParlaForest it is also used for a short reporting clause that is inserted into, or added after, the clause whose content it reports or comments on. The inserted clause consists of a verb of saying or knowing (*dicono* "they say", *sai* "you know"); it is not an argument of the verb and does not introduce the content, so it is not [`ccomp`](https://universaldependencies.org/languages/it/dep/ccomp) or [ccomp:reported](ccomp-reported). The inserted verb is attached to the head of the clause it refers to.
+In KIParlaForest it is also used for a short reporting clause that is inserted into, or added after, the clause whose content it reports or comments on. The inserted clause consists of a verb of saying or knowing (*dicono* "they say", *sai* "you know"); it is not an argument of the verb and does not introduce the content, so it is not [`ccomp`](https://universaldependencies.org/it/dep/ccomp) or [ccomp:reported](ccomp-reported). The inserted verb is attached to the head of the clause it refers to.
 
 ```conllu
 # text = non lo so sai

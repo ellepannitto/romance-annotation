@@ -50,14 +50,14 @@ Adjectives in Spanish agree in number and gender with the noun they modify, e.g.
 * _incomprensible_ “incomprehensible”
 * _primero_ "first", _segundo_ "second", _tercero_ "third"
 
-The class of adjectives in Spanish UD also includes ordinal numbers and participles. Ordinal numbers can function in different contexts, as adverbs (ADV) when modifying a verb (VERB), as adjectives (ADJ) when modifying a noun (NOUN). They are tagged `ADJ` in both situations (while the dependency relation will distinguish [`amod`](https://universaldependencies.org/languages/es/dep/amod) from [`advmod`](https://universaldependencies.org/languages/es/dep/advmod)). Note that participles are word forms that may share properties and usage of adjectives and verbs. Depending on context, they may be classified as either [`VERB`](https://universaldependencies.org/languages/es/pos/VERB) or ADJ. In the case of participial adjectives, the lemma is not the verb in the infinitive form, but rather the masculine singular form of the participle.
+The class of adjectives in Spanish UD also includes ordinal numbers and participles. Ordinal numbers can function in different contexts, as adverbs (ADV) when modifying a verb (VERB), as adjectives (ADJ) when modifying a noun (NOUN). They are tagged `ADJ` in both situations (while the dependency relation will distinguish [`amod`](https://universaldependencies.org/es/dep/amod) from [`advmod`](https://universaldependencies.org/es/dep/advmod)). Note that participles are word forms that may share properties and usage of adjectives and verbs. Depending on context, they may be classified as either [`VERB`](https://universaldependencies.org/es/pos/VERB) or ADJ. In the case of participial adjectives, the lemma is not the verb in the infinitive form, but rather the masculine singular form of the participle.
 
 **For example:**
 
 form: _moderada_; lemma: _moderado_ "moderated"
 form: _organizadas_; lemma: _organizado_ "organized"
 
-In Spanish, there are two types of possessive adjectives: unstressed (mi, tu, su, nuestro, vuestro) and stressed (mío, tuyo, suyo, nuestro, vuestro). These possessive adjectives agree in gender and number with the noun they modify and are treated as [`DET`](https://universaldependencies.org/languages/es/pos/DET) within the UD framework.
+In Spanish, there are two types of possessive adjectives: unstressed (mi, tu, su, nuestro, vuestro) and stressed (mío, tuyo, suyo, nuestro, vuestro). These possessive adjectives agree in gender and number with the noun they modify and are treated as [`DET`](https://universaldependencies.org/es/pos/DET) within the UD framework.
 
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:24 CET -->
 
@@ -88,7 +88,7 @@ Adjectives in Italian normally agree in number and gender with the noun they mod
 
 The class of adjectives in Italian UD also includes ordinal numbers and participial adjectives, both behaving as adjectives morphologically and syntactically.
 
-To conform to the UD guidelines, possessive adjectives are handled as determiners [`DET`](https://universaldependencies.org/languages/it/pos/DET).
+To conform to the UD guidelines, possessive adjectives are handled as determiners [`DET`](https://universaldependencies.org/it/pos/DET).
 
 
 **Corresponding language-specific part-of-speech tags**
@@ -124,13 +124,13 @@ _O carro é <b>verde</b>._ "The car is green."
 
 Adjectives in Portuguese agree in number and gender with the noun they modify, e.g. _a casa <b>amarela</b>_ (femenine singular), _as casas <b>amarelas</b>_ (femenine plural).
 
-<!--The class of adjectives in Portuguese UD also includes _ordinal numbers_ and _participial adjectives_, both behaving as adjectives morphologically and syntactically. Note that _participles_ are word forms that may share properties and usage of adjectives and verbs. Depending on context, they may be classified as either [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or ADJ. 
+<!--The class of adjectives in Portuguese UD also includes _ordinal numbers_ and _participial adjectives_, both behaving as adjectives morphologically and syntactically. Note that _participles_ are word forms that may share properties and usage of adjectives and verbs. Depending on context, they may be classified as either [`VERB`](https://universaldependencies.org/pt/pos/VERB) or ADJ. 
 
 commented it since I think participial adjectives are always marked as verb in the newest corpora.
 
 -->
 
-To conform to the UD guidelines, possessive adjectives are handled as determiners [`DET`](https://universaldependencies.org/languages/pt/pos/DET).
+To conform to the UD guidelines, possessive adjectives are handled as determiners [`DET`](https://universaldependencies.org/pt/pos/DET).
 
 **Examples**
 

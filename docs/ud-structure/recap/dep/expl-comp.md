@@ -51,7 +51,7 @@ Max s' en tirait facilement \n Max got off easily
 expl:comp(tirait,en)
 ```
 
-**NB**: Due to conversion from [SUD](https://surfacesyntacticud.org/), these cases are annotated [`dep:comp`](https://universaldependencies.org/languages/fr/dep/dep-comp) in **UD_French-GSD** and in **UD_French-Spoken**.
+**NB**: Due to conversion from [SUD](https://surfacesyntacticud.org/), these cases are annotated [`dep:comp`](https://universaldependencies.org/fr/dep/dep-comp) in **UD_French-GSD** and in **UD_French-Spoken**.
 
 </details>
 

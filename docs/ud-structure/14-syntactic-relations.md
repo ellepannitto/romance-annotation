@@ -62,15 +62,15 @@ Editable source on GitHub: [`docs/ud-structure/texts/14-syntactic-relations.md`]
 **Source: `index.md` — Relations Overview** ([open full Spanish docs](/languages/es/))
 
 * The following relation subtypes are used in Spanish:
-  * [`acl:relcl`](https://universaldependencies.org/languages/es/dep/acl) for relative clauses
-  * [`nsubj:pass`](https://universaldependencies.org/languages/es/dep/nsubj-pass) for nominal subjects of passive verbs
-  * [`csubj:pass`](https://universaldependencies.org/languages/es/dep/csubj-pass) for clausal subjects of passive verbs
-  * [`aux:pass`](https://universaldependencies.org/languages/es/dep/aux-pass) for passive auxiliaries
+  * [`acl:relcl`](https://universaldependencies.org/es/dep/acl) for relative clauses
+  * [`nsubj:pass`](https://universaldependencies.org/es/dep/nsubj-pass) for nominal subjects of passive verbs
+  * [`csubj:pass`](https://universaldependencies.org/es/dep/csubj-pass) for clausal subjects of passive verbs
+  * [`aux:pass`](https://universaldependencies.org/es/dep/aux-pass) for passive auxiliaries
   * [`expl:pv`](https://universaldependencies.org/u/dep/expl.html) for obligatory reflexive pronouns attached to pronominal (inherently reflexive) verbs
   * [`expl:pass`](https://universaldependencies.org/u/dep/expl.html) for reflexive pronouns in reflexive passive constructions
   * [`obl:arg`](https://universaldependencies.org/u/dep/obl.html) for oblique arguments, in particular recipients/beneficiaries coded as dative pronouns or phrases with the preposition _a_
 * The following relation types are not used in Spanish at all:
-  [`clf`](https://universaldependencies.org/u/dep/clf.html), [`iobj`](https://universaldependencies.org/languages/es/dep/iobj)
+  [`clf`](https://universaldependencies.org/u/dep/clf.html), [`iobj`](https://universaldependencies.org/es/dep/iobj)
 
 **Dedicated `dep/` pages (27)**: [`acl`](/languages/es/dep/acl), [`advcl`](/languages/es/dep/advcl), [`advmod`](/languages/es/dep/advmod), [`amod`](/languages/es/dep/amod), [`aux:pass`](/languages/es/dep/aux-pass), [`aux`](/languages/es/dep/aux_), [`cc`](/languages/es/dep/cc), [`ccomp`](/languages/es/dep/ccomp), [`conj`](/languages/es/dep/conj), [`cop`](/languages/es/dep/cop), [`csubj:pass`](/languages/es/dep/csubj-pass), [`csubj`](/languages/es/dep/csubj), [`det`](/languages/es/dep/det), [`discourse:filler`](/languages/es/dep/discourse-filler), [`dislocated`](/languages/es/dep/dislocated), [`iobj`](/languages/es/dep/iobj), [`mark`](/languages/es/dep/mark), [`nsubj:pass`](/languages/es/dep/nsubj-pass), [`nsubj`](/languages/es/dep/nsubj), [`nummod`](/languages/es/dep/nummod), [`obj`](/languages/es/dep/obj), [`parataxis`](/languages/es/dep/parataxis), [`punct`](/languages/es/dep/punct), [`reparandum`](/languages/es/dep/reparandum), [`root`](/languages/es/dep/root), [`vocative`](/languages/es/dep/vocative), [`xcomp`](/languages/es/dep/xcomp)
 
@@ -135,19 +135,19 @@ The following relation subtypes are used in French:
 **Source: `index.md` — Relations Overview** ([open full Romanian docs](/languages/ro/))
 
 * The following relation subtypes are used in Romanian:
-  * [`nsubj:pass`](https://universaldependencies.org/languages/ro/dep/nsubj-pass) for nominal subjects of passive verbs
-  * [`csubj:pass`](https://universaldependencies.org/languages/ro/dep/csubj-pass) for clausal subjects of passive verbs
-  * [`nmod:agent`](https://universaldependencies.org/languages/ro/dep/nmod) for agents of passive verbs
-  * [`nmod:pmod`](https://universaldependencies.org/languages/ro/dep/nmod) for prepositional objects which cannot be omitted as determiners of some verbs.
-  * [`expl:impers`](https://universaldependencies.org/languages/ro/dep/expl) for impersonal value of the reflexive
-  * [`expl:pv`](https://universaldependencies.org/languages/ro/dep/expl) for reflexive clitics of inherently reflexive verbs
-  * [`expl:pass`](https://universaldependencies.org/languages/ro/dep/expl) for reflexive clitics with passive value
-  * [`expl:poss`](https://universaldependencies.org/languages/ro/dep/expl-poss) for reflexive clitics with possessive value
-  * [`aux:pass`](https://universaldependencies.org/languages/ro/dep/aux-pass) for passive auxiliaries
-  * [`nmod:tmod`](https://universaldependencies.org/languages/ro/dep/nmod) for prepositional nouns with temporal value
-  * [`advcl:tcl`](https://universaldependencies.org/languages/ro/dep/advcl-tcl)  for adverbial clauses with temporal value
-  * [`advmod:tmod`](https://universaldependencies.org/languages/ro/dep/advmod-tmod) for adverbs with temporal value
-* The following main types are also used alone: [`expl`](https://universaldependencies.org/languages/ro/dep/expl) if a [`nsubj`](https://universaldependencies.org/languages/ro/dep/nsubj), [`obj`](https://universaldependencies.org/languages/ro/dep/obj) or [`iobj`](https://universaldependencies.org/languages/ro/dep/iobj) is repeated by a pronoun.
+  * [`nsubj:pass`](https://universaldependencies.org/ro/dep/nsubj-pass) for nominal subjects of passive verbs
+  * [`csubj:pass`](https://universaldependencies.org/ro/dep/csubj-pass) for clausal subjects of passive verbs
+  * [`nmod:agent`](https://universaldependencies.org/ro/dep/nmod) for agents of passive verbs
+  * [`nmod:pmod`](https://universaldependencies.org/ro/dep/nmod) for prepositional objects which cannot be omitted as determiners of some verbs.
+  * [`expl:impers`](https://universaldependencies.org/ro/dep/expl) for impersonal value of the reflexive
+  * [`expl:pv`](https://universaldependencies.org/ro/dep/expl) for reflexive clitics of inherently reflexive verbs
+  * [`expl:pass`](https://universaldependencies.org/ro/dep/expl) for reflexive clitics with passive value
+  * [`expl:poss`](https://universaldependencies.org/ro/dep/expl-poss) for reflexive clitics with possessive value
+  * [`aux:pass`](https://universaldependencies.org/ro/dep/aux-pass) for passive auxiliaries
+  * [`nmod:tmod`](https://universaldependencies.org/ro/dep/nmod) for prepositional nouns with temporal value
+  * [`advcl:tcl`](https://universaldependencies.org/ro/dep/advcl-tcl)  for adverbial clauses with temporal value
+  * [`advmod:tmod`](https://universaldependencies.org/ro/dep/advmod-tmod) for adverbs with temporal value
+* The following main types are also used alone: [`expl`](https://universaldependencies.org/ro/dep/expl) if a [`nsubj`](https://universaldependencies.org/ro/dep/nsubj), [`obj`](https://universaldependencies.org/ro/dep/obj) or [`iobj`](https://universaldependencies.org/ro/dep/iobj) is repeated by a pronoun.
 
 **Dedicated `dep/` pages (33)**: [`acl`](/languages/ro/dep/acl), [`advcl:tcl`](/languages/ro/dep/advcl-tcl), [`advcl`](/languages/ro/dep/advcl), [`advmod:tmod`](/languages/ro/dep/advmod-tmod), [`advmod`](/languages/ro/dep/advmod), [`amod`](/languages/ro/dep/amod), [`appos`](/languages/ro/dep/appos), [`aux:pass`](/languages/ro/dep/aux-pass), [`aux`](/languages/ro/dep/aux_), [`case`](/languages/ro/dep/case), [`cc`](/languages/ro/dep/cc), [`ccomp:pmod`](/languages/ro/dep/ccomp-pmod), [`ccomp`](/languages/ro/dep/ccomp), [`compound`](/languages/ro/dep/compound), [`conj`](/languages/ro/dep/conj), [`cop`](/languages/ro/dep/cop), [`csubj:pass`](/languages/ro/dep/csubj-pass), [`csubj`](/languages/ro/dep/csubj), [`det`](/languages/ro/dep/det), [`discourse:emo`](/languages/ro/dep/discourse-emo), [`expl:poss`](/languages/ro/dep/expl-poss), [`expl`](/languages/ro/dep/expl), [`iobj`](/languages/ro/dep/iobj), [`mark`](/languages/ro/dep/mark), [`nmod`](/languages/ro/dep/nmod), [`nsubj:pass`](/languages/ro/dep/nsubj-pass), [`nsubj`](/languages/ro/dep/nsubj), [`nummod`](/languages/ro/dep/nummod), [`obj`](/languages/ro/dep/obj), [`obl:pmod`](/languages/ro/dep/obl-pmod), [`orphan`](/languages/ro/dep/orphan), [`root`](/languages/ro/dep/root), [`vocative:mention`](/languages/ro/dep/vocative-mention)
 
@@ -158,7 +158,7 @@ The following relation subtypes are used in French:
 
 **Source: `index.md` — Relations Overview** ([open full Ligurian docs](/languages/lij/))
 
-The following relation subtypes are used: [`acl:relcl`](https://universaldependencies.org/languages/lij/dep/acl-relcl), [`advcl:relcl`](https://universaldependencies.org/languages/lij/dep/advcl-relcl), [`aux:pass`](https://universaldependencies.org/languages/lij/dep/aux-pass), [`csubj:pass`](https://universaldependencies.org/languages/lij/dep/csubj-pass), [`expl:impers`](https://universaldependencies.org/languages/lij/dep/expl-impers), [`expl:pass`](https://universaldependencies.org/languages/lij/dep/expl-pass), [`expl:pv`](https://universaldependencies.org/languages/lij/dep/expl-pv), [`nsubj:outer`](https://universaldependencies.org/languages/lij/dep/nsubj-outer), [`nsubj:pass`](https://universaldependencies.org/languages/lij/dep/nsubj-pass), [`obl:agent`](https://universaldependencies.org/languages/lij/dep/obl-agent), and [`obl:arg`](https://universaldependencies.org/languages/lij/dep/obl-arg).
+The following relation subtypes are used: [`acl:relcl`](https://universaldependencies.org/lij/dep/acl-relcl), [`advcl:relcl`](https://universaldependencies.org/lij/dep/advcl-relcl), [`aux:pass`](https://universaldependencies.org/lij/dep/aux-pass), [`csubj:pass`](https://universaldependencies.org/lij/dep/csubj-pass), [`expl:impers`](https://universaldependencies.org/lij/dep/expl-impers), [`expl:pass`](https://universaldependencies.org/lij/dep/expl-pass), [`expl:pv`](https://universaldependencies.org/lij/dep/expl-pv), [`nsubj:outer`](https://universaldependencies.org/lij/dep/nsubj-outer), [`nsubj:pass`](https://universaldependencies.org/lij/dep/nsubj-pass), [`obl:agent`](https://universaldependencies.org/lij/dep/obl-agent), and [`obl:arg`](https://universaldependencies.org/lij/dep/obl-arg).
 
 **Dedicated `dep/` pages (17)**: [`acl:relcl`](/languages/lij/dep/acl-relcl), [`advcl:relcl`](/languages/lij/dep/advcl-relcl), [`aux:pass`](/languages/lij/dep/aux-pass), [`cop`](/languages/lij/dep/cop), [`csubj:pass`](/languages/lij/dep/csubj-pass), [`dep`](/languages/lij/dep/dep), [`expl:impers`](/languages/lij/dep/expl-impers), [`expl:pass`](/languages/lij/dep/expl-pass), [`expl:pv`](/languages/lij/dep/expl-pv), [`expl`](/languages/lij/dep/expl), [`fixed`](/languages/lij/dep/fixed), [`flat`](/languages/lij/dep/flat), [`iobj`](/languages/lij/dep/iobj), [`nsubj:outer`](/languages/lij/dep/nsubj-outer), [`nsubj:pass`](/languages/lij/dep/nsubj-pass), [`obl:agent`](/languages/lij/dep/obl-agent), [`obl:arg`](/languages/lij/dep/obl-arg)
 

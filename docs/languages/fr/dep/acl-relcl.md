@@ -28,5 +28,5 @@ acl:relcl(enseignants,souvenez)
 obl:comp(souvenez,dont)
 ```
 
-N.B.: For cleft sentences, the [`advcl:cleft`](https://universaldependencies.org/languages/fr/dep/advcl-cleft) subrelation is used in most French corpora.
+N.B.: For cleft sentences, the [`advcl:cleft`](https://universaldependencies.org/fr/dep/advcl-cleft) subrelation is used in most French corpora.
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:10 CET -->

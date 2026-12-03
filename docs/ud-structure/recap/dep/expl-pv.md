@@ -60,7 +60,7 @@ With verbs of eating and drinking, `expl:pv` also marks reflexive clitics that e
 
 ```
 
-A clitic expressing an actual beneficiary, by contrast, takes [`iobj`](https://universaldependencies.org/languages/lij/dep/iobj):
+A clitic expressing an actual beneficiary, by contrast, takes [`iobj`](https://universaldependencies.org/lij/dep/iobj):
 
 ```conllu
 1	m’	me	PRON	_	_	3	iobj	_	Gloss=for-myself|SpaceAfter=No
@@ -72,7 +72,7 @@ A clitic expressing an actual beneficiary, by contrast, takes [`iobj`](https://u
 
 ```
 
-This relation is limited to reflexive clitics. Other clitics in lexicalised pronominal verbs are analysed according to their syntactic function; a non-reflexive clitic with no separate syntactic function takes [`expl`](https://universaldependencies.org/languages/lij/dep/expl).
+This relation is limited to reflexive clitics. Other clitics in lexicalised pronominal verbs are analysed according to their syntactic function; a non-reflexive clitic with no separate syntactic function takes [`expl`](https://universaldependencies.org/lij/dep/expl).
 
 </details>
 

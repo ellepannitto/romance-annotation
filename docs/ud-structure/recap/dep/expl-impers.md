@@ -77,7 +77,7 @@ The `expl:impers` relation is used for impersonal _se_ in clauses with no syntac
 
 ```
 
-In reflexive passives with a syntactic subject, the clitic takes [`expl:pass`](https://universaldependencies.org/languages/lij/dep/expl-pass) instead.
+In reflexive passives with a syntactic subject, the clitic takes [`expl:pass`](https://universaldependencies.org/lij/dep/expl-pass) instead.
 
 </details>
 

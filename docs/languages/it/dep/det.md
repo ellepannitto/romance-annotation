@@ -4,7 +4,7 @@
 
 
 The determiner relation holds between a nominal head and its determiner.  
-The dependent of a determiner relation is always a word of POS <code>DET</code>. If a POS <code>DET</code> word appears before another determiner, then it is marked as [`det:predet`](https://universaldependencies.org/languages/it/dep/det-predet).
+The dependent of a determiner relation is always a word of POS <code>DET</code>. If a POS <code>DET</code> word appears before another determiner, then it is marked as [`det:predet`](https://universaldependencies.org/it/dep/det-predet).
 
 ```sdparse
 Alcune chiamate partirono da il Quirinale . 

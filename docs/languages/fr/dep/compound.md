@@ -3,7 +3,7 @@
 *French (`fr`) · Dependency Relations*
 
 
-The `compound` relation is one of three relations for multiword expressions (MWEs) (the other two being [`fixed`](https://universaldependencies.org/languages/fr/dep/fixed) and [`flat`](https://universaldependencies.org/languages/fr/dep/flat)).
+The `compound` relation is one of three relations for multiword expressions (MWEs) (the other two being [`fixed`](https://universaldependencies.org/fr/dep/fixed) and [`flat`](https://universaldependencies.org/fr/dep/flat)).
 It is rarely used in French corpora and not used at all in **UD_French-FTB** and in **UD_French-Sequoia**.
 
 ```sdparse

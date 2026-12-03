@@ -31,7 +31,7 @@ differentiated by additional features (see [pronominal type](PronType)).
 In Spanish adverbs can be derived from adjectives using the suffix  _{-mente}_, such as _<b>lentamente</b>_ (“slowly”)
 or _<b>rápidamente</b>_ (“quickly”), or without any formal modification, where many adjectives in masculine singular
 form are used as adverbs, such as _hablar <b>alto</b>_ (“speak loudly”) or _trabajar <b>duro</b>_ (“work hard”).
-These are still tagged as [`ADJ`](https://universaldependencies.org/languages/es/pos/ADJ) and not `ADV`; note that their adverbial function is captured by the relation
-[`advmod`](https://universaldependencies.org/languages/es/dep/advmod).
+These are still tagged as [`ADJ`](https://universaldependencies.org/es/pos/ADJ) and not `ADV`; note that their adverbial function is captured by the relation
+[`advmod`](https://universaldependencies.org/es/dep/advmod).
 
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:37:25 CET -->

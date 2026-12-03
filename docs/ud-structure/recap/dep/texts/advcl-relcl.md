@@ -47,7 +47,7 @@ In the cleft below, _pe quello_ “for that reason” is the focus: the pronoun 
 
 <a id="locative-predicate"></a>
 
-In _son tutti lì che te çercan_ “they are all there looking for you”, the clause _che te çercan_, by contrast, expresses an accompanying activity and takes [`advcl`](https://universaldependencies.org/u/dep/advcl.html). The locative predicate _lì_ “there” heads the clause, with _son_ “(they) are” attached as [`cop`](https://universaldependencies.org/languages/lij/dep/cop).
+In _son tutti lì che te çercan_ “they are all there looking for you”, the clause _che te çercan_, by contrast, expresses an accompanying activity and takes [`advcl`](https://universaldependencies.org/u/dep/advcl.html). The locative predicate _lì_ “there” heads the clause, with _son_ “(they) are” attached as [`cop`](https://universaldependencies.org/lij/dep/cop).
 
 ```conllu
 1	son	ëse	AUX	_	_	3	cop	_	Gloss=They-are

@@ -28,8 +28,8 @@ This is an overview only. For more detailed discussion and examples, see the lis
 and [French features](/languages/fr/feat/).
 
 French uses all 17 universal POS categories:
-  - ([`PART`](https://universaldependencies.org/languages/fr/pos/PART)) is used only in **UD_French-ParTUT** for the negation particle *ne* (which is annotated `ADV` in other treebanks) [Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.17%2CUD_French-ParisStories%402.17%2CUD_French-ParTUT%402.17%2CUD_French-PUD%402.17%2CUD_French-Rhapsodie%402.17%2CUD_French-Sequoia%402.17%2CUD_French-FQB%402.17&request=pattern { X [form="ne"] }&clust1_key=X.upos)
-  - All French corpora only have five auxiliary verbs ([`AUX`](https://universaldependencies.org/languages/fr/pos/AUX_)) ([Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.17%2CUD_French-ParisStories%402.17%2CUD_French-ParTUT%402.17%2CUD_French-PUD%402.17%2CUD_French-Rhapsodie%402.17%2CUD_French-Sequoia%402.17%2CUD_French-FQB%402.17&request=pattern { X [upos=AUX] }&clust1_key=X.lemma))
+  - ([`PART`](https://universaldependencies.org/fr/pos/PART)) is used only in **UD_French-ParTUT** for the negation particle *ne* (which is annotated `ADV` in other treebanks) [Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.19%2CUD_French-ParisStories%402.19%2CUD_French-ParTUT%402.19%2CUD_French-PUD%402.19%2CUD_French-Rhapsodie%402.19%2CUD_French-Sequoia%402.19%2CUD_French-FQB%402.19&request=pattern%20{%20X%20[form="ne"]%20}&clust1_key=X.upos)
+%20 - All French corpora only have five auxiliary verbs ([`AUX`](https://universaldependencies.org/fr/pos/AUX_)) ([Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.19%2CUD_French-ParisStories%402.19%2CUD_French-ParTUT%402.19%2CUD_French-PUD%402.19%2CUD_French-Rhapsodie%402.19%2CUD_French-Sequoia%402.19%2CUD_French-FQB%402.19&request=pattern%20{%20X%20[upos=AUX]%20}&clust1_key=X.lemma))
     - *être* (to be) is used as copula, as tense auxiliary and as passive auxiliary
     - *avoir* (to have) is used as tense auxiliary
     - *faire* (to make) and *refaire* (to make again) are used in causative constructions
@@ -38,39 +38,39 @@ French uses all 17 universal POS categories:
 
 ### Nominal Features
 
-* Nominal words ([`NOUN`](https://universaldependencies.org/languages/fr/pos/NOUN), [`PROPN`](https://universaldependencies.org/languages/fr/pos/PROPN) and [`PRON`](https://universaldependencies.org/languages/fr/pos/PRON)) have an inherent [`Gender`](https://universaldependencies.org/languages/fr/feat/Gender) feature with one of two values: `Masc` or `Fem`.
-* The two values of the [`Number`](https://universaldependencies.org/languages/fr/feat/Number) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
-  [`NOUN`](https://universaldependencies.org/languages/fr/pos/NOUN), [`PROPN`](https://universaldependencies.org/languages/fr/pos/PROPN), [`PRON`](https://universaldependencies.org/languages/fr/pos/PRON), [`ADJ`](https://universaldependencies.org/languages/fr/pos/ADJ), [`DET`](https://universaldependencies.org/languages/fr/pos/DET), [`VERB`](https://universaldependencies.org/languages/fr/pos/VERB), [`AUX`](https://universaldependencies.org/languages/fr/pos/AUX_) (finite and participles).
+* Nominal words ([`NOUN`](https://universaldependencies.org/fr/pos/NOUN), [`PROPN`](https://universaldependencies.org/fr/pos/PROPN) and [`PRON`](https://universaldependencies.org/fr/pos/PRON)) have an inherent [`Gender`](https://universaldependencies.org/fr/feat/Gender) feature with one of two values: `Masc` or `Fem`.
+* The two values of the [`Number`](https://universaldependencies.org/fr/feat/Number) feature are `Sing` and `Plur`. The following parts of speech inflect for number:
+  [`NOUN`](https://universaldependencies.org/fr/pos/NOUN), [`PROPN`](https://universaldependencies.org/fr/pos/PROPN), [`PRON`](https://universaldependencies.org/fr/pos/PRON), [`ADJ`](https://universaldependencies.org/fr/pos/ADJ), [`DET`](https://universaldependencies.org/fr/pos/DET), [`VERB`](https://universaldependencies.org/fr/pos/VERB), [`AUX`](https://universaldependencies.org/fr/pos/AUX_) (finite and participles).
 * [`Case`](https://universaldependencies.org/u/feat/Case.html) has 4 possible values: `Nom`, `Dat`, `Acc`, `Com`.
-  It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/languages/fr/pos/PRON)).
+  It occurs only with personal pronouns ([`PRON`](https://universaldependencies.org/fr/pos/PRON)).
   The “case” (i.e., role w.r.t. predicates or other phrases) of other nominals is expressed using prepositions, not morphologically.
-* [`Definite`](https://universaldependencies.org/languages/fr/feat/Definite) has 2 values: `Ind`, `Def`. It is used to distinguish the indefinite and definite articles ([`DET`](https://universaldependencies.org/languages/fr/pos/DET)).
+* [`Definite`](https://universaldependencies.org/fr/feat/Definite) has 2 values: `Ind`, `Def`. It is used to distinguish the indefinite and definite articles ([`DET`](https://universaldependencies.org/fr/pos/DET)).
 
 ### Polarity
 
-- [`Polarity`](https://universaldependencies.org/languages/fr/feat/Polarity) is used only with the `Neg` value to mark the negative adverbs _ne_, _pas_, _plus_, _jamais_.
+- [`Polarity`](https://universaldependencies.org/fr/feat/Polarity) is used only with the `Neg` value to mark the negative adverbs _ne_, _pas_, _plus_, _jamais_.
 
 ### Verbal Features
 
 - Infinitives only have the `VerbForm=Inf` feature.
-- Finite verbs always have one of the four values of [`Mood`](https://universaldependencies.org/languages/fr/feat/Mood): `Ind`, `Imp`, `Sub` and `Cnd`.
-- Finite verbs can have one of four values of [`Tense`](https://universaldependencies.org/languages/fr/feat/Tense): `Past`, `Imp`, `Pres`, `Fut`.
-- Past participles have `VerbForm=Part`, `Tense=Past`, [`Gender`](https://universaldependencies.org/languages/fr/feat/Gender) (`Masc` or `Fem`), and [`Number`](https://universaldependencies.org/languages/fr/feat/Number) (`Sing` or `Plur`).
+- Finite verbs always have one of the four values of [`Mood`](https://universaldependencies.org/fr/feat/Mood): `Ind`, `Imp`, `Sub` and `Cnd`.
+- Finite verbs can have one of four values of [`Tense`](https://universaldependencies.org/fr/feat/Tense): `Past`, `Imp`, `Pres`, `Fut`.
+- Past participles have `VerbForm=Part`, `Tense=Past`, [`Gender`](https://universaldependencies.org/fr/feat/Gender) (`Masc` or `Fem`), and [`Number`](https://universaldependencies.org/fr/feat/Number) (`Sing` or `Plur`).
 
 ### Pronouns, Determiners, Quantifiers
 
-- [`PronType`](https://universaldependencies.org/languages/fr/feat/PronType) is used with pronouns ([`PRON`](https://universaldependencies.org/languages/fr/pos/PRON)) and determiners ([`DET`](https://universaldependencies.org/languages/fr/pos/DET)).
-- [`NumType`](https://universaldependencies.org/languages/fr/feat/NumType) is used with numerals ([`NUM`](https://universaldependencies.org/languages/fr/pos/NUM)) and adjectives ([`ADJ`](https://universaldependencies.org/languages/fr/pos/ADJ)).
+- [`PronType`](https://universaldependencies.org/fr/feat/PronType) is used with pronouns ([`PRON`](https://universaldependencies.org/fr/pos/PRON)) and determiners ([`DET`](https://universaldependencies.org/fr/pos/DET)).
+- [`NumType`](https://universaldependencies.org/fr/feat/NumType) is used with numerals ([`NUM`](https://universaldependencies.org/fr/pos/NUM)) and adjectives ([`ADJ`](https://universaldependencies.org/fr/pos/ADJ)).
 - The `Poss=Yes` feature marks possessive personal determiners (e.g. _mon_ “my”),
-- The `Reflex=Yes` feature is always used on [`PRON`](https://universaldependencies.org/languages/fr/pos/PRON) together with `PronType=Prs` and it marks reflexive pronouns (_me_, _te_, _se_, _nous_, _vous_).
-- [`Person`](https://universaldependencies.org/languages/fr/feat/Person) is a lexical feature of personal pronouns ([`PRON`](https://universaldependencies.org/languages/fr/pos/PRON)) and has three values, `1`, `2` and `3`.
+- The `Reflex=Yes` feature is always used on [`PRON`](https://universaldependencies.org/fr/pos/PRON) together with `PronType=Prs` and it marks reflexive pronouns (_me_, _te_, _se_, _nous_, _vous_).
+- [`Person`](https://universaldependencies.org/fr/feat/Person) is a lexical feature of personal pronouns ([`PRON`](https://universaldependencies.org/fr/pos/PRON)) and has three values, `1`, `2` and `3`.
   Person is not marked on other types of pronouns and on nouns, although they can be almost always interpreted as the 3rd person.
-  - As a cross-reference to subject, person is also marked on finite verbs ([`VERB`](https://universaldependencies.org/languages/fr/pos/VERB), [`AUX`](https://universaldependencies.org/languages/fr/pos/AUX_)).
+  - As a cross-reference to subject, person is also marked on finite verbs ([`VERB`](https://universaldependencies.org/fr/pos/VERB), [`AUX`](https://universaldependencies.org/fr/pos/AUX_)).
 - [layered features](https://universaldependencies.org/u/overview/feat-layers.html) [Number[psor]]() and [Person[psor]]() are used on possessive personal determiners to indicate possessor related features.
 
 Note that since version 2.17, the four treebanks built from SUD (GSD, Sequoia, ParisStories and Rhapsodie) use a more detailed feature system: 
  - `Number[cxtx]` and `Gender[cxtx]` when the corresponding feature is not morphologically marked but can be inferred from the context.
- - `Number[lex]` and `Gender[lex]` when the corresponding feature is lexical and not morphological , such as the [`Gender`](https://universaldependencies.org/languages/fr/feat/Gender) of nouns
+ - `Number[lex]` and `Gender[lex]` when the corresponding feature is lexical and not morphological , such as the [`Gender`](https://universaldependencies.org/fr/feat/Gender) of nouns
  - `Tense[denom]`, which is used for denominative features (associated with `VerbForm=Part`).
 See the following paper for more details:
 > Sylvain Kahane, Bruno Guillaume, Léna Brun, and Simeng Song. 2025. [Status of morphosyntactic features Illustration with written and spoken French UD treebanks](https://aclanthology.org/2025.tlt-1.18/). In Proceedings of the 23rd International Workshop on Treebanks and Linguistic Theories (TLT, SyntaxFest 2025), pages 154–159, Ljubljana, Slovenia. Association for Computational Linguistics.
@@ -84,13 +84,13 @@ This is an overview only. For more detailed discussion and examples, see the lis
 ### Core Arguments, Oblique Arguments and Adjuncts
 
 - The dominant word order in French is SVO, but other word orders are also possible.
-- Nominal subject ([`nsubj`](https://universaldependencies.org/languages/fr/dep/nsubj)) is generally a bare noun phrase without preposition.
+- Nominal subject ([`nsubj`](https://universaldependencies.org/fr/dep/nsubj)) is generally a bare noun phrase without preposition.
   If it is a personal pronoun, it must be in the nominative form.
   The morphology of a finite verb (or auxiliary) cross-references the person and number of its subject.
-- Direct nominal object ([`obj`](https://universaldependencies.org/languages/fr/dep/obj)) is a bare noun phrase or a pronoun with accusative case.
+- Direct nominal object ([`obj`](https://universaldependencies.org/fr/dep/obj)) is a bare noun phrase or a pronoun with accusative case.
   The accusative pronoun is a clitic and its position in the word order is fixed, the pronoun is before the verb (exept when `Mood=Imp`).
-- The relation [`iobj`](https://universaldependencies.org/languages/fr/dep/iobj) is used for indirect object when they are pronoun and they come with no preposition.
-- The relation [`obl`](https://universaldependencies.org/languages/fr/dep/obl) for oblique argument is given with subtype `arg` or `mod` in most treebanks (see table below).
+- The relation [`iobj`](https://universaldependencies.org/fr/dep/iobj) is used for indirect object when they are pronoun and they come with no preposition.
+- The relation [`obl`](https://universaldependencies.org/fr/dep/obl) for oblique argument is given with subtype `arg` or `mod` in most treebanks (see table below).
 
 ### Relations Overview
 The following relation subtypes are used in French:

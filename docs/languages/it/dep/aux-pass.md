@@ -43,7 +43,7 @@ La sua immagine viene liquidata
 aux:pass(liquidata, viene)
 ```
 
-Note that periphrastic tenses in passive constructions are marked as follows, by distinguishing between the passive auxiliary (i.e. that immediately preceding the verbal head) which is marked as <code>aux:pass</code> and the tense auxiliaries (the preceding ones) which are marked as [`aux`](https://universaldependencies.org/languages/it/dep/aux_).
+Note that periphrastic tenses in passive constructions are marked as follows, by distinguishing between the passive auxiliary (i.e. that immediately preceding the verbal head) which is marked as <code>aux:pass</code> and the tense auxiliaries (the preceding ones) which are marked as [`aux`](https://universaldependencies.org/it/dep/aux_).
 
 ```sdparse
 è stato trovato

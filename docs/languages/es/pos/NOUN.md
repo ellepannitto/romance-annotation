@@ -7,7 +7,7 @@
 
 Nouns are a part of speech typically denoting a person, place, thing, animal or idea.
 
-The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/languages/es/pos/PROPN) for proper nouns and [`PRON`](https://universaldependencies.org/languages/es/pos/PRON) for pronouns.
+The `NOUN` tag is intended for common nouns only. See [`PROPN`](https://universaldependencies.org/es/pos/PROPN) for proper nouns and [`PRON`](https://universaldependencies.org/es/pos/PRON) for pronouns.
 
 Spanish nouns have the lexical feature `es-feat/Gender`. Furthermore, the nouns inflect for `es-feat/Number`.
 

@@ -7,9 +7,9 @@
 
 An interjection is a word that is used most often as an exclamation or part of an exclamation. It typically expresses an emotional reaction, is not syntactically related to other accompanying expressions, and may include a combination of sounds not otherwise found in the language.
 
-Note that words primarily belonging to another part of speech retains their original category when used in exclamations. For example, in the phrase _¡Déu meu!_, _Déu_ is a [`NOUN`](https://universaldependencies.org/languages/ca/pos/NOUN) and _meu_ is a [`PRON`](https://universaldependencies.org/u/pos/PRON.html) even in exclamatory uses.
+Note that words primarily belonging to another part of speech retains their original category when used in exclamations. For example, in the phrase _¡Déu meu!_, _Déu_ is a [`NOUN`](https://universaldependencies.org/ca/pos/NOUN) and _meu_ is a [`PRON`](https://universaldependencies.org/u/pos/PRON.html) even in exclamatory uses.
 
-As a special case of interjections, we recognize feedback particles such as _sí_ and _no_. Note that uses of _sí_ and _no_ syntactically related to other accompanying expressions in a sentence are recognized as [`ADV`](https://universaldependencies.org/languages/ca/pos/ADV).
+As a special case of interjections, we recognize feedback particles such as _sí_ and _no_. Note that uses of _sí_ and _no_ syntactically related to other accompanying expressions in a sentence are recognized as [`ADV`](https://universaldependencies.org/ca/pos/ADV).
 
 ### Examples
 

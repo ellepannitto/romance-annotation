@@ -62,7 +62,7 @@ nmod(tour,monde)
 case(monde,du)
 ```
 
-N.B.: Apart from the usual `nmod` relation, **UD_French-Spoken** also uses the [`nmod:appos`](https://universaldependencies.org/languages/fr/dep/nmod-appos) relation for nominal modifiers which are not introduced by a preposition.
+N.B.: Apart from the usual `nmod` relation, **UD_French-Spoken** also uses the [`nmod:appos`](https://universaldependencies.org/fr/dep/nmod-appos) relation for nominal modifiers which are not introduced by a preposition.
 
 </details>
 
@@ -78,7 +78,7 @@ nmod(migliaia, casi)
 nmod(casi, genere)
 ```
 
-From **v2**, nominal modifiers that depend on a verb, adverb or adjective are covered by the new [`obl`](https://universaldependencies.org/languages/it/dep/obl):
+From **v2**, nominal modifiers that depend on a verb, adverb or adjective are covered by the new [`obl`](https://universaldependencies.org/it/dep/obl):
 
 ```sdparse
 Da il '93 dirige il Festival di Taormina 
@@ -142,7 +142,7 @@ obl(așteaptă, masă)
 *Shortdef: nominal modifier* · [Open original page](/languages/fro/dep/nmod)
 
 The `nmod` relation is used for nominal dependents of another noun or noun phrase and functionally corresponds to an attribute, or genitive complement.
-Nominal dependents of verbs, adjectives, and adverbs are covered by the [`obl`](https://universaldependencies.org/languages/fro/dep/obl) relation.
+Nominal dependents of verbs, adjectives, and adverbs are covered by the [`obl`](https://universaldependencies.org/fro/dep/obl) relation.
 
 ```conllu
 **visual-style 9 11 nmod	color:blue**

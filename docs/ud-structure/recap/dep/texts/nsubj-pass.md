@@ -5,7 +5,7 @@
 
 *Shortdef: passive nominal subject* · [Open original page](/languages/es/dep/nsubj-pass)
 
-The relation `nsubj:pass` is a subtype of [`nsubj`](https://universaldependencies.org/languages/es/dep/nsubj) and it is used for nominals that function
+The relation `nsubj:pass` is a subtype of [`nsubj`](https://universaldependencies.org/es/dep/nsubj) and it is used for nominals that function
 as subjects in a passive clause.
 
 
@@ -90,5 +90,5 @@ The `nsubj:pass` relation is used for the nominal subject of a passive predicate
 
 ```
 
-The same relation is used for the nominal subject of reflexive passive and mediopassive constructions whose clitic takes [`expl:pass`](https://universaldependencies.org/languages/lij/dep/expl-pass). A clausal passive subject takes [`csubj:pass`](https://universaldependencies.org/languages/lij/dep/csubj-pass).
+The same relation is used for the nominal subject of reflexive passive and mediopassive constructions whose clitic takes [`expl:pass`](https://universaldependencies.org/lij/dep/expl-pass). A clausal passive subject takes [`csubj:pass`](https://universaldependencies.org/lij/dep/csubj-pass).
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:59 CET -->

@@ -71,7 +71,7 @@ The two exceptions are:
 The use of `PART` is limited to possessive markers, in English names: [en] ‘s: these do not occurr in Italian.
 
 In some languages the tag includes negation particles (e.g. [en] _not;_ [de] _nicht;_ [tr] _mu_); in Italian however such instances (e.g. _non_) are tagged as a negation 
-adverb. See [`ADV`](https://universaldependencies.org/languages/it/pos/ADV).
+adverb. See [`ADV`](https://universaldependencies.org/it/pos/ADV).
 
 **Examples**
 
@@ -106,7 +106,7 @@ Prefixes: anti-, ex-, pós-, vice-, primeiro-, pró-, infra-
 
 **Definition**
 
-The euphonic particle _l’_, which occurs before vowel-initial finite verb forms, is annotated as a separate `PART` token with lemma `l'` and no morphological features. It attaches to the head of its clause with [`dep`](https://universaldependencies.org/languages/lij/dep/dep).
+The euphonic particle _l’_, which occurs before vowel-initial finite verb forms, is annotated as a separate `PART` token with lemma `l'` and no morphological features. It attaches to the head of its clause with [`dep`](https://universaldependencies.org/lij/dep/dep).
 
 **Example**
 

@@ -3,7 +3,7 @@
 *Spanish (`es`) · Dependency Relations*
 
 
-The relation `nsubj:pass` is a subtype of [`nsubj`](https://universaldependencies.org/languages/es/dep/nsubj) and it is used for nominals that function
+The relation `nsubj:pass` is a subtype of [`nsubj`](https://universaldependencies.org/es/dep/nsubj) and it is used for nominals that function
 as subjects in a passive clause.
 
 

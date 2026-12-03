@@ -12,15 +12,15 @@ Note that `PROPN` is only used for the subclass of nouns that are used
 as names and that often exhibit special syntactic properties. When other
 phrases or sentences are used as names, the component words retain
 their original tags. For example, in _Cat on a Hot Tin Roof_, _Cat_ is
-[`NOUN`](https://universaldependencies.org/languages/pt/pos/NOUN), _on_ is [`ADP`](https://universaldependencies.org/languages/pt/pos/ADP), _a_ is [`DET`](https://universaldependencies.org/languages/pt/pos/DET), etc. 
+[`NOUN`](https://universaldependencies.org/pt/pos/NOUN), _on_ is [`ADP`](https://universaldependencies.org/pt/pos/ADP), _a_ is [`DET`](https://universaldependencies.org/pt/pos/DET), etc. 
 However, for now, the Portuguese corpora are not very consistently annotated, as many proper nouns (that are  mwes)
 are not split.
 
 
 Acronyms of proper nouns, such as _EUA_ and _NATO_, should be tagged `PROPN`.
-Even if they contain numbers (as in various product names), they are tagged `PROPN` and not [`SYM`](https://universaldependencies.org/languages/pt/pos/SYM):
+Even if they contain numbers (as in various product names), they are tagged `PROPN` and not [`SYM`](https://universaldependencies.org/pt/pos/SYM):
 _130XE_, _DC10_, _DC-10_.
-However, if the token consists entirely of digits (like _7_ in _Windows 7_), it is tagged [`NUM`](https://universaldependencies.org/languages/pt/pos/NUM).
+However, if the token consists entirely of digits (like _7_ in _Windows 7_), it is tagged [`NUM`](https://universaldependencies.org/pt/pos/NUM).
 
 ### Examples
 

@@ -310,7 +310,7 @@ will either render the sentence ungrammatical or lead to a different
 interpretation of _declarou._
 
 The result is that in _Ela entrou na sala triste,_ _triste_ will
-depend on _Ela_ and the relation will be [`acl`](https://universaldependencies.org/languages/pt/dep/acl) instead of `xcomp`.
+depend on _Ela_ and the relation will be [`acl`](https://universaldependencies.org/pt/dep/acl) instead of `xcomp`.
 **Dedicated `dep/` pages (3)**: [`cop`](/languages/pt/dep/cop), [`orphan`](/languages/pt/dep/orphan), [`xcomp`](/languages/pt/dep/xcomp)
 
 </details>

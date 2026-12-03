@@ -15,7 +15,7 @@ Quantos artistas , quer estrangeiros quer nacionais , a festa de toiros tem moti
 dislocated(motivado, artistas)
 ```
 
-However, it would not be used for a topic-marked noun that is also the subject of the sentence; this would be an [`nsubj`](https://universaldependencies.org/languages/pt/dep/nsubj).
+However, it would not be used for a topic-marked noun that is also the subject of the sentence; this would be an [`nsubj`](https://universaldependencies.org/pt/dep/nsubj).
 
 It is also used for postposed elements. The dislocated elements attach to the same governor as the dependent that they double for. Right dislocated elements are frequent in spoken languages.
 

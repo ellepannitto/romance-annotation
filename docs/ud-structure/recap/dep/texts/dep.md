@@ -51,7 +51,7 @@ In this example `dep` is used due the ambiguity of _sinalizado_  between adjecti
 
 *Shortdef: unspecified dependency* · [Open original page](/languages/lij/dep/dep)
 
-Euphonic _l’_ is a separate [`PART`](https://universaldependencies.org/languages/lij/pos/PART) token attached to the head of its clause with `dep`. It occurs before vowel-initial finite verb forms.
+Euphonic _l’_ is a separate [`PART`](https://universaldependencies.org/lij/pos/PART) token attached to the head of its clause with `dep`. It occurs before vowel-initial finite verb forms.
 
 ```conllu
 1	a	o	DET	_	_	2	det	_	Gloss=the

@@ -118,7 +118,7 @@ nummod(US$, 1.000)
 
 Note that indefinite quantifiers such as _poucos_, _muitos_ are
 tagged `u-pos/DET` rather than `u-pos/NUM`.  Therefore their
-relation to the quantified noun is not `nummod` but [`det`](https://universaldependencies.org/languages/pt/dep/det):
+relation to the quantified noun is not `nummod` but [`det`](https://universaldependencies.org/pt/dep/det):
 
 ```sdparse
 Há muitos servidores da Internet

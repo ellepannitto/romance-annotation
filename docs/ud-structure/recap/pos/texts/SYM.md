@@ -50,10 +50,10 @@ We recognize as symbols:
 
 The following are not symbols:
 
-* Proper nouns with numbers and special characters: _130XE_, _DC10_,  _DC-10_ are tagged [`PROPN`](https://universaldependencies.org/languages/it/pos/PROPN).
-* Acronyms for proper nouns:  _UN_, _NATO_ are tagged as [`PROPN`](https://universaldependencies.org/languages/it/pos/PROPN).
-* Abbreviated words: _Sig._ (signore), _kg_ (chilogrammo), _km_ (chilometro), _dott_ (dottore) are tagged [`NOUN`](https://universaldependencies.org/languages/it/pos/NOUN). 
-* Characters used as bullets in itemized lists _(*, •, ‣)_ are [`PUNCT`](https://universaldependencies.org/languages/it/pos/PUNCT).
+* Proper nouns with numbers and special characters: _130XE_, _DC10_,  _DC-10_ are tagged [`PROPN`](https://universaldependencies.org/it/pos/PROPN).
+* Acronyms for proper nouns:  _UN_, _NATO_ are tagged as [`PROPN`](https://universaldependencies.org/it/pos/PROPN).
+* Abbreviated words: _Sig._ (signore), _kg_ (chilogrammo), _km_ (chilometro), _dott_ (dottore) are tagged [`NOUN`](https://universaldependencies.org/it/pos/NOUN). 
+* Characters used as bullets in itemized lists _(*, •, ‣)_ are [`PUNCT`](https://universaldependencies.org/it/pos/PUNCT).
 
 **Corresponding language-specific part-of-speech tags**
 

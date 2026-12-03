@@ -71,7 +71,7 @@ distinguished by the [`Poss`](https://universaldependencies.org/u/feat/Poss.html
 Negative pronominal words are distinguished from negating [particles](u-pos/PART)
 and from words that inflect for polarity (verbs, adjectives etc.) Those words
 do not use `PronType=Neg`, they use `Polarity=Neg` instead. See the
-[`Polarity`](https://universaldependencies.org/languages/fr/feat/Polarity) feature for further details.
+[`Polarity`](https://universaldependencies.org/fr/feat/Polarity) feature for further details.
 
 #### Examples:
 

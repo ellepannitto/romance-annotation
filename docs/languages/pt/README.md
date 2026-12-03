@@ -28,18 +28,18 @@ This is an overview only. We are following the UD rules as close as
 possible. Moreover, we are using MWEPOS in the Misc field to specify
 the POS tag of multi-word expressions as a whole.
 
-* Portuguese uses all 17 universal POS categories, including particles ([`PART`](https://universaldependencies.org/languages/pt/pos/PART)).
+* Portuguese uses all 17 universal POS categories, including particles ([`PART`](https://universaldependencies.org/pt/pos/PART)).
 * The particle tag is used for prefixes _anti, pré, pós_ when they appear as separate tokens.
 * TODO: rules for the PRON vs. DET distinction.
-* Portuguese auxiliary verbs ([`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_)) are:
+* Portuguese auxiliary verbs ([`AUX`](https://universaldependencies.org/pt/pos/AUX_)) are:
   * _ser_ and _estar_ “to be”, used as copulas
   * _ser_ “to be” for the passive (_a frase foi publicada_ “the sentence was published”)
   * _estar_ “to be” for the progressive (_meus filhos estão estudando inglês_ “my children are studying English”)
 * There are four main (de)verbal forms, distinguished by the UPOS tag and the value of the [`VerbForm`](https://universaldependencies.org/u/feat/VerbForm.html) feature:
-  * Infinitive `Inf`, tagged [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_), e.g. _estudar_ “to study”.
-  * Finite verb `Fin`, tagged [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_), e.g. _estudo_ “I study”.
-  * Participle `Part`, tagged [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_), e.g. _estudado_ “studied”.
-  * Gerund `Ger` or present participle, tagged [`VERB`](https://universaldependencies.org/languages/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/languages/pt/pos/AUX_), e.g. _estudando_ “studying”.
+  * Infinitive `Inf`, tagged [`VERB`](https://universaldependencies.org/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/pt/pos/AUX_), e.g. _estudar_ “to study”.
+  * Finite verb `Fin`, tagged [`VERB`](https://universaldependencies.org/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/pt/pos/AUX_), e.g. _estudo_ “I study”.
+  * Participle `Part`, tagged [`VERB`](https://universaldependencies.org/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/pt/pos/AUX_), e.g. _estudado_ “studied”.
+  * Gerund `Ger` or present participle, tagged [`VERB`](https://universaldependencies.org/pt/pos/VERB) or [`AUX`](https://universaldependencies.org/pt/pos/AUX_), e.g. _estudando_ “studying”.
   
 ### Multiword expressions
 

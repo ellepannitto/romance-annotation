@@ -16,7 +16,7 @@ Appelation d'origine contrôlée  ( AOC )
 appos(Appelation, AOC)
 ```
 
-In **UD_French-Spoken**, two relations are used: `appos` and [`nmod:appos`](https://universaldependencies.org/languages/fr/dep/nmod-appos).
+In **UD_French-Spoken**, two relations are used: `appos` and [`nmod:appos`](https://universaldependencies.org/fr/dep/nmod-appos).
 
 ```sdparse
 la place Voltaire

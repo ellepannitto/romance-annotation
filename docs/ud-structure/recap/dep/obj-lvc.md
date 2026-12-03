@@ -32,7 +32,7 @@ Editable source on GitHub: [`docs/ud-structure/recap/dep/texts/obj-lvc.md`](http
 *Shortdef: object of a light verb* · [Open original page](/languages/fr/dep/obj-lvc)
 
 Only a few light verb constructions are annotated in **UD_French-GSD** and in **UD_French-Spoken**.
-In other cases, the relation [`obj`](https://universaldependencies.org/languages/fr/dep/obj) is used without extension.
+In other cases, the relation [`obj`](https://universaldependencies.org/fr/dep/obj) is used without extension.
 
 ```sdparse
 La bataille a lieu le 5 janvier \n The battle takes place on January 5
