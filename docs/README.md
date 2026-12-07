@@ -52,6 +52,30 @@ This site supports a systematic, empirical comparison of **Universal Dependencie
 
 ---
 
+## 7. Links
+@NoteBruno: I add this section here. Maybe it should be move elsewhere?
+
+### Grew tables
+New tables with the 51 selected treebanks.
+ - Feats usage: https://tables.grew.fr/?data=rud_feats/FEATS
+ - Deprel usage: https://tables.grew.fr/?data=rud_deps/DEPS
+
+Note that if you want to focus on one language, you can use the filtering on rows.
+For instance: 
+ - Feats in Italian treebanks: https://tables.grew.fr/?data=rud_feats/FEATS&rows=UD_Italian → it shows that PUD does not use `VerbForm`, `Poss` or `NumType` for instance.
+
+By default, the number of occurrences are shown, it is difficult to compare because of the difference in size in the treebanks. You can change it to display “Ratio / sents”.
+
+### Grew-match links by languages on UD 2.19
+ - [French (7 treebanks)](https://universal.grew.fr/?corpus_list=UD_French-GSD@2.19,UD_French-ParisStories@2.19,UD_French-ParTUT@2.19,UD_French-PUD@2.19,UD_French-Rhapsodie@2.19,UD_French-Sequoia@2.19,UD_French-FQB@2.19). Note: without **UD_French-ALTS** (sixteenth-century) and **UD_French-PoitevinDIVITAL** (Poitevin-Saintongeais).
+ - [Italian (10 treebanks)](https://universal.grew.fr/?corpus_list=bUD_Italian-ISDT@2.19,UD_Italian-KIParlaForest@2.19,UD_Italian-MarkIT@2.19,UD_Italian-ParlaMint@2.19,UD_Italian-ParTUT@2.19,UD_Italian-PoSTWITA@2.19,UD_Italian-PUD@2.19,UD_Italian-TWITTIRO@2.19,UD_Italian-Valico@2.19,UD_Italian-VIT@2.19). Note: without **UD_Italina_OLD**, without enhanced dependencies for **UD_Italian-ISDT**.
+ - [Portuguese (10 treebanks)](https://universal.grew.fr/?corpus_list=UD_Portuguese-Alienista@2.19,UD_Portuguese-Bosque@2.19,UD_Portuguese-CINTIL@2.19,UD_Portuguese-DANTEStocks@2.19,UD_Portuguese-GSD@2.19,UD_Portuguese-PetroGold@2.19,UD_Portuguese-PortJur@2.19,bUD_Portuguese-Porttinari@2.19,UD_Portuguese-PPrincipe@2.19,UD_Portuguese-PUD@2.19). Note: without enhanced dependencies for **UD_Portuguese-Porttinari**.
+ - [Romanian (6 treebanks)](https://universal.grew.fr/?corpus_list=UD_Romanian-ArT@2.19,UD_Romanian-MolDoRo@2.19,UD_Romanian-Nonstandard@2.19,UD_Romanian-RRT@2.19,UD_Romanian-SiMoNERo@2.19,UD_Romanian-TueCL@2.19.).
+ - [Spanish (4 treebanks)](https://universal.grew.fr/?corpus_list=bUD_Spanish-AnCora@2.19,UD_Spanish-COSER@2.19,UD_Spanish-GSD@2.19,UD_Spanish-PUD@2.19). Note: without enhanced dependencies for **UD_Spanish-AnCora**.
+
+
+
+---
 ## Quick Local Usage
 
 ```bash
