@@ -53,7 +53,7 @@ This site supports a systematic, empirical comparison of **Universal Dependencie
 ---
 
 ## 7. Links
-@NoteBruno: I add this section here. Maybe it should be move elsewhere?
+@NoteBruno: I add this section here. Maybe it should be moved elsewhere?
 
 ### Grew tables
 New tables with the 51 selected treebanks.
@@ -73,7 +73,10 @@ By default, the number of occurrences are shown, it is difficult to compare beca
  - [Romanian (6 treebanks)](https://universal.grew.fr/?corpus_list=UD_Romanian-ArT@2.19,UD_Romanian-MolDoRo@2.19,UD_Romanian-Nonstandard@2.19,UD_Romanian-RRT@2.19,UD_Romanian-SiMoNERo@2.19,UD_Romanian-TueCL@2.19.).
  - [Spanish (4 treebanks)](https://universal.grew.fr/?corpus_list=bUD_Spanish-AnCora@2.19,UD_Spanish-COSER@2.19,UD_Spanish-GSD@2.19,UD_Spanish-PUD@2.19). Note: without enhanced dependencies for **UD_Spanish-AnCora**.
 
-
+### Multilingual Grew-match links
+ - [Romance PUD (French, Galician, Italian, Portuguese and Spanish)](https://universal.grew.fr/?corpus_list=UD_French-PUD@2.19,UD_Galician-PUD@2.19,UD_Italian-PUD@2.19,UD_Portuguese-PUD@2.19,UD_Spanish-PUD@2.19)
+ - [All 14 languages](https://universal.grew.fr/?corpus_list=UD_French-PUD@2.19,UD_Galician-PUD@2.19,UD_Italian-PUD@2.19,UD_Portuguese-PUD@2.19,UD_Spanish-PUD@2.19,bUD_Catalan-AnCora@2.19,UD_Romanian-SiMoNERo@2.19,UD_Ligurian-GLT@2.19,UD_Occitan-TTB@2.19,UD_Sardinian-ContSar@2.19,UD_Sicilian-STB@2.19,UD_Middle_French-ALTM@2.19,UD_Old_French-ALTM@2.19,UD_Old_Occitan-CronOc@2.19): 5 PUD, completed by one treebank for each other language.
+   - ex: [Usage of `PronType` with upos `DET`](https://universal.grew.fr/?custom=6b166ea7e9a48)
 
 ---
 ## Quick Local Usage
