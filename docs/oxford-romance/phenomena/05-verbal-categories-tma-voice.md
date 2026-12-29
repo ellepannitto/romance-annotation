@@ -212,20 +212,20 @@ The verbal phenomena analyzed in these five chapters correspond directly to the 
 
 1. **Perfective, passive, progressive, and modal auxiliaries (`AUX` vs. `VERB`, `aux` vs. `aux:tense` vs. `aux:pass` vs. `xcomp`)**:
    - The pan-Romance coexistence of perfective auxiliaries (`HABERE`/`ESSE`/`TENERE`), passives (`ESSE`/`VENIRE`/`IRE`/`STARE`), progressives (`STARE` + gerund/infinitive), past periphrases (Cat. `anar` + inf.), and periphrastic futures (`aller`/`ir a` + inf.) generates major divergences across treebanks along the boundary between `AUX` + `aux`/`aux:tense`/`aux:pass` and `VERB` + `xcomp` (e.g., the treatment of modals and of `stare`/`estar`/`aller`/`ir`, as well as the distinction between dynamic passive `aux:pass` and resultative copula `cop` + `ADJ`).
-   - Empirical results: [04. Auxiliaries & modals](/grew-results/q04-aux-and-modals), [14. xcomp vs. advcl](/grew-results/q14-xcomp-vs-advcl), [18. Regional & hist. extensions](/grew-results/q18-regional-and-historical-extensions).
+   - Empirical results: [04. Auxiliaries & modals](/ud-structure/07-simple-clauses?id=q04-aux-and-modals), [14. xcomp vs. advcl](/ud-structure/08-complex-clauses?id=q14-xcomp-vs-advcl), [18. Regional & hist. extensions](/ud-structure/14-syntactic-relations?id=q18-regional-and-historical-extensions).
    - UD guidelines: [2.2 Simple clauses](/ud-structure/07-simple-clauses), [3.1 POS tags](/ud-structure/11-pos-tags), [3.4 Syntactic relations](/ud-structure/14-syntactic-relations).
 
 2. **Past participles, gerunds, supines, and agreement (`VerbForm`, `Gender`, `Number`, `VERB` vs. `ADJ`)**:
    - The structural ambiguity between verbal participles (in perfects and dynamic passives) and adjectival resultative participles (Chs. 49, 50, 58, 60) directly impacts the `VERB` vs. `ADJ` UPOS choice and consistent annotation of `Gender`/`Number` agreement features on `VerbForm=Part` (including default MSG non-agreement vs. agreement with `SU` or a DO clitic, as well as absolute participial constructions annotated as `advcl`).
-   - Empirical results: [10. Participles & gerunds](/grew-results/q10-participles-and-gerunds).
+   - Empirical results: [10. Participles & gerunds](/ud-structure/02-morphology?id=q10-participles-and-gerunds).
    - UD guidelines: [1.2 Morphology](/ud-structure/02-morphology), [3.2 Features](/ud-structure/12-features).
 
 3. **Multifunctionality of `SE` and expletive subjects (`obj`/`iobj` vs. `expl:pv`, `expl:pass`, `expl:impers`, `expl:subj`)**:
    - The *continuum* described by Cennamo (Ch. 60) and Bentley (Ch. 50) across argumental reflexives (`obj`/`iobj` with `Reflex=Yes`), inherent/anticausative reflexives (`expl:pv`), reflexive passives (`expl:pass`), and impersonals (`expl:impers`), alongside expletive subjects (French `il`, Gallo-Italic subject clitics `expl:subj`), is one of the areas of greatest fragmentation across Romance treebanks (unsubtyped `expl` vs. fine-grained subtypes, and uneven marking of `nsubj:pass` vs. `nsubj`/`obj` in `SE`-constructions).
-   - Empirical results: [07. Expletives & se](/grew-results/q07-expletives-se).
+   - Empirical results: [07. Expletives & se](/ud-structure/07-simple-clauses?id=q07-expletives-se).
    - UD guidelines: [2.2 Simple clauses](/ud-structure/07-simple-clauses), [3.4 Syntactic relations](/ud-structure/14-syntactic-relations).
 
 4. **Mood, subjunctive particles, and TMA features (`Mood`, `Tense`, `Aspect`, `PART` vs. `SCONJ`)**:
    - Analytic subjunctive exponence (Romanian `să`, Salentino `cu`, Calabrian `mu`) raises the issue of labeling as `PART` (`Mood=Sub`) vs. `SCONJ` (`mark`), in relation to `că`/`ca` and the loss of the infinitive; likewise, mapping Romance tenses/moods (e.g., `Tense=Imp` vs. `Aspect=Imp`, `Tense=Pqp`, `Mood=Cnd` vs. `Ind`, the Portuguese future subjunctive) requires shared conventions for morphological features.
-   - Empirical results: [18. Regional & hist. extensions](/grew-results/q18-regional-and-historical-extensions).
+   - Empirical results: [18. Regional & hist. extensions](/ud-structure/14-syntactic-relations?id=q18-regional-and-historical-extensions).
    - UD guidelines: [2.3 Complex clauses](/ud-structure/08-complex-clauses), [3.2 Features](/ud-structure/12-features).

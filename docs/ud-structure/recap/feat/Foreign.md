@@ -19,7 +19,7 @@
 >
 > **Historical Note:** This feature is new in UD version 2. It was used as a language-specific addition in several treebanks in version 1 but it was not considered boolean and three values were foreseen. Since the additional values were used extremely rarely, they are not part of the universal definition of this feature in UD v2.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q16-foreign-and-typos">16. Foreign expressions, typos &amp; spoken disfluencies</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/05-typos?id=q16-foreign-and-typos">16. Foreign expressions, typos &amp; spoken disfluencies</a> <em>(1.5 Typos &amp; errors)</em></li></ul></div>
 
 **Documented in 2/14 curated varieties**: [`es`](/languages/es/feat/Foreign), [`it`](/languages/it/feat/Foreign)
 

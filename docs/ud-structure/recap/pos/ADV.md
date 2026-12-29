@@ -28,7 +28,7 @@
 > (e.g. _once, twice_) behave syntactically as adverbs and are tagged
 > `ADV`.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q06-negation-polarity">06. Negation (Polarity=Neg, PronType=Neg, advmod:neg, French ne)</a></li><li><a href="#/grew-results/q12-comparatives-and-degree">12. Comparative constructions (advcl:cmp &amp; Degree=Cmp|Sup|Abs)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/07-simple-clauses?id=q06-negation-polarity">06. Negation (Polarity=Neg, PronType=Neg, advmod:neg, French ne)</a> <em>(2.2 Simple clauses)</em></li><li><a href="#/ud-structure/09-comparatives?id=q12-comparatives-and-degree">12. Comparative constructions (advcl:cmp &amp; Degree=Cmp|Sup|Abs)</a> <em>(2.4 Comparative constructions)</em></li></ul></div>
 
 **Documented in 6/14 curated varieties**: [`ca`](/languages/ca/pos/ADV), [`es`](/languages/es/pos/ADV), [`fr`](/languages/fr/pos/ADV), [`it`](/languages/it/pos/ADV), [`pt`](/languages/pt/pos/ADV), [`fro`](/languages/fro/pos/ADV)
 

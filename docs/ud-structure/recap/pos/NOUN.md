@@ -16,7 +16,7 @@
 > share properties and usage of nouns and verbs. Depending on language
 > and context, they may be classified as either `VERB` or `NOUN`.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q10-participles-and-gerunds">10. Participles &amp; gerunds (VERB vs. ADJ vs. NOUN)</a></li><li><a href="#/grew-results/q17-dom-and-nominal-case">17. Differential Object Marking (DOM) &amp; nominal Case</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/02-morphology?id=q10-participles-and-gerunds">10. Participles &amp; gerunds (VERB vs. ADJ vs. NOUN)</a> <em>(1.2 Morphology)</em></li><li><a href="#/ud-structure/06-nominals?id=q17-dom-and-nominal-case">17. Differential Object Marking (DOM) &amp; nominal Case</a> <em>(2.1 Nominals)</em></li></ul></div>
 
 **Documented in 6/14 curated varieties**: [`ca`](/languages/ca/pos/NOUN), [`es`](/languages/es/pos/NOUN), [`fr`](/languages/fr/pos/NOUN), [`it`](/languages/it/pos/NOUN), [`pt`](/languages/pt/pos/NOUN), [`fro`](/languages/fro/pos/NOUN)
 

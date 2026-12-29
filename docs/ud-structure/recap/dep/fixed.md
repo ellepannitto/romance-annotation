@@ -9,7 +9,7 @@
 > The `fixed` relation is used for certain fixed grammaticized expressions. Such expressions tend to behave like function words. For example, _<b>in spite of</b>_ is a fixed expression functioning as a preposition in English; _<b>bien que</b>_ ('although', lit. 'well that') functions as a subordinating conjunction in French; and _<b>vare sig</b>_ ('either', lit. 'be itself') functions as a (pre)conjunction in Swedish.
 > The scope of `fixed` MWEs corresponds roughly to the *fixed expressions* category of [Sag et al.](https://dr.ntu.edu.sg/bitstream/10356/79581/1/2002-cicling-mwe.pdf) and should not be used for multiword expressions that are morphosyntactically flexible.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q15-mwe-and-divergent-relations">15. MWEs &amp; inconsistently used relations (fixed, flat, compound, appos, list, dislocated)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/14-syntactic-relations?id=q15-mwe-and-divergent-relations">15. MWEs &amp; inconsistently used relations (fixed, flat, compound, appos, list, dislocated)</a> <em>(3.4 Syntactic relations)</em></li></ul></div>
 
 **Documented in 4/14 curated varieties**: [`fr`](/languages/fr/dep/fixed), [`it`](/languages/it/dep/fixed), [`pt`](/languages/pt/dep/fixed), [`lij`](/languages/lij/dep/fixed)
 

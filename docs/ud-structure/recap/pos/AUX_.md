@@ -13,7 +13,7 @@
 > have nonverbal TAMVE markers and these should also be tagged `AUX`. The class `AUX`
 > also include copulas (in the narrow sense of pure linking words for nonverbal predication).
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q04-aux-and-modals">04. Auxiliaries (aux, aux:pass, aux:tense, aux:caus) &amp; stale auxpass</a></li><li><a href="#/grew-results/q05-copula-constructions">05. Copula constructions (cop lemma inventory)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/07-simple-clauses?id=q04-aux-and-modals">04. Auxiliaries (aux, aux:pass, aux:tense, aux:caus) &amp; stale auxpass</a> <em>(2.2 Simple clauses)</em></li><li><a href="#/ud-structure/07-simple-clauses?id=q05-copula-constructions">05. Copula constructions (cop lemma inventory)</a> <em>(2.2 Simple clauses)</em></li></ul></div>
 
 **Documented in 5/14 curated varieties**: [`es`](/languages/es/pos/AUX_), [`fr`](/languages/fr/pos/AUX_), [`it`](/languages/it/pos/AUX_), [`pt`](/languages/pt/pos/AUX_), [`fro`](/languages/fro/pos/AUX_)
 

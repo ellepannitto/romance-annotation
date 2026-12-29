@@ -16,7 +16,7 @@
 > their original tags. For example, in _Cat on a Hot Tin Roof_, _Cat_ is
 > `NOUN`, _on_ is `ADP`, _a_ is `DET`, etc.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q15-mwe-and-divergent-relations">15. MWEs &amp; inconsistently used relations (fixed, flat, compound, appos, list, dislocated)</a></li><li><a href="#/grew-results/q17-dom-and-nominal-case">17. Differential Object Marking (DOM) &amp; nominal Case</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/14-syntactic-relations?id=q15-mwe-and-divergent-relations">15. MWEs &amp; inconsistently used relations (fixed, flat, compound, appos, list, dislocated)</a> <em>(3.4 Syntactic relations)</em></li><li><a href="#/ud-structure/06-nominals?id=q17-dom-and-nominal-case">17. Differential Object Marking (DOM) &amp; nominal Case</a> <em>(2.1 Nominals)</em></li></ul></div>
 
 **Documented in 5/14 curated varieties**: [`es`](/languages/es/pos/PROPN), [`fr`](/languages/fr/pos/PROPN), [`it`](/languages/it/pos/PROPN), [`pt`](/languages/pt/pos/PROPN), [`fro`](/languages/fro/pos/PROPN)
 

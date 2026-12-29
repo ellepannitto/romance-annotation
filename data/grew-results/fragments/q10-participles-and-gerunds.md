@@ -1,12 +1,13 @@
-# 10. Participles & gerunds (`VERB` vs. `ADJ` vs. nominalized `NOUN`)
+<details id="q10-participles-and-gerunds" class="ud-texts-box grew-query-box">
+<summary><strong>10. Participles &amp; gerunds (<code>VERB</code> vs. <code>ADJ</code> vs. nominalized <code>NOUN</code>)</strong> — 4 patterns · 135,904 matches in 13/14 languages</summary>
 
-[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: 1.2 Morphology](/ud-structure/02-morphology) · [Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q10-participles-and-gerunds.grew)
+[Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q10-participles-and-gerunds.grew) · [Editable 51-treebank CSV on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q10-participles-and-gerunds.csv)
 
 Examines how participles (`VerbForm=Part`) and gerunds (`VerbForm=Ger`) are distributed across `VERB`, `ADJ`, and `NOUN` (including nominalized participles and `frm`'s always-`VERB` rule).
 
-## 1. Grew Queries
+### Grew Queries
 
-### 1. Participle as `VERB`
+#### 1. Participle as `VERB`
 
 ```text
 pattern { X [VerbForm=Part, upos=VERB] }
@@ -14,7 +15,7 @@ pattern { X [VerbForm=Part, upos=VERB] }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20%5BVerbForm%3DPart%2C%20upos%3DVERB%5D%20%7D&clust1_key=X.Tense" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 2. Participle as `ADJ`
+#### 2. Participle as `ADJ`
 
 ```text
 pattern { X [VerbForm=Part, upos=ADJ] }
@@ -22,7 +23,7 @@ pattern { X [VerbForm=Part, upos=ADJ] }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20%5BVerbForm%3DPart%2C%20upos%3DADJ%5D%20%7D&clust1_key=X.Tense" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 3. Participle as `NOUN`
+#### 3. Participle as `NOUN`
 
 ```text
 pattern { X [VerbForm=Part, upos=NOUN] }
@@ -30,7 +31,7 @@ pattern { X [VerbForm=Part, upos=NOUN] }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20%5BVerbForm%3DPart%2C%20upos%3DNOUN%5D%20%7D&clust1_key=X.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 4. Gerund (`VerbForm=Ger`)
+#### 4. Gerund (`VerbForm=Ger`)
 
 ```text
 pattern { X [VerbForm=Ger] }
@@ -38,7 +39,7 @@ pattern { X [VerbForm=Ger] }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20%5BVerbForm%3DGer%5D%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-## 2. Summary by Language (14 Curated Varieties, UD v2.19)
+### Summary by Language (14 Curated Varieties, UD v2.19)
 
 | Language | TBs | Words | Participle as `VERB` | Participle as `ADJ` | Participle as `NOUN` | Gerund (`VerbForm=Ger`) | Top `X.Tense` (Participle as `VERB`) |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -58,7 +59,7 @@ pattern { X [VerbForm=Ger] }
 | [**Old Occitan**](/languages/pro/) (`pro`) | 2 | 110,225 | **3,506** | **516** | 0 | 0 | `Past` (3,091), `Pres` (395), `Fut` (19), `_` (1) |
 | **Total (51 treebanks)** | **51** | **6,696,323** | **135,904** | **16,918** | **399** | **20,244** | — |
 
-## 3. Results Across All 51 Treebanks
+### Results Across All 51 Treebanks
 
 Editable CSV on GitHub: [`data/grew-results/q10-participles-and-gerunds.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q10-participles-and-gerunds.csv) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.
 
@@ -587,9 +588,9 @@ Editable CSV on GitHub: [`data/grew-results/q10-participles-and-gerunds.csv`](ht
 </tr>
 </tbody></table></div>
 
-## 4. Sample Matched Sentences (Primary Pattern)
+### Sample Matched Sentences (Primary Pattern)
 
-<details class="ud-texts-box">
+<details>
 <summary>Show sample matches across languages (13 examples)</summary>
 
 - **`ca-AnCora`** (`3LB-CAT-06010100-17-s1`): Fundació Privada Fira de Manresa ha **fet** un balanç de l' activitat de el Palau Firal durant els primers cinc mesos de l' any .
@@ -605,5 +606,7 @@ Editable CSV on GitHub: [`data/grew-results/q10-participles-and-gerunds.csv`](ht
 - **`fro-ALTM`** (`1314_Atir_1_1_1_1_1`): … dedens l' an et le jor que il l' a **achatée** comme son meuble , sans ce que l' en le puist rapeler par don desavenant …
 - **`frm-ALTM`** (`1425_Style_1_1_1_1_1`): … cesse , ne les vacacions de messions et l' Eschiquier **séant** .
 - **`pro-CronOc`** (`13th_Lagrasse_1230`): Per estiers cresatz que Karles ha **donada** Narbona ad .I. N' Aymeric que es de los pus nobles baros de Franssa e de los pus pros segon que ey ausit comtar .
+
+</details>
 
 </details>

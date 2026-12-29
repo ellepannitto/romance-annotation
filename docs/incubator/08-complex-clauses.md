@@ -8,7 +8,7 @@
 
 - **UD General baseline:** UD classifies subordinate clauses into clausal subjects (`csubj`), clausal complements (`ccomp` vs. obligatory-control `xcomp`), adverbial clauses (`advcl`), and adnominal clauses (`acl`, with `acl:relcl` for relative clauses), plus asymmetric left-headed coordination (`conj` + `cc`) and `parataxis`.
 - **Cross-Romance documentation comparison:** [2.3. Complex clauses](/ud-structure/08-complex-clauses)
-- **Empirical Grew query results (51 treebanks):** [11. Relative clauses (acl:relcl & *:relcl extensions)](/grew-results/q11-relative-clauses), [14. Subordination: xcomp vs. advcl, advcl:pred, and acl:inf](/grew-results/q14-xcomp-vs-advcl)
+- **Empirical Grew query results (51 treebanks):** [11. Relative clauses (acl:relcl & *:relcl extensions)](/ud-structure/08-complex-clauses?id=q11-relative-clauses), [14. Subordination: xcomp vs. advcl, advcl:pred, and acl:inf](/ud-structure/08-complex-clauses?id=q14-xcomp-vs-advcl)
 - **Typological background (*Oxford Guide*):** [07. Complex predicates, complementation & relatives](/oxford-romance/phenomena/07-complex-predicates-complementation-relatives)
 
 ## 2. Open Harmonization Issues & Draft Proposals

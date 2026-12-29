@@ -8,7 +8,7 @@
 
 - **UD General baseline:** UD has a dedicated guideline (`u/overview/comparatives.html`) analyzing comparative standards as `advcl` (or `obl`) dependents of the comparative adjective/adverb, with comparative markers (*than* / *que* / *che* / *di* / *decât*) attached via `mark` or `case`, and morphological degree marked via `Degree=Cmp|Sup|Abs`.
 - **Cross-Romance documentation comparison:** [2.4. Comparative constructions](/ud-structure/09-comparatives)
-- **Empirical Grew query results (51 treebanks):** [12. Comparative constructions (advcl:cmp & Degree=Cmp|Sup|Abs)](/grew-results/q12-comparatives-and-degree)
+- **Empirical Grew query results (51 treebanks):** [12. Comparative constructions (advcl:cmp & Degree=Cmp|Sup|Abs)](/ud-structure/09-comparatives?id=q12-comparatives-and-degree)
 
 ## 2. Open Harmonization Issues & Draft Proposals
 

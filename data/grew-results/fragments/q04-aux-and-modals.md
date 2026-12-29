@@ -1,12 +1,13 @@
-# 04. Auxiliaries (`aux`, `aux:pass`, `aux:tense`, `aux:caus`) & stale `auxpass`
+<details id="q04-aux-and-modals" class="ud-texts-box grew-query-box">
+<summary><strong>04. Auxiliaries (<code>aux</code>, <code>aux:pass</code>, <code>aux:tense</code>, <code>aux:caus</code>) &amp; stale <code>auxpass</code></strong> — 5 patterns · 91,857 matches in 14/14 languages</summary>
 
-[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: 2.2 Simple clauses](/ud-structure/07-simple-clauses) · [Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q04-aux-and-modals.grew)
+[Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q04-aux-and-modals.grew) · [Editable 51-treebank CSV on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q04-aux-and-modals.csv)
 
 Compares auxiliary dependency relations and lemma inventories across all 51 treebanks: bare `aux` vs. French `aux:tense` & `aux:caus`, passive `aux:pass` vs. stale UD v1 `auxpass`, and modal verbs tagged as `AUX`.
 
-## 1. Grew Queries
+### Grew Queries
 
-### 1. Bare `aux`
+#### 1. Bare `aux`
 
 ```text
 pattern { V -[aux]-> A; A [upos=AUX] }
@@ -14,7 +15,7 @@ pattern { V -[aux]-> A; A [upos=AUX] }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Baux%5D-%3E%20A%3B%20A%20%5Bupos%3DAUX%5D%20%7D&clust1_key=A.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 2. `aux:tense`
+#### 2. `aux:tense`
 
 ```text
 pattern { V -[aux:tense]-> A }
@@ -22,7 +23,7 @@ pattern { V -[aux:tense]-> A }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Baux%3Atense%5D-%3E%20A%20%7D&clust1_key=A.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 3. `aux:pass`
+#### 3. `aux:pass`
 
 ```text
 pattern { V -[aux:pass]-> A }
@@ -30,7 +31,7 @@ pattern { V -[aux:pass]-> A }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Baux%3Apass%5D-%3E%20A%20%7D&clust1_key=A.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 4. Stale `auxpass`
+#### 4. Stale `auxpass`
 
 ```text
 pattern { V -[auxpass]-> A }
@@ -38,7 +39,7 @@ pattern { V -[auxpass]-> A }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bauxpass%5D-%3E%20A%20%7D&clust1_key=A.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 5. `aux:caus`
+#### 5. `aux:caus`
 
 ```text
 pattern { V -[aux:caus]-> A }
@@ -46,7 +47,7 @@ pattern { V -[aux:caus]-> A }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Baux%3Acaus%5D-%3E%20A%20%7D&clust1_key=A.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-## 2. Summary by Language (14 Curated Varieties, UD v2.19)
+### Summary by Language (14 Curated Varieties, UD v2.19)
 
 | Language | TBs | Words | Bare `aux` | `aux:tense` | `aux:pass` | Stale `auxpass` | `aux:caus` | Top `A.lemma` (Bare `aux`) |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -66,7 +67,7 @@ pattern { V -[aux:caus]-> A }
 | [**Old Occitan**](/languages/pro/) (`pro`) | 2 | 110,225 | **888** | 0 | **1,409** | 0 | 0 | `aver` (240), `eser` (86), `aura` (77), `a` (39), `es` (34) |
 | **Total (51 treebanks)** | **51** | **6,696,323** | **91,857** | **7,361** | **32,970** | **0** | **352** | — |
 
-## 3. Results Across All 51 Treebanks
+### Results Across All 51 Treebanks
 
 Editable CSV on GitHub: [`data/grew-results/q04-aux-and-modals.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q04-aux-and-modals.csv) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.
 
@@ -647,9 +648,9 @@ Editable CSV on GitHub: [`data/grew-results/q04-aux-and-modals.csv`](https://git
 </tr>
 </tbody></table></div>
 
-## 4. Sample Matched Sentences (Primary Pattern)
+### Sample Matched Sentences (Primary Pattern)
 
-<details class="ud-texts-box">
+<details>
 <summary>Show sample matches across languages (14 examples)</summary>
 
 - **`ca-AnCora`** (`3LB-CAT-06010100-17-s1`): Fundació Privada Fira de Manresa **ha** **fet** un balanç de l' activitat de el Palau Firal durant els primers cinc mesos de l' any .
@@ -666,5 +667,7 @@ Editable CSV on GitHub: [`data/grew-results/q04-aux-and-modals.csv`](https://git
 - **`fro-ALTM`** (`1314_Atir_1_1_1_1_1`): Premierement , l' en **doit** **savoir** que un homme qui achate terre la puet donner a qui que il veut …
 - **`frm-ALTM`** (`1425_Style_1_2_1_1_6`): sur quoy est à noter que en France en accion personnel et civil , les nobles **doivent** estre **adjournés** hors VIIIe .
 - **`pro-CronOc`** (`13th_Lagrasse_1230`): Per estiers cresatz que Karles **ha** **donada** Narbona ad .I. N' Aymeric que es de los pus nobles baros de Franssa e de los pus pros segon que ey ausit comtar .
+
+</details>
 
 </details>

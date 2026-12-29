@@ -8,7 +8,7 @@
 
 - **UD General baseline:** UD's morphological layer consists of three universal components: **lemmas** (canonical citation forms), **UPOS** (17 universal POS tags), and **morphological features** (`FEATS`, key=value pairs), plus optional language-specific `XPOS`.
 - **Cross-Romance documentation comparison:** [1.2. Morphology](/ud-structure/02-morphology)
-- **Empirical Grew query results (51 treebanks):** [10. Participles & gerunds (VERB vs. ADJ vs. NOUN)](/grew-results/q10-participles-and-gerunds), [03. Clitic pronoun feature encoding (Clitic / Strength / PrepCase)](/grew-results/q03-clitic-features), [09. Layered features ([psor], [lex], [cxtx])](/grew-results/q09-layered-features)
+- **Empirical Grew query results (51 treebanks):** [10. Participles & gerunds (VERB vs. ADJ vs. NOUN)](/ud-structure/02-morphology?id=q10-participles-and-gerunds), [03. Clitic pronoun feature encoding (Clitic / Strength / PrepCase)](/ud-structure/12-features?id=q03-clitic-features), [09. Layered features ([psor], [lex], [cxtx])](/ud-structure/13-layered-features?id=q09-layered-features)
 - **Typological background (*Oxford Guide*):** [01. Morphology, compounding & lexicon](/oxford-romance/phenomena/01-morphology-and-lexicon)
 
 ## 2. Open Harmonization Issues & Draft Proposals

@@ -1,12 +1,13 @@
-# 14. Subordination: `xcomp` vs. `advcl`, `advcl:pred`, and `acl:inf`
+<details id="q14-xcomp-vs-advcl" class="ud-texts-box grew-query-box">
+<summary><strong>14. Subordination: <code>xcomp</code> vs. <code>advcl</code>, <code>advcl:pred</code>, and <code>acl:inf</code></strong> — 4 patterns · 61,884 matches in 14/14 languages</summary>
 
-[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: 2.3 Complex clauses](/ud-structure/08-complex-clauses) · [Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q14-xcomp-vs-advcl.grew)
+[Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q14-xcomp-vs-advcl.grew) · [Editable 51-treebank CSV on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q14-xcomp-vs-advcl.csv)
 
 Compares `xcomp` vs. `advcl` frequencies and dependent UPOS distributions (plus `advcl:pred` and `acl:inf`) to spot cross-treebank divergence in control infinitives and secondary predicates.
 
-## 1. Grew Queries
+### Grew Queries
 
-### 1. `xcomp`
+#### 1. `xcomp`
 
 ```text
 pattern { V -[xcomp]-> X }
@@ -14,7 +15,7 @@ pattern { V -[xcomp]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bxcomp%5D-%3E%20X%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 2. `advcl`
+#### 2. `advcl`
 
 ```text
 pattern { V -[advcl]-> X }
@@ -22,7 +23,7 @@ pattern { V -[advcl]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Badvcl%5D-%3E%20X%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 3. `advcl:pred`
+#### 3. `advcl:pred`
 
 ```text
 pattern { V -[advcl:pred]-> X }
@@ -30,7 +31,7 @@ pattern { V -[advcl:pred]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Badvcl%3Apred%5D-%3E%20X%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 4. `acl:inf`
+#### 4. `acl:inf`
 
 ```text
 pattern { N -[acl:inf]-> V }
@@ -38,7 +39,7 @@ pattern { N -[acl:inf]-> V }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20N%20-%5Bacl%3Ainf%5D-%3E%20V%20%7D&clust1_key=V.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-## 2. Summary by Language (14 Curated Varieties, UD v2.19)
+### Summary by Language (14 Curated Varieties, UD v2.19)
 
 | Language | TBs | Words | `xcomp` | `advcl` | `advcl:pred` | `acl:inf` | Top `X.upos` (`xcomp`) |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -58,7 +59,7 @@ pattern { N -[acl:inf]-> V }
 | [**Old Occitan**](/languages/pro/) (`pro`) | 2 | 110,225 | **2,132** | **2,953** | 0 | 0 | `VERB` (1,894), `ADJ` (163), `NOUN` (45), `PROPN` (25), `PRON` (4) |
 | **Total (51 treebanks)** | **51** | **6,696,323** | **61,884** | **96,458** | **376** | **52** | — |
 
-## 3. Results Across All 51 Treebanks
+### Results Across All 51 Treebanks
 
 Editable CSV on GitHub: [`data/grew-results/q14-xcomp-vs-advcl.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q14-xcomp-vs-advcl.csv) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.
 
@@ -587,9 +588,9 @@ Editable CSV on GitHub: [`data/grew-results/q14-xcomp-vs-advcl.csv`](https://git
 </tr>
 </tbody></table></div>
 
-## 4. Sample Matched Sentences (Primary Pattern)
+### Sample Matched Sentences (Primary Pattern)
 
-<details class="ud-texts-box">
+<details>
 <summary>Show sample matches across languages (14 examples)</summary>
 
 - **`ca-AnCora`** (`3LB-CAT-06010100-4-s5`): Aquest mateix vaixell **tornarà** a **atracar** a el port de Tarragona els propers dies 11 i 18 de juny .
@@ -606,5 +607,7 @@ Editable CSV on GitHub: [`data/grew-results/q14-xcomp-vs-advcl.csv`](https://git
 - **`fro-ALTM`** (`1314_Atir_1_1_3_1_1`): Item , l' en doit savoir , puis que fame est mariée , que l' en n' est pas **tenu** a **respondre** li de partie .
 - **`frm-ALTM`** (`1425_Style_1_1_1_1_1`): Il **est** à **noter** que l' en ne plaide en aucunes festes de Nostre Dame à IX …
 - **`pro-CronOc`** (`13th_Lagrasse_1230`): Per estiers cresatz que Karles ha donada Narbona ad .I. N' Aymeric que es de los pus nobles baros de Franssa e de los pus pros segon que ey **ausit** **comtar** .
+
+</details>
 
 </details>

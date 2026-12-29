@@ -26,7 +26,7 @@
 > _ni,_ の / _no_) are parallel to adpositions in other languages and
 > should thus be tagged `ADP`.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q01-part-tag">01. PART tag usage &amp; lemma inventory</a></li><li><a href="#/grew-results/q06-negation-polarity">06. Negation (Polarity=Neg, PronType=Neg, advmod:neg, French ne)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/11-pos-tags?id=q01-part-tag">01. PART tag usage &amp; lemma inventory</a> <em>(3.1 POS tags)</em></li><li><a href="#/ud-structure/07-simple-clauses?id=q06-negation-polarity">06. Negation (Polarity=Neg, PronType=Neg, advmod:neg, French ne)</a> <em>(2.2 Simple clauses)</em></li></ul></div>
 
 **Documented in 4/14 curated varieties**: [`fr`](/languages/fr/pos/PART), [`it`](/languages/it/pos/PART), [`pt`](/languages/pt/pos/PART), [`lij`](/languages/lij/pos/PART)
 

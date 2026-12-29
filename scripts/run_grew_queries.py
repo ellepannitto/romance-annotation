@@ -8,15 +8,14 @@ dependency edges, linear precedence `<`, optional `without { ... }`, and key
 clustering) in a single pass over all 296k+ sentences (~6.7M words).
 
 Outputs:
-  - research/grew-suite/<slug>.grew             (pure Grew files runnable with grew/grewpy or universal.grew.fr)
-  - docs/grew-results/README.md                 (overview index of all 18 query result pages)
-  - docs/grew-results/<slug>.md                 (dedicated page per query with Grew patterns, universal.grew.fr links,
-                                                 language summary table, 51-treebank results table, and real examples)
-  - docs/grew-results/csv/<slug>.csv            (per-treebank results CSV with preserved editable `notes` column!)
+  - data/grew-suite/<slug>.grew                 (pure Grew files runnable with grew/grewpy or universal.grew.fr)
+  - data/grew-results/<slug>.csv                (per-treebank results CSV with preserved editable `notes` column!)
+  - data/grew-results/fragments/<slug>.md       (embeddable collapsible Markdown fragment per query, embedded into
+                                                 the relevant docs/ud-structure/ page by build_ud_structure.py)
 
 SAFETY:
   - NEVER touches docs/README.md or docs/_sidebar.md.
-  - Preserves existing `notes` entries in docs/grew-results/csv/*.csv on re-runs.
+  - Preserves existing `notes` entries in data/grew-results/*.csv on re-runs.
 """
 
 import csv
@@ -33,8 +32,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TSV_PATH = os.path.join(ROOT, "treebank-list.tsv")
 TB_DIR = os.path.join(ROOT, "treebanks")
 GREW_SUITE_DIR = os.path.join(ROOT, "data", "grew-suite")
-OUT_DOCS_DIR = os.path.join(ROOT, "docs", "grew-results")
 OUT_CSV_DIR = os.path.join(ROOT, "data", "grew-results")
+OUT_FRAGMENTS_DIR = os.path.join(OUT_CSV_DIR, "fragments")
 GITHUB_BLOB = "https://github.com/ellepannitto/romance-annotation/blob/main"
 GITHUB_TREE = "https://github.com/ellepannitto/romance-annotation/tree/main"
 
@@ -738,57 +737,19 @@ def save_suite_csv(suite, tsv_entries, tb_results):
     return csv_path, existing_notes
 
 
-def render_suite_page(suite, tsv_entries, tb_results, existing_notes):
+def render_suite_fragment(suite, tsv_entries, tb_results, existing_notes):
     pat_list = suite["patterns"]
     pat_ids = [p[0] for p in pat_list]
     primary_pid = pat_ids[0]
     primary_ckey = pat_list[0][3]
 
-    lines = [
-        f"# {suite['num']}. {suite['title']}",
-        "",
-        f"[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: {suite['ud_label']}]({suite['ud_link']}) · [Raw `.grew` file on GitHub ↗]({GITHUB_BLOB}/data/grew-suite/{suite['slug']}.grew)",
-        "",
-        suite["description"],
-        "",
-        "## 1. Grew Queries",
-        "",
-    ]
-
-    for idx, (pid, label, gstr, ckey) in enumerate(pat_list, 1):
-        grew_url = "https://universal.grew.fr/?request=" + urllib.parse.quote(gstr)
-        if ckey:
-            grew_url += "&clust1_key=" + urllib.parse.quote(f"{ckey[0]}.{ckey[1]}")
-        lines += [
-            f"### {idx}. {label}",
-            "",
-            "```text",
-            gstr,
-            "```",
-            "",
-            f'<a class="grew-btn" href="{grew_url}" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>',
-            "",
-        ]
-
-    # Section 2: Aggregated by Language (14 rows — instant cross-Romance comparison!)
     by_lang = defaultdict(list)
     for entry in tsv_entries:
         by_lang[entry[0]].append(entry)
 
-    ckey_label = f"Top `{primary_ckey[0]}.{primary_ckey[1]}` ({pat_list[0][1]})" if primary_ckey else "Top values"
-    pat_hdrs = [p[1] for p in pat_list]
-    align_pats = ["---:" for _ in pat_list]
-
-    lines += [
-        "## 2. Summary by Language (14 Curated Varieties, UD v2.19)",
-        "",
-        "| Language | TBs | Words | " + " | ".join(pat_hdrs) + f" | {ckey_label} |",
-        "|---|---:|---:|" + "|".join(align_pats) + "|---|",
-    ]
-
     grand_words = 0
     grand_pats = Counter()
-
+    lang_rows = []
     for code in LANG_ORDER:
         entries = by_lang.get(code, [])
         if not entries:
@@ -805,11 +766,61 @@ def render_suite_page(suite, tsv_entries, tb_results, existing_notes):
         for e in entries:
             merged_clust.update(tb_results[e[2]]["clusters"][primary_pid])
         top_str = ", ".join(f"`{k}` ({v:,})" for k, v in merged_clust.most_common(5)) or "—"
-        lines.append(
+        lang_rows.append(
             f"| [**{lname}**](/languages/{code}/) (`{code}`) | {len(entries)} | {l_words:,} | "
             + " | ".join(l_counts)
             + f" | {top_str} |"
         )
+
+    langs_hit = len({
+        code for code, _, repo, _ in tsv_entries if tb_results[repo]["counts"][primary_pid] > 0
+    })
+
+    esc = html_lib.escape
+    title_html = re.sub(r"`([^`]+)`", r"<code>\1</code>", esc(suite["title"]))
+    n_pats = len(pat_list)
+    pat_word = "pattern" if n_pats == 1 else "patterns"
+    rel_csv = f"data/grew-results/{suite['slug']}.csv"
+
+    lines = [
+        f'<details id="{esc(suite["slug"])}" class="ud-texts-box grew-query-box">',
+        f'<summary><strong>{esc(suite["num"])}. {title_html}</strong> — {n_pats} {pat_word} · {grand_pats[primary_pid]:,} matches in {langs_hit}/14 languages</summary>',
+        "",
+        f"[Raw `.grew` file on GitHub ↗]({GITHUB_BLOB}/data/grew-suite/{suite['slug']}.grew) · "
+        f"[Editable 51-treebank CSV on GitHub ↗]({GITHUB_BLOB}/{rel_csv})",
+        "",
+        suite["description"],
+        "",
+        "### Grew Queries",
+        "",
+    ]
+
+    for idx, (pid, label, gstr, ckey) in enumerate(pat_list, 1):
+        grew_url = "https://universal.grew.fr/?request=" + urllib.parse.quote(gstr)
+        if ckey:
+            grew_url += "&clust1_key=" + urllib.parse.quote(f"{ckey[0]}.{ckey[1]}")
+        lines += [
+            f"#### {idx}. {label}",
+            "",
+            "```text",
+            gstr,
+            "```",
+            "",
+            f'<a class="grew-btn" href="{grew_url}" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>',
+            "",
+        ]
+
+    # Aggregated by Language (14 rows — instant cross-Romance comparison!)
+    ckey_label = f"Top `{primary_ckey[0]}.{primary_ckey[1]}` ({pat_list[0][1]})" if primary_ckey else "Top values"
+    pat_hdrs = [p[1] for p in pat_list]
+    align_pats = ["---:" for _ in pat_list]
+
+    lines += [
+        "### Summary by Language (14 Curated Varieties, UD v2.19)",
+        "",
+        "| Language | TBs | Words | " + " | ".join(pat_hdrs) + f" | {ckey_label} |",
+        "|---|---:|---:|" + "|".join(align_pats) + "|---|",
+    ] + lang_rows
 
     lines.append(
         f"| **Total (51 treebanks)** | **51** | **{grand_words:,}** | "
@@ -817,12 +828,10 @@ def render_suite_page(suite, tsv_entries, tb_results, existing_notes):
         + " | — |"
     )
 
-    # Section 3: Complete 51-Treebank Results Table (color-coded by language + CSV link)
-    rel_csv = f"data/grew-results/{suite['slug']}.csv"
-    esc = html_lib.escape
+    # Complete 51-Treebank Results Table (color-coded by language + CSV link)
     lines += [
         "",
-        "## 3. Results Across All 51 Treebanks",
+        "### Results Across All 51 Treebanks",
         "",
         f"Editable CSV on GitHub: [`{rel_csv}`]({GITHUB_BLOB}/{rel_csv}) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.",
         "",
@@ -859,7 +868,7 @@ def render_suite_page(suite, tsv_entries, tb_results, existing_notes):
 
     lines += ["</tbody></table></div>", ""]
 
-    # Section 4: Sample Attested Sentences (collapsible, up to 1 per language with matches)
+    # Sample Attested Sentences (collapsible, up to 1 per language with matches)
     sample_blocks = []
     for code in LANG_ORDER:
         for _, tb_short, repo, _ in by_lang.get(code, []):
@@ -871,21 +880,23 @@ def render_suite_page(suite, tsv_entries, tb_results, existing_notes):
 
     if sample_blocks:
         lines += [
-            "## 4. Sample Matched Sentences (Primary Pattern)",
+            "### Sample Matched Sentences (Primary Pattern)",
             "",
-            '<details class="ud-texts-box">',
+            "<details>",
             f"<summary>Show sample matches across languages ({len(sample_blocks)} examples)</summary>",
             "",
         ] + sample_blocks + ["", "</details>", ""]
 
-    out_path = os.path.join(OUT_DOCS_DIR, f"{suite['slug']}.md")
+    lines += ["</details>", ""]
+
+    out_path = os.path.join(OUT_FRAGMENTS_DIR, f"{suite['slug']}.md")
     open(out_path, "w", encoding="utf8").write("\n".join(lines))
     return grand_pats
 
 
 def main():
-    os.makedirs(OUT_DOCS_DIR, exist_ok=True)
     os.makedirs(OUT_CSV_DIR, exist_ok=True)
+    os.makedirs(OUT_FRAGMENTS_DIR, exist_ok=True)
 
     tsv_entries = load_tsv_treebanks()
     write_grew_suite_files()
@@ -927,52 +938,16 @@ def main():
         if idx % 10 == 0 or idx == len(tsv_entries):
             print(f"  processed {idx}/{len(tsv_entries)} treebanks ({repo})...", flush=True)
 
-    # Render all 18 dedicated result pages + CSVs + overview README
-    index_rows = [
-        "| # | Phenomenon / Grew Query Set | UD Section | Patterns | Primary Pattern Total (51 TBs) | Languages with Matches |",
-        "|---|---|---|---:|---:|---:|",
-    ]
-
+    # Render all 18 embeddable query fragments + CSVs
     for suite in QUERY_SUITES:
         _, existing_notes = save_suite_csv(suite, tsv_entries, tb_results)
-        grand_pats = render_suite_page(suite, tsv_entries, tb_results, existing_notes)
-        primary_pid = suite["patterns"][0][0]
-        langs_hit = len({
-            code for code, _, repo, _ in tsv_entries if tb_results[repo]["counts"][primary_pid] > 0
-        })
-        index_rows.append(
-            f"| `{suite['num']}` | [**{suite['title']}**](/grew-results/{suite['slug']}) | [{suite['ud_label']}]({suite['ud_link']}) | "
-            f"{len(suite['patterns'])} | **{grand_pats[primary_pid]:,}** | **{langs_hit}/14** |"
-        )
+        render_suite_fragment(suite, tsv_entries, tb_results, existing_notes)
 
-    total_words = sum(r["words"] for r in tb_results.values())
-    total_sents = sum(r["sentences"] for r in tb_results.values())
-
-    readme = [
-        "# Grew Query Suite & Local Execution Results (UD v2.19)",
-        "",
-        f"Systematic verification of **{len(QUERY_SUITES)} linguistic phenomena** (**{len(compiled)} standard Grew patterns**) highlighted in the Romance language-specific UD documentation, executed locally across all **51 curated UD v2.19 treebanks** ({total_sents:,} sentences, {total_words:,} syntactic words).",
-        "",
-        "Click any phenomenon below to view:",
-        f"- Copyable **Grew patterns** with one-click **`universal.grew.fr`** launch links (raw `.grew` files also saved in [`data/grew-suite/`]({GITHUB_TREE}/data/grew-suite)),",
-        "- A **14-language summary table** with top clustered lemmas / UPOS / values,",
-        f"- A complete **51-treebank color-coded table** backed by an editable CSV ([`data/grew-results/`]({GITHUB_TREE}/data/grew-results) with a `notes` column), and",
-        "- **Real matched example sentences** extracted directly from the treebanks.",
-        "",
-        "## All 18 Grew Query Result Pages",
-        "",
-    ] + index_rows + [
-        "",
-        "## Re-Running Locally",
-        "",
-        "```bash",
-        "python3 scripts/run_grew_queries.py",
-        "```",
-        "",
-    ]
-
-    open(os.path.join(OUT_DOCS_DIR, "README.md"), "w", encoding="utf8").write("\n".join(readme))
-    print(f"Generated docs/grew-results/README.md + {len(QUERY_SUITES)} dedicated query pages + {len(QUERY_SUITES)} CSVs + {len(QUERY_SUITES)} .grew files.")
+    print(
+        f"Generated {len(QUERY_SUITES)} embeddable fragments in data/grew-results/fragments/ + "
+        f"{len(QUERY_SUITES)} CSVs + {len(QUERY_SUITES)} .grew files.\n"
+        "Run `python3 scripts/build_ud_structure.py` to refresh the embedded Grew sections in docs/ud-structure/."
+    )
 
 
 if __name__ == "__main__":

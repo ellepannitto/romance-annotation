@@ -1,12 +1,13 @@
-# 16. Foreign expressions, typos & spoken disfluencies
+<details id="q16-foreign-and-typos" class="ud-texts-box grew-query-box">
+<summary><strong>16. Foreign expressions, typos &amp; spoken disfluencies</strong> — 6 patterns · 6,289 matches in 11/14 languages</summary>
 
-[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: 1.5 Typos / 3.6 Foreign](/ud-structure/05-typos) · [Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q16-foreign-and-typos.grew)
+[Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q16-foreign-and-typos.grew) · [Editable 51-treebank CSV on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q16-foreign-and-typos.csv)
 
 Checks `Foreign=Yes`, `flat:foreign`, `Typo=Yes`, `goeswith`, `reparandum`, and spoken reformulation `conj:reform` across written, social-media, and spoken corpora.
 
-## 1. Grew Queries
+### Grew Queries
 
-### 1. `Foreign=Yes`
+#### 1. `Foreign=Yes`
 
 ```text
 pattern { X [Foreign=Yes] }
@@ -14,7 +15,7 @@ pattern { X [Foreign=Yes] }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20%5BForeign%3DYes%5D%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 2. `flat:foreign`
+#### 2. `flat:foreign`
 
 ```text
 pattern { X -[flat:foreign]-> Y }
@@ -22,7 +23,7 @@ pattern { X -[flat:foreign]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bflat%3Aforeign%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 3. `Typo=Yes`
+#### 3. `Typo=Yes`
 
 ```text
 pattern { X [Typo=Yes] }
@@ -30,7 +31,7 @@ pattern { X [Typo=Yes] }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20%5BTypo%3DYes%5D%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 4. `goeswith`
+#### 4. `goeswith`
 
 ```text
 pattern { X -[goeswith]-> Y }
@@ -38,7 +39,7 @@ pattern { X -[goeswith]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bgoeswith%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 5. `reparandum`
+#### 5. `reparandum`
 
 ```text
 pattern { X -[reparandum]-> Y }
@@ -46,7 +47,7 @@ pattern { X -[reparandum]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Breparandum%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 6. `conj:reform`
+#### 6. `conj:reform`
 
 ```text
 pattern { X -[conj:reform]-> Y }
@@ -54,7 +55,7 @@ pattern { X -[conj:reform]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bconj%3Areform%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-## 2. Summary by Language (14 Curated Varieties, UD v2.19)
+### Summary by Language (14 Curated Varieties, UD v2.19)
 
 | Language | TBs | Words | `Foreign=Yes` | `flat:foreign` | `Typo=Yes` | `goeswith` | `reparandum` | `conj:reform` | Top `X.upos` (`Foreign=Yes`) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -74,7 +75,7 @@ pattern { X -[conj:reform]-> Y }
 | [**Old Occitan**](/languages/pro/) (`pro`) | 2 | 110,225 | 0 | 0 | 0 | 0 | **1** | 0 | — |
 | **Total (51 treebanks)** | **51** | **6,696,323** | **6,289** | **2,756** | **3,331** | **176** | **2,406** | **645** | — |
 
-## 3. Results Across All 51 Treebanks
+### Results Across All 51 Treebanks
 
 Editable CSV on GitHub: [`data/grew-results/q16-foreign-and-typos.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q16-foreign-and-typos.csv) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.
 
@@ -707,9 +708,9 @@ Editable CSV on GitHub: [`data/grew-results/q16-foreign-and-typos.csv`](https://
 </tr>
 </tbody></table></div>
 
-## 4. Sample Matched Sentences (Primary Pattern)
+### Sample Matched Sentences (Primary Pattern)
 
-<details class="ud-texts-box">
+<details>
 <summary>Show sample matches across languages (11 examples)</summary>
 
 - **`ca-AnCora`** (`CESS-CAT-A-20010315-27617-s19`): … fins i tot a qui no s' hi abona : **gratis** et amore .
@@ -723,5 +724,7 @@ Editable CSV on GitHub: [`data/grew-results/q16-foreign-and-typos.csv`](https://
 - **`sc-ContSar`** (`wiki-acabadora-10`): Casi sempri su corpu pigàt a sa fronti , e de innoi , forsis , su fueddu acabadora , de su spannyolu **acabar** , spaçai , ki a strintu bolit nai " donai a conca " .
 - **`fro-PROFITEROLE`** (`10625`): quant il ot usé **corpus** domini il dist a mon seignor Gauvain qu' il li traie le glaive de le piz ,
 - **`frm-PROFITEROLE`** (`3213`): « **Amen** , dit il ,
+
+</details>
 
 </details>

@@ -7,6 +7,7 @@ Each section page contains:
 2. **Language Coverage Table** (`✓` / `-`)
 3. **Expandable Language-Specific Texts Compared** — sourced from editable `docs/ud-structure/texts/<slug>.md` files supporting inline `@NoteYourName: ...` annotations
 4. **Cross-Language & UD General Comparison Matrix** — sourced from editable [`data/ud-structure/`](https://github.com/ellepannitto/romance-annotation/tree/main/data/ud-structure) CSV files (items on rows, `UD` + 14 languages on color-coded columns + `notes`)
+5. **Embedded Grew Query Results (51 Curated Treebanks, UD v2.19)** — collapsible empirical corpus checks (Grew patterns, `universal.grew.fr` links, language summaries, editable [`data/grew-results/`](https://github.com/ellepannitto/romance-annotation/tree/main/data/grew-results) 51-treebank tables, and matched sentences) embedded directly in each primary UD section
 
 Legend: `✓` = documented · `-` = undocumented.
 
@@ -46,5 +47,13 @@ Legend: `✓` = documented · `-` = undocumented.
 Compare individual language-specific pages side-by-side (e.g., `det:poss`, `iobj`, `Clitic`, `AUX`, `acl:relcl`) across all languages that document them:
 - [**All Specific Pages Recap Overview**](/ud-structure/recap/)
 - [**POS Tags Recap (17 pages)**](/ud-structure/recap/pos) · [**Features Recap (33 pages)**](/ud-structure/recap/feat) · [**Syntactic Relations & Subtypes Recap (108 pages)**](/ud-structure/recap/dep)
+
+## Universal / Format-Only UD Pages (Non-Language-Specific)
+
+These items from [guidelines.html](https://universaldependencies.org/guidelines.html) are universal technical specifications rather than language-specific guidelines:
+- [CoNLL-U format](https://universaldependencies.org/format.html) & [extensions](https://universaldependencies.org/ext-format.html)
+- [Conversion from other tagsets](https://universaldependencies.org/tagset-conversion/index.html)
+- [Guidelines change history](https://universaldependencies.org/changes.html) & [Incubator for Construction-Oriented Documentation](https://universaldependencies.org/workgroups/newdoc/index.html)
+- Auto-generated data surveys: [Enhanced in data](https://universaldependencies.org/survey-enhanced.html), [Features in data](https://universaldependencies.org/survey-feats.html), [Relations in data](https://universaldependencies.org/survey-deprel.html), [MISC in data](https://universaldependencies.org/survey-misc.html)
 
 *(Machine-readable coverage matrix on GitHub: [`data/ud-structure/ud_structure_coverage.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/ud-structure/ud_structure_coverage.csv))*

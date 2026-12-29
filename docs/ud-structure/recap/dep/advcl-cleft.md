@@ -10,7 +10,7 @@
 > as a modifier not as a core complement. This includes things such as a temporal clause, consequence, conditional clause, purpose
 > clause, etc. The dependent must be clausal (or else it is an `advmod`) and the dependent is the main predicate of the clause.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q13-clefts-and-reported-speech">13. Cleft sentences &amp; reported speech (advcl:cleft, ccomp:reported vs. ccomp:speech)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/10-other-constructions?id=q13-clefts-and-reported-speech">13. Cleft sentences &amp; reported speech (advcl:cleft, ccomp:reported vs. ccomp:speech)</a> <em>(2.5 Other constructions)</em></li></ul></div>
 
 **Documented in 1/14 curated varieties**: [`fr`](/languages/fr/dep/advcl-cleft)
 

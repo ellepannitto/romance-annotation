@@ -15,7 +15,7 @@ argument of the verb but is not its subject or (direct) [object](obj).
 The prototypical example is the recipient of ditransitive verbs of
 exchange:
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q02-iobj-vs-obl-arg">02. Indirect objects: iobj vs. obl:arg &amp; nominal iobj</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/07-simple-clauses?id=q02-iobj-vs-obl-arg">02. Indirect objects: iobj vs. obl:arg &amp; nominal iobj</a> <em>(2.2 Simple clauses)</em></li></ul></div>
 
 **Documented in 7/14 curated varieties**: [`es`](/languages/es/dep/iobj), [`fr`](/languages/fr/dep/iobj), [`it`](/languages/it/dep/iobj), [`pt`](/languages/pt/dep/iobj), [`ro`](/languages/ro/dep/iobj), [`lij`](/languages/lij/dep/iobj), [`fro`](/languages/fro/dep/iobj)
 

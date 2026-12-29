@@ -8,7 +8,8 @@
 
 - **UD General baseline:** UD adopts a **lexicalist** notion of syntactic word distinct from orthographic tokens. Multi-word tokens (`i-j` lines in CoNLL-U) split clitics and morphophonological contractions (e.g. preposition + article fusions) into separate syntactic words; words with spaces are allowed only for closed classes such as formatted numbers.
 - **Cross-Romance documentation comparison:** [1.1. Tokenization and word segmentation](/ud-structure/01-tokenization)
-- **Empirical Grew query results (51 treebanks):** [16. Foreign expressions, typos & spoken disfluencies](/grew-results/q16-foreign-and-typos), [18. Regional, historical & morphological extensions (case:det, cc:nc, discourse:enunc, obl:pmod, Aspect, Voice, Polite)](/grew-results/q18-regional-and-historical-extensions)
+- **Empirical 51-treebank tokenization audit & issue draft:** [1.1. Tokenization & Sentence-Splitting Audit](/ud-structure/audits/01-tokenization) · [MWT Action Plan & Literature](/ud-structure/audits/01-tokenization-mwt-plan)
+- **Empirical Grew query results (51 treebanks):** [16. Foreign expressions, typos & spoken disfluencies](/ud-structure/05-typos?id=q16-foreign-and-typos), [18. Regional, historical & morphological extensions (case:det, cc:nc, discourse:enunc, obl:pmod, Aspect, Voice, Polite)](/ud-structure/14-syntactic-relations?id=q18-regional-and-historical-extensions)
 - **Typological background (*Oxford Guide*):** [03. Tonic & clitic pronouns](/oxford-romance/phenomena/03-pronouns-and-clitics)
 
 ## 2. Open Harmonization Issues & Draft Proposals

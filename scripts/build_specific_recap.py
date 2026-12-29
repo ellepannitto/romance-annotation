@@ -422,20 +422,45 @@ RECAP_GREW_MAP = {
 }
 
 
+GREW_QUERY_PRIMARY = {
+    "q01-part-tag": ("11-pos-tags", "3.1 POS tags"),
+    "q02-iobj-vs-obl-arg": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q03-clitic-features": ("12-features", "3.2 Features"),
+    "q04-aux-and-modals": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q05-copula-constructions": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q06-negation-polarity": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q07-expletives-se": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q08-possessives-det": ("06-nominals", "2.1 Nominals"),
+    "q09-layered-features": ("13-layered-features", "3.3 Layered features"),
+    "q10-participles-and-gerunds": ("02-morphology", "1.2 Morphology"),
+    "q11-relative-clauses": ("08-complex-clauses", "2.3 Complex clauses"),
+    "q12-comparatives-and-degree": ("09-comparatives", "2.4 Comparative constructions"),
+    "q13-clefts-and-reported-speech": ("10-other-constructions", "2.5 Other constructions"),
+    "q14-xcomp-vs-advcl": ("08-complex-clauses", "2.3 Complex clauses"),
+    "q15-mwe-and-divergent-relations": ("14-syntactic-relations", "3.4 Syntactic relations"),
+    "q16-foreign-and-typos": ("05-typos", "1.5 Typos & errors"),
+    "q17-dom-and-nominal-case": ("06-nominals", "2.1 Nominals"),
+    "q18-regional-and-historical-extensions": ("14-syntactic-relations", "3.4 Syntactic relations"),
+}
+
+
 def render_grew_link_box(cat, slug):
     qslugs = RECAP_GREW_MAP.get((cat, slug), [])
     if not qslugs:
         return ""
     esc = html_lib.escape
-    items = "".join(
-        f'<li><a href="#/grew-results/{esc(qs)}">{esc(GREW_QUERY_META[qs])}</a></li>'
-        for qs in qslugs
-    )
+    items = []
+    for qs in qslugs:
+        primary_sec, primary_label = GREW_QUERY_PRIMARY[qs]
+        href = f"#/ud-structure/{esc(primary_sec)}?id={esc(qs)}"
+        items.append(
+            f'<li><a href="{href}">{esc(GREW_QUERY_META[qs])}</a> <em>({esc(primary_label)})</em></li>'
+        )
     return (
         '<div class="grew-link-box">'
         '<div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>'
-        'See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):'
-        f"<ul>{items}</ul>"
+        "See empirical corpus counts and matched sentences across Romance:"
+        f'<ul>{"".join(items)}</ul>'
         "</div>\n"
     )
 

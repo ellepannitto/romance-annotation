@@ -29,7 +29,7 @@
 > share properties and usage of nouns and verbs. Depending on language
 > and context, they may be classified as either `VERB` or `NOUN`.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q10-participles-and-gerunds">10. Participles &amp; gerunds (VERB vs. ADJ vs. NOUN)</a></li><li><a href="#/grew-results/q04-aux-and-modals">04. Auxiliaries (aux, aux:pass, aux:tense, aux:caus) &amp; stale auxpass</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/02-morphology?id=q10-participles-and-gerunds">10. Participles &amp; gerunds (VERB vs. ADJ vs. NOUN)</a> <em>(1.2 Morphology)</em></li><li><a href="#/ud-structure/07-simple-clauses?id=q04-aux-and-modals">04. Auxiliaries (aux, aux:pass, aux:tense, aux:caus) &amp; stale auxpass</a> <em>(2.2 Simple clauses)</em></li></ul></div>
 
 **Documented in 5/14 curated varieties**: [`es`](/languages/es/pos/VERB), [`fr`](/languages/fr/pos/VERB), [`it`](/languages/it/pos/VERB), [`pt`](/languages/pt/pos/VERB), [`fro`](/languages/fro/pos/VERB)
 

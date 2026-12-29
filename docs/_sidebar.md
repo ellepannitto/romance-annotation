@@ -8,6 +8,8 @@
 - **2. UD Documentation**
   - [By UD Guidelines Section](/ud-structure/)
     - [1.1 Tokenization](/ud-structure/01-tokenization)
+      - [↳ Empirical Audit (51 TBs)](/ud-structure/audits/01-tokenization)
+      - [↳ MWT Action Plan & Literature](/ud-structure/audits/01-tokenization-mwt-plan)
     - [1.2 Morphology](/ud-structure/02-morphology)
     - [1.3 Syntax](/ud-structure/03-syntax)
     - [1.4 Enhanced deps](/ud-structure/04-enhanced-dependencies)
@@ -30,28 +32,7 @@
   - [By Language (15 varieties)](/languages/)
   - [Phenomena Summary Tables](/comparison)
 
-- **3. Grew Query Results (18)**
-  - [All 18 Query Suites](/grew-results/)
-  - [01. PART tag & lemmas](/grew-results/q01-part-tag)
-  - [02. iobj vs. obl:arg](/grew-results/q02-iobj-vs-obl-arg)
-  - [03. Clitic features](/grew-results/q03-clitic-features)
-  - [04. Auxiliaries & modals](/grew-results/q04-aux-and-modals)
-  - [05. Copula constructions](/grew-results/q05-copula-constructions)
-  - [06. Negation & polarity](/grew-results/q06-negation-polarity)
-  - [07. Expletives & se](/grew-results/q07-expletives-se)
-  - [08. Possessives & det](/grew-results/q08-possessives-det)
-  - [09. Layered features](/grew-results/q09-layered-features)
-  - [10. Participles & gerunds](/grew-results/q10-participles-and-gerunds)
-  - [11. Relative clauses](/grew-results/q11-relative-clauses)
-  - [12. Comparatives & Degree](/grew-results/q12-comparatives-and-degree)
-  - [13. Clefts & reported speech](/grew-results/q13-clefts-and-reported-speech)
-  - [14. xcomp vs. advcl](/grew-results/q14-xcomp-vs-advcl)
-  - [15. MWEs & divergent rels](/grew-results/q15-mwe-and-divergent-relations)
-  - [16. Foreign, typos & spoken](/grew-results/q16-foreign-and-typos)
-  - [17. DOM & nominal Case](/grew-results/q17-dom-and-nominal-case)
-  - [18. Regional & hist. extensions](/grew-results/q18-regional-and-historical-extensions)
-
-- **4. Oxford Guide to the Romance Languages**
+- **3. Oxford Guide to the Romance Languages**
   - [Volume Overview](/oxford-romance/)
   - [Foundations, Typology & Classifications](/oxford-romance/foundations)
   - [Language-by-Language (12)](/oxford-romance/languages/)
@@ -76,7 +57,7 @@
     - [06. Negation, copula & existentials](/oxford-romance/phenomena/06-negation-copula-existentials)
     - [07. Complex predicates, complementation & relatives](/oxford-romance/phenomena/07-complex-predicates-complementation-relatives)
 
-- **5. Romance Guidelines Incubator**
+- **4. Romance Guidelines Incubator**
   - [Incubator Overview](/incubator/)
   - [1.1 Tokenization](/incubator/01-tokenization)
   - [1.2 Morphology](/incubator/02-morphology)
@@ -95,6 +76,6 @@
   - [3.5 MISC attributes](/incubator/15-misc-attributes)
   - [3.6 Foreign & code-switching](/incubator/16-foreign-expressions)
 
-- **6. Team & Meetings**
+- **5. Team & Meetings**
   - [All Meetings](/meetings/)
     - [Dec 1, 2026](/meetings/2026-12-01)

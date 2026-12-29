@@ -14,7 +14,7 @@
 > either; in fact there is no subject at all, which is the defining property of impersonal constructions. If the verb must express
 > subject agreement, it will take a default form (this depends on the language, a typical example would be 3rd person singular).
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q07-expletives-se">07. Pronominals &amp; expletives (expl and expl:* subtypes)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/07-simple-clauses?id=q07-expletives-se">07. Pronominals &amp; expletives (expl and expl:* subtypes)</a> <em>(2.2 Simple clauses)</em></li></ul></div>
 
 **Documented in 2/14 curated varieties**: [`it`](/languages/it/dep/expl-impers), [`lij`](/languages/lij/dep/expl-impers)
 

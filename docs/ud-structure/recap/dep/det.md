@@ -11,7 +11,7 @@
 >
 > * In some of the datasets, a possessive determiner like [en] _my_ is currently given the POS tag `DET` but the relation `nmod`, so that it is parallel with other possessive constructions. This is not yet completely parallel across languages; in some languages, it is much more clear than in English how possessive determiners relate to adjectives, and the `nmod` relation is out of question.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q08-possessives-det">08. Possessives (Poss=Yes, det:poss, det:predet, multiple det)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/06-nominals?id=q08-possessives-det">08. Possessives (Poss=Yes, det:poss, det:predet, multiple det)</a> <em>(2.1 Nominals)</em></li></ul></div>
 
 **Documented in 6/14 curated varieties**: [`es`](/languages/es/dep/det), [`fr`](/languages/fr/dep/det), [`it`](/languages/it/dep/det), [`pt`](/languages/pt/dep/det), [`ro`](/languages/ro/dep/det), [`fro`](/languages/fro/dep/det)
 

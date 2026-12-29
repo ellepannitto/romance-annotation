@@ -6,7 +6,7 @@
 
 > *Language-specific feat page — **`Strength`** is not part of the universal UD inventory (see [UD General `feat` index ↗](https://universaldependencies.org/u/feat/index.html)).*
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q03-clitic-features">03. Clitic pronoun feature encoding (Clitic / Strength / PrepCase)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/12-features?id=q03-clitic-features">03. Clitic pronoun feature encoding (Clitic / Strength / PrepCase)</a> <em>(3.2 Features)</em></li></ul></div>
 
 **Documented in 1/14 curated varieties**: [`ro`](/languages/ro/feat/Strength)
 

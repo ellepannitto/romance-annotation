@@ -15,7 +15,7 @@
 > which means that most languages have at most one copula, and only when the nonverbal predicate is treated
 > as the head of the clause.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q05-copula-constructions">05. Copula constructions (cop lemma inventory)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/07-simple-clauses?id=q05-copula-constructions">05. Copula constructions (cop lemma inventory)</a> <em>(2.2 Simple clauses)</em></li></ul></div>
 
 **Documented in 7/14 curated varieties**: [`es`](/languages/es/dep/cop), [`fr`](/languages/fr/dep/cop), [`it`](/languages/it/dep/cop), [`pt`](/languages/pt/dep/cop), [`ro`](/languages/ro/dep/cop), [`lij`](/languages/lij/dep/cop), [`fro`](/languages/fro/dep/cop)
 

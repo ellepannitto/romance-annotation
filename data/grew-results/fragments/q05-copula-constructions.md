@@ -1,12 +1,13 @@
-# 05. Copula constructions (`cop` lemma inventory)
+<details id="q05-copula-constructions" class="ud-texts-box grew-query-box">
+<summary><strong>05. Copula constructions (<code>cop</code> lemma inventory)</strong> — 1 pattern · 85,359 matches in 14/14 languages</summary>
 
-[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: 2.2 Simple clauses](/ud-structure/07-simple-clauses) · [Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q05-copula-constructions.grew)
+[Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q05-copula-constructions.grew) · [Editable 51-treebank CSV on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q05-copula-constructions.csv)
 
 Extracts every `cop` relation and clusters by copula lemma to verify single-copula (`ESSE`) vs. dual-copula (`ESSE` + `STARE`) languages and spot any semi-copula leakage.
 
-## 1. Grew Queries
+### Grew Queries
 
-### 1. All `cop` edges
+#### 1. All `cop` edges
 
 ```text
 pattern { P -[cop]-> C }
@@ -14,7 +15,7 @@ pattern { P -[cop]-> C }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20P%20-%5Bcop%5D-%3E%20C%20%7D&clust1_key=C.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-## 2. Summary by Language (14 Curated Varieties, UD v2.19)
+### Summary by Language (14 Curated Varieties, UD v2.19)
 
 | Language | TBs | Words | All `cop` edges | Top `C.lemma` (All `cop` edges) |
 |---|---:|---:|---:|---|
@@ -34,7 +35,7 @@ pattern { P -[cop]-> C }
 | [**Old Occitan**](/languages/pro/) (`pro`) | 2 | 110,225 | **655** | `eser` (331), `es` (102), `son` (42), `sie` (30), `ere` (21) |
 | **Total (51 treebanks)** | **51** | **6,696,323** | **85,359** | — |
 
-## 3. Results Across All 51 Treebanks
+### Results Across All 51 Treebanks
 
 Editable CSV on GitHub: [`data/grew-results/q05-copula-constructions.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q05-copula-constructions.csv) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.
 
@@ -407,9 +408,9 @@ Editable CSV on GitHub: [`data/grew-results/q05-copula-constructions.csv`](https
 </tr>
 </tbody></table></div>
 
-## 4. Sample Matched Sentences (Primary Pattern)
+### Sample Matched Sentences (Primary Pattern)
 
-<details class="ud-texts-box">
+<details>
 <summary>Show sample matches across languages (14 examples)</summary>
 
 - **`ca-AnCora`** (`3LB-CAT-06010100-17-s4`): Segons Fira de Manresa , les estadístiques constaten que el Palau **és** un **equipament** ' viu ' .
@@ -426,5 +427,7 @@ Editable CSV on GitHub: [`data/grew-results/q05-copula-constructions.csv`](https
 - **`fro-ALTM`** (`1314_Atir_1_1_1_1_1`): … n' en porroit donner que le tiers que ce ne **fust** **don** desavenant .
 - **`frm-ALTM`** (`1425_Style_1_2_1_1_9`): D' iceulx adjournemens **est** ung **général** à respondre à aucun contre autre à tout ce qu' il lui vouldroit demander et contre lui requerre :
 - **`pro-CronOc`** (`13th_Lagrasse_1233`): … per cert que 'l poder ni la deitat de Mahomet **res** no **es** , em per amor d' aysso yeu me farey bateiar , e la …
+
+</details>
 
 </details>

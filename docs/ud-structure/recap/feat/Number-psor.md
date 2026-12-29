@@ -9,7 +9,7 @@
 > Possessives may have two different numbers: that of the possessed object (number agreement with
 > modified noun) and that of the possessor. The `Number[psor]` feature captures the possessor's number.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q09-layered-features">09. Layered features ([psor], [lex], [cxtx])</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/13-layered-features?id=q09-layered-features">09. Layered features ([psor], [lex], [cxtx])</a> <em>(3.3 Layered features)</em></li></ul></div>
 
 **Documented in 2/14 curated varieties**: [`es`](/languages/es/feat/Number-psor), [`fr`](/languages/fr/feat/Number-psor)
 

@@ -1,12 +1,13 @@
-# 15. MWEs & inconsistently used relations (`fixed`, `flat`, `compound`, `appos`, `list`, `dislocated`)
+<details id="q15-mwe-and-divergent-relations" class="ud-texts-box grew-query-box">
+<summary><strong>15. MWEs &amp; inconsistently used relations (<code>fixed</code>, <code>flat</code>, <code>compound</code>, <code>appos</code>, <code>list</code>, <code>dislocated</code>)</strong> — 7 patterns · 54,581 matches in 14/14 languages</summary>
 
-[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: 3.4 Syntactic relations](/ud-structure/14-syntactic-relations) · [Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q15-mwe-and-divergent-relations.grew)
+[Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q15-mwe-and-divergent-relations.grew) · [Editable 51-treebank CSV on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q15-mwe-and-divergent-relations.csv)
 
 Audits relations flagged as inconsistently used across Romance treebanks (`fixed`, `flat` vs. `flat:name`, `compound`, `appos`, `list`, `dislocated`).
 
-## 1. Grew Queries
+### Grew Queries
 
-### 1. `fixed`
+#### 1. `fixed`
 
 ```text
 pattern { X -[fixed]-> Y }
@@ -14,7 +15,7 @@ pattern { X -[fixed]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bfixed%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 2. Bare `flat`
+#### 2. Bare `flat`
 
 ```text
 pattern { X -[flat]-> Y }
@@ -22,7 +23,7 @@ pattern { X -[flat]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bflat%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 3. `flat:name`
+#### 3. `flat:name`
 
 ```text
 pattern { X -[flat:name]-> Y }
@@ -30,7 +31,7 @@ pattern { X -[flat:name]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bflat%3Aname%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 4. `compound`
+#### 4. `compound`
 
 ```text
 pattern { X -[compound]-> Y }
@@ -38,7 +39,7 @@ pattern { X -[compound]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bcompound%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 5. `appos`
+#### 5. `appos`
 
 ```text
 pattern { X -[appos]-> Y }
@@ -46,7 +47,7 @@ pattern { X -[appos]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bappos%5D-%3E%20Y%20%7D&clust1_key=Y.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 6. `list`
+#### 6. `list`
 
 ```text
 pattern { X -[list]-> Y }
@@ -54,7 +55,7 @@ pattern { X -[list]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Blist%5D-%3E%20Y%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 7. `dislocated`
+#### 7. `dislocated`
 
 ```text
 pattern { X -[dislocated]-> Y }
@@ -62,7 +63,7 @@ pattern { X -[dislocated]-> Y }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20-%5Bdislocated%5D-%3E%20Y%20%7D&clust1_key=Y.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-## 2. Summary by Language (14 Curated Varieties, UD v2.19)
+### Summary by Language (14 Curated Varieties, UD v2.19)
 
 | Language | TBs | Words | `fixed` | Bare `flat` | `flat:name` | `compound` | `appos` | `list` | `dislocated` | Top `X.upos` (`fixed`) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -82,7 +83,7 @@ pattern { X -[dislocated]-> Y }
 | [**Old Occitan**](/languages/pro/) (`pro`) | 2 | 110,225 | **1,145** | **1,135** | 0 | 0 | **366** | 0 | **53** | `ADV` (453), `ADP` (422), `SCONJ` (142), `PRON` (97), `VERB` (11) |
 | **Total (51 treebanks)** | **51** | **6,696,323** | **54,581** | **80,739** | **39,746** | **7,721** | **59,064** | **908** | **1,755** | — |
 
-## 3. Results Across All 51 Treebanks
+### Results Across All 51 Treebanks
 
 Editable CSV on GitHub: [`data/grew-results/q15-mwe-and-divergent-relations.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q15-mwe-and-divergent-relations.csv) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.
 
@@ -767,9 +768,9 @@ Editable CSV on GitHub: [`data/grew-results/q15-mwe-and-divergent-relations.csv`
 </tr>
 </tbody></table></div>
 
-## 4. Sample Matched Sentences (Primary Pattern)
+### Sample Matched Sentences (Primary Pattern)
 
-<details class="ud-texts-box">
+<details>
 <summary>Show sample matches across languages (14 examples)</summary>
 
 - **`ca-AnCora`** (`3LB-CAT-06010100-17-s6`): En aquests primers cinc mesos d' any , el Palau Firal ha acollit 13 activitats , **a** **més** de els certàmens firals .
@@ -786,5 +787,7 @@ Editable CSV on GitHub: [`data/grew-results/q15-mwe-and-divergent-relations.csv`
 - **`fro-ALTM`** (`1314_Atir_1_1_1_1_1`): … jor que il l' a achatée comme son meuble , **sans** **ce** que l' en le puist rapeler par don desavenant mes , se il l' …
 - **`frm-ALTM`** (`1425_Style_1_2_1_1_7`): **Toutes** **voyes** ce fault en Normendie ,
 - **`pro-CronOc`** (`13th_Lagrasse_1230`): **Per** **estiers** cresatz que Karles ha donada Narbona ad .I. N' Aymeric que es de los pus nobles baros de Franssa e de los pus pros segon que ey ausit comtar .
+
+</details>
 
 </details>

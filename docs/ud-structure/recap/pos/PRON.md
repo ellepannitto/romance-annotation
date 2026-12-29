@@ -28,7 +28,7 @@
 > for more tips on how to define pronouns.
 > In particular:
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q03-clitic-features">03. Clitic pronoun feature encoding (Clitic / Strength / PrepCase)</a></li><li><a href="#/grew-results/q07-expletives-se">07. Pronominals &amp; expletives (expl and expl:* subtypes)</a></li><li><a href="#/grew-results/q08-possessives-det">08. Possessives (Poss=Yes, det:poss, det:predet, multiple det)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/12-features?id=q03-clitic-features">03. Clitic pronoun feature encoding (Clitic / Strength / PrepCase)</a> <em>(3.2 Features)</em></li><li><a href="#/ud-structure/07-simple-clauses?id=q07-expletives-se">07. Pronominals &amp; expletives (expl and expl:* subtypes)</a> <em>(2.2 Simple clauses)</em></li><li><a href="#/ud-structure/06-nominals?id=q08-possessives-det">08. Possessives (Poss=Yes, det:poss, det:predet, multiple det)</a> <em>(2.1 Nominals)</em></li></ul></div>
 
 **Documented in 5/14 curated varieties**: [`es`](/languages/es/pos/PRON), [`fr`](/languages/fr/pos/PRON), [`it`](/languages/it/pos/PRON), [`pt`](/languages/pt/pos/PRON), [`fro`](/languages/fro/pos/PRON)
 

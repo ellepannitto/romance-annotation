@@ -33,6 +33,7 @@ DOCS_DIR = os.path.join(ROOT, "docs")
 UD_STRUCT_DIR = os.path.join(DOCS_DIR, "ud-structure")
 TEXTS_DIR = os.path.join(UD_STRUCT_DIR, "texts")
 TABLES_DIR = os.path.join(ROOT, "data", "ud-structure")
+GREW_FRAGMENTS_DIR = os.path.join(ROOT, "data", "grew-results", "fragments")
 OUT_DIR = TABLES_DIR
 
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
@@ -1374,9 +1375,17 @@ def ensure_editable_table_csv(spec, reset=False):
 
 
 def format_cell_inline_code(text):
-    """Escape HTML and turn backticked `code` spans into <code>code</code> inside matrix table cells."""
+    """Escape HTML and format `code`, **bold**, and Markdown links inside notes & matrix cells."""
     escaped = html_lib.escape((text or "").strip())
-    return re.sub(r"`([^`]+)`", r"<code>\1</code>", escaped)
+    escaped = re.sub(r"`([^`]+)`", r"<code>\1</code>", escaped)
+    escaped = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", escaped)
+    escaped = re.sub(
+        r"\[([^\]]+)\]\((https?://[^)]+)\)",
+        r'<a href="\2" target="_blank" rel="noopener">\1</a>',
+        escaped,
+    )
+    escaped = re.sub(r"\[([^\]]+)\]\((/[^)]+)\)", r'<a href="#\2">\1</a>', escaped)
+    return escaped
 
 
 def render_comparison_matrix_section(spec, csv_path):
@@ -1499,23 +1508,93 @@ SECTION_GREW_MAP = {
 }
 
 
+GREW_QUERY_PRIMARY = {
+    "q01-part-tag": ("11-pos-tags", "3.1 POS tags"),
+    "q02-iobj-vs-obl-arg": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q03-clitic-features": ("12-features", "3.2 Features"),
+    "q04-aux-and-modals": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q05-copula-constructions": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q06-negation-polarity": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q07-expletives-se": ("07-simple-clauses", "2.2 Simple clauses"),
+    "q08-possessives-det": ("06-nominals", "2.1 Nominals"),
+    "q09-layered-features": ("13-layered-features", "3.3 Layered features"),
+    "q10-participles-and-gerunds": ("02-morphology", "1.2 Morphology"),
+    "q11-relative-clauses": ("08-complex-clauses", "2.3 Complex clauses"),
+    "q12-comparatives-and-degree": ("09-comparatives", "2.4 Comparative constructions"),
+    "q13-clefts-and-reported-speech": ("10-other-constructions", "2.5 Other constructions"),
+    "q14-xcomp-vs-advcl": ("08-complex-clauses", "2.3 Complex clauses"),
+    "q15-mwe-and-divergent-relations": ("14-syntactic-relations", "3.4 Syntactic relations"),
+    "q16-foreign-and-typos": ("05-typos", "1.5 Typos & errors"),
+    "q17-dom-and-nominal-case": ("06-nominals", "2.1 Nominals"),
+    "q18-regional-and-historical-extensions": ("14-syntactic-relations", "3.4 Syntactic relations"),
+}
+
+PRIMARY_SECTION_GREW = {}
+for _qs, (_sec, _lbl) in GREW_QUERY_PRIMARY.items():
+    PRIMARY_SECTION_GREW.setdefault(_sec, []).append(_qs)
+
+
 def render_grew_link_box(section_slug):
     qslugs = SECTION_GREW_MAP.get(section_slug, [])
     if not qslugs:
         return ""
     esc = html_lib.escape
-    items = "".join(
-        f'<li><a href="#/grew-results/{esc(qs)}">{esc(GREW_QUERY_META[qs])}</a></li>'
-        for qs in qslugs
-    )
+    items = []
+    for qs in qslugs:
+        primary_sec, primary_label = GREW_QUERY_PRIMARY[qs]
+        href = f"#/ud-structure/{esc(primary_sec)}?id={esc(qs)}"
+        if primary_sec == section_slug:
+            suffix = " <em>(embedded below in §5)</em>"
+        else:
+            suffix = f" <em>(in {esc(primary_label)})</em>"
+        items.append(f'<li><a href="{href}">{esc(GREW_QUERY_META[qs])}</a>{suffix}</li>')
     return (
         '\n\n<div class="grew-link-box">'
         '<div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>'
-        'Inspect local corpus counts, language breakdowns, and matched sentences for the traits in this section '
-        '(<a href="#/grew-results/">view all 18 suites</a>):'
-        f"<ul>{items}</ul>"
+        "Inspect local corpus counts, language breakdowns, and matched sentences for the traits in this section:"
+        f'<ul>{"".join(items)}</ul>'
         "</div>\n"
     )
+
+
+def render_embedded_grew_section(section_slug):
+    primary_qslugs = PRIMARY_SECTION_GREW.get(section_slug, [])
+    secondary_qslugs = [
+        qs for qs in SECTION_GREW_MAP.get(section_slug, []) if qs not in primary_qslugs
+    ]
+    if not primary_qslugs:
+        return ""
+
+    parts = [
+        "## 5. Grew Query Results (51 Curated Treebanks, UD v2.19)",
+        "",
+        "Expand any query suite below to inspect copyable Grew patterns, `universal.grew.fr` links, "
+        "14-language summaries, editable 51-treebank tables, and matched example sentences.",
+        "",
+    ]
+
+    for qs in primary_qslugs:
+        frag_path = os.path.join(GREW_FRAGMENTS_DIR, f"{qs}.md")
+        if os.path.exists(frag_path):
+            parts.append(open(frag_path, encoding="utf8").read().strip())
+            parts.append("")
+        else:
+            parts.append(
+                f"> *Grew query fragment `{qs}` not yet generated — run `python3 scripts/run_grew_queries.py` then `python3 scripts/build_ud_structure.py`.*"
+            )
+            parts.append("")
+
+    if secondary_qslugs:
+        parts.append("### Related Grew Queries in Other UD Sections")
+        parts.append("")
+        for qs in secondary_qslugs:
+            primary_sec, primary_label = GREW_QUERY_PRIMARY[qs]
+            parts.append(
+                f"- [**{GREW_QUERY_META[qs]}**](/ud-structure/{primary_sec}?id={qs}) *(in {primary_label})*"
+            )
+        parts.append("")
+
+    return "\n".join(parts)
 
 
 def render_page(spec, all_data, inv, reset_texts=False, reset_tables=False):
@@ -1537,12 +1616,24 @@ def render_page(spec, all_data, inv, reset_texts=False, reset_tables=False):
         if spec["slug"] in recap_links
         else ""
     )
+    audit_path = os.path.join(UD_STRUCT_DIR, "audits", f"{spec['slug']}.md")
+    mwt_plan_path = os.path.join(UD_STRUCT_DIR, "audits", f"{spec['slug']}-mwt-plan.md")
+    mwt_plan_suffix = (
+        f" · [MWT Action Plan & Literature →](/ud-structure/audits/{spec['slug']}-mwt-plan)"
+        if os.path.exists(mwt_plan_path)
+        else ""
+    )
+    audit_banner = (
+        f"\n> **Empirical 51-treebank audit & issue draft:** [Open {spec['ud_num']} {spec['title']} Empirical Audit →](/ud-structure/audits/{spec['slug']}){mwt_plan_suffix}\n"
+        if os.path.exists(audit_path)
+        else ""
+    )
     grew_box = render_grew_link_box(spec["slug"])
 
     lines = [
         f"# {spec['ud_num']}. {spec['title']}",
         "",
-        f"[← Back to Official UD Structure Index](/ud-structure/) · **UD Group:** {spec['group']} · [UD General Guideline ↗]({spec['ud_url']})" + recap_banner + grew_box,
+        f"[← Back to Official UD Structure Index](/ud-structure/) · **UD Group:** {spec['group']} · [UD General Guideline ↗]({spec['ud_url']})" + recap_banner + audit_banner + grew_box,
         "",
         "## 1. UD General Reference",
         "",
@@ -1580,6 +1671,9 @@ def render_page(spec, all_data, inv, reset_texts=False, reset_tables=False):
         render_expandable_texts_section(spec, texts_path),
         render_comparison_matrix_section(spec, csv_path),
     ]
+    grew_section = render_embedded_grew_section(spec["slug"])
+    if grew_section:
+        lines += ["", grew_section]
 
     return "\n".join(lines), matches
 
@@ -1661,6 +1755,7 @@ def main():
         "2. **Language Coverage Table** (`✓` / `-`)",
         "3. **Expandable Language-Specific Texts Compared** — sourced from editable `docs/ud-structure/texts/<slug>.md` files supporting inline `@NoteYourName: ...` annotations",
         f"4. **Cross-Language & UD General Comparison Matrix** — sourced from editable [`data/ud-structure/`]({GITHUB_TREE}/data/ud-structure) CSV files (items on rows, `UD` + 14 languages on color-coded columns + `notes`)",
+        f"5. **Embedded Grew Query Results (51 Curated Treebanks, UD v2.19)** — collapsible empirical corpus checks (Grew patterns, `universal.grew.fr` links, language summaries, editable [`data/grew-results/`]({GITHUB_TREE}/data/grew-results) 51-treebank tables, and matched sentences) embedded directly in each primary UD section",
         "",
         "Legend: `✓` = documented · `-` = undocumented.",
         "",

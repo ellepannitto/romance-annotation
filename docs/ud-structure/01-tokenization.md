@@ -1,8 +1,10 @@
 # 1.1. Tokenization and word segmentation
 
 [← Back to Official UD Structure Index](/ud-structure/) · **UD Group:** Basic principles · [UD General Guideline ↗](https://universaldependencies.org/u/overview/tokenization.html)
+> **Empirical 51-treebank audit & issue draft:** [Open 1.1 Tokenization and word segmentation Empirical Audit →](/ud-structure/audits/01-tokenization) · [MWT Action Plan & Literature →](/ud-structure/audits/01-tokenization-mwt-plan)
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>Inspect local corpus counts, language breakdowns, and matched sentences for the traits in this section (<a href="#/grew-results/">view all 18 suites</a>):<ul><li><a href="#/grew-results/q16-foreign-and-typos">16. Foreign expressions, typos &amp; spoken disfluencies</a></li><li><a href="#/grew-results/q18-regional-and-historical-extensions">18. Regional, historical &amp; morphological extensions (case:det, cc:nc, discourse:enunc, obl:pmod, Aspect, Voice, Polite)</a></li></ul></div>
+
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>Inspect local corpus counts, language breakdowns, and matched sentences for the traits in this section:<ul><li><a href="#/ud-structure/05-typos?id=q16-foreign-and-typos">16. Foreign expressions, typos &amp; spoken disfluencies</a> <em>(in 1.5 Typos &amp; errors)</em></li><li><a href="#/ud-structure/14-syntactic-relations?id=q18-regional-and-historical-extensions">18. Regional, historical &amp; morphological extensions (case:det, cc:nc, discourse:enunc, obl:pmod, Aspect, Voice, Polite)</a> <em>(in 3.4 Syntactic relations)</em></li></ul></div>
 
 
 ## 1. UD General Reference
@@ -37,7 +39,7 @@ Official UD page: [https://universaldependencies.org/u/overview/tokenization.htm
 Editable source on GitHub: [`docs/ud-structure/texts/01-tokenization.md`](https://github.com/ellepannitto/romance-annotation/blob/main/docs/ud-structure/texts/01-tokenization.md) — add inline comments on their own line as `@NoteYourName: ...` (e.g. `@NoteLudovica: ...`), then re-run `python3 scripts/build_ud_structure.py` (or add `@NoteYourName:` directly on any page!).
 
 <details class="ud-texts-box">
-<summary>Expand all language-specific texts (14 languages · <span class="ud-note-tag">1 team note</span>)</summary>
+<summary>Expand all language-specific texts (14 languages · <span class="ud-note-tag">2 team notes</span>)</summary>
 
 <details>
 <summary><strong>Catalan (<code>ca</code>)</strong> — 177 words</summary>
@@ -104,7 +106,7 @@ The quote symbol (*'*) is kept with the previous part. Ex: *l'école* &rarr; *l'
 </details>
 
 <details>
-<summary><strong>Galician (<code>gl</code>)</strong> — 165 words</summary>
+<summary><strong>Galician (<code>gl</code>)</strong> — 170 words <span class="ud-note-tag">1 note</span></summary>
 
 **Source: `index.md` — Tokenization and Word Segmentation** ([open full Galician docs](/languages/gl/))
 
@@ -123,6 +125,8 @@ The quote symbol (*'*) is kept with the previous part. Ex: *l'école* &rarr; *l'
 Tokenization
 
 The Galician UD treebank does not contain multiword tokens.
+
+<div class="ud-author-note note-ludovica"><span class="ud-note-tag">@NoteLudovica</span> this contradicts the <a href="https://universaldependencies.org/gl/index.html" target="_blank" rel="noopener">index</a></div>
 
 </details>
 

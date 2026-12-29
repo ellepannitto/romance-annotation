@@ -10,7 +10,7 @@
 > as a modifier not as a core complement. This includes things such as a temporal clause, consequence, conditional clause, purpose
 > clause, etc. The dependent must be clausal (or else it is an `advmod`) and the dependent is the main predicate of the clause.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q12-comparatives-and-degree">12. Comparative constructions (advcl:cmp &amp; Degree=Cmp|Sup|Abs)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/09-comparatives?id=q12-comparatives-and-degree">12. Comparative constructions (advcl:cmp &amp; Degree=Cmp|Sup|Abs)</a> <em>(2.4 Comparative constructions)</em></li></ul></div>
 
 **Documented in 1/14 curated varieties**: [`it`](/languages/it/dep/advcl-cmp)
 

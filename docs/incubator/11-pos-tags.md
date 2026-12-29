@@ -8,7 +8,7 @@
 
 - **UD General baseline:** UD defines **17 Universal POS tags** (`u/pos/index.html`). Each language should document language-specific criteria for borderline tags, especially `AUX`, `PART`, `DET` vs. `PRON`, `ADJ` vs. `VERB` (participles), `SCONJ` vs. `ADP`/`PRON`, and `X`.
 - **Cross-Romance documentation comparison:** [3.1. POS tags](/ud-structure/11-pos-tags)
-- **Empirical Grew query results (51 treebanks):** [01. PART tag usage & lemma inventory](/grew-results/q01-part-tag), [10. Participles & gerunds (VERB vs. ADJ vs. NOUN)](/grew-results/q10-participles-and-gerunds)
+- **Empirical Grew query results (51 treebanks):** [01. PART tag usage & lemma inventory](/ud-structure/11-pos-tags?id=q01-part-tag), [10. Participles & gerunds (VERB vs. ADJ vs. NOUN)](/ud-structure/02-morphology?id=q10-participles-and-gerunds)
 - **Typological background (*Oxford Guide*):** [01. Morphology, compounding & lexicon](/oxford-romance/phenomena/01-morphology-and-lexicon)
 
 ## 2. Open Harmonization Issues & Draft Proposals

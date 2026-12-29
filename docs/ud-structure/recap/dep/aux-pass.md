@@ -9,7 +9,7 @@
 > A passive auxiliary of a clause is a form of the [auxiliary verb](cs-pos/AUX) _být_ “to be”
 > used to construct the periphrastic passive voice (in any tense or in the infinitive).
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q04-aux-and-modals">04. Auxiliaries (aux, aux:pass, aux:tense, aux:caus) &amp; stale auxpass</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/07-simple-clauses?id=q04-aux-and-modals">04. Auxiliaries (aux, aux:pass, aux:tense, aux:caus) &amp; stale auxpass</a> <em>(2.2 Simple clauses)</em></li></ul></div>
 
 **Documented in 9/14 curated varieties**: [`es`](/languages/es/dep/aux-pass), [`fr`](/languages/fr/dep/aux-pass), [`it`](/languages/it/dep/aux-pass), [`pt`](/languages/pt/dep/aux-pass), [`ro`](/languages/ro/dep/aux-pass), [`lij`](/languages/lij/dep/aux-pass), [`oc`](/languages/oc/dep/aux-pass), [`scn`](/languages/scn/dep/aux-pass), [`pro`](/languages/pro/dep/aux-pass)
 

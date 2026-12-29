@@ -1,12 +1,13 @@
-# 07. Pronominals & expletives (`expl` and `expl:*` subtypes)
+<details id="q07-expletives-se" class="ud-texts-box grew-query-box">
+<summary><strong>07. Pronominals &amp; expletives (<code>expl</code> and <code>expl:*</code> subtypes)</strong> — 7 patterns · 21,152 matches in 14/14 languages</summary>
 
-[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: 2.2 Simple clauses](/ud-structure/07-simple-clauses) · [Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q07-expletives-se.grew)
+[Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q07-expletives-se.grew) · [Editable 51-treebank CSV on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q07-expletives-se.csv)
 
 Maps the fragmentation of reflexive, passive, impersonal, subject, possessive, and clitic-doubling expletives (`il se passe quelque chose`, `si dice`, `se vende`, etc.) across bare `expl` and 6 language-specific `expl:*` subtypes.
 
-## 1. Grew Queries
+### Grew Queries
 
-### 1. Bare `expl`
+#### 1. Bare `expl`
 
 ```text
 pattern { V -[expl]-> X }
@@ -14,7 +15,7 @@ pattern { V -[expl]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bexpl%5D-%3E%20X%20%7D&clust1_key=X.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 2. `expl:pv`
+#### 2. `expl:pv`
 
 ```text
 pattern { V -[expl:pv]-> X }
@@ -22,7 +23,7 @@ pattern { V -[expl:pv]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bexpl%3Apv%5D-%3E%20X%20%7D&clust1_key=X.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 3. `expl:pass`
+#### 3. `expl:pass`
 
 ```text
 pattern { V -[expl:pass]-> X }
@@ -30,7 +31,7 @@ pattern { V -[expl:pass]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bexpl%3Apass%5D-%3E%20X%20%7D&clust1_key=X.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 4. `expl:impers`
+#### 4. `expl:impers`
 
 ```text
 pattern { V -[expl:impers]-> X }
@@ -38,7 +39,7 @@ pattern { V -[expl:impers]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bexpl%3Aimpers%5D-%3E%20X%20%7D&clust1_key=X.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 5. `expl:subj`
+#### 5. `expl:subj`
 
 ```text
 pattern { V -[expl:subj]-> X }
@@ -46,7 +47,7 @@ pattern { V -[expl:subj]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bexpl%3Asubj%5D-%3E%20X%20%7D&clust1_key=X.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 6. `expl:poss`
+#### 6. `expl:poss`
 
 ```text
 pattern { V -[expl:poss]-> X }
@@ -54,7 +55,7 @@ pattern { V -[expl:poss]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bexpl%3Aposs%5D-%3E%20X%20%7D&clust1_key=X.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 7. `expl:comp`
+#### 7. `expl:comp`
 
 ```text
 pattern { V -[expl:comp]-> X }
@@ -62,7 +63,7 @@ pattern { V -[expl:comp]-> X }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20V%20-%5Bexpl%3Acomp%5D-%3E%20X%20%7D&clust1_key=X.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-## 2. Summary by Language (14 Curated Varieties, UD v2.19)
+### Summary by Language (14 Curated Varieties, UD v2.19)
 
 | Language | TBs | Words | Bare `expl` | `expl:pv` | `expl:pass` | `expl:impers` | `expl:subj` | `expl:poss` | `expl:comp` | Top `X.lemma` (Bare `expl`) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -82,7 +83,7 @@ pattern { V -[expl:comp]-> X }
 | [**Old Occitan**](/languages/pro/) (`pro`) | 2 | 110,225 | **937** | 0 | 0 | 0 | 0 | 0 | 0 | `se` (654), `s'` (84), `y` (61), `-s` (39), `vos` (18) |
 | **Total (51 treebanks)** | **51** | **6,696,323** | **21,152** | **28,308** | **7,445** | **3,251** | **2,323** | **774** | **778** | — |
 
-## 3. Results Across All 51 Treebanks
+### Results Across All 51 Treebanks
 
 Editable CSV on GitHub: [`data/grew-results/q07-expletives-se.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q07-expletives-se.csv) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.
 
@@ -767,9 +768,9 @@ Editable CSV on GitHub: [`data/grew-results/q07-expletives-se.csv`](https://gith
 </tr>
 </tbody></table></div>
 
-## 4. Sample Matched Sentences (Primary Pattern)
+### Sample Matched Sentences (Primary Pattern)
 
-<details class="ud-texts-box">
+<details>
 <summary>Show sample matches across languages (14 examples)</summary>
 
 - **`ca-AnCora`** (`3LB-CAT-107-7-s11`): Pel que fa a les seccions , se **n'** han **creat** de noves .
@@ -786,5 +787,7 @@ Editable CSV on GitHub: [`data/grew-results/q07-expletives-se.csv`](https://gith
 - **`fro-ALTM`** (`1314_Atir_1_1_2_1_1`): … qui prent charete por moute ou por champart et veüe **s'** en **asiet** , que la veüe ne puet estre fete , se l' en ne …
 - **`frm-ALTM`** (`1425_Style_1_1_1_1_1`): **Il** **est** à noter que l' en ne plaide en aucunes festes de Nostre Dame à …
 - **`pro-CronOc`** (`13th_Lagrasse_1231`): E , si Matran mo marit **se** **volia** bateiar , Narbona e tota l' autra terra li rendria ,
+
+</details>
 
 </details>

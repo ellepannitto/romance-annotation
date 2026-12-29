@@ -8,7 +8,7 @@
 
 - **UD General baseline:** UD syntax is based on **primacy of content words** (function words like adpositions, auxiliaries, copulas, determiners, and subordinators depend on content heads), a three-way distinction between **core arguments**, **obliques**, and **modifiers**, and uniform treatment of coordination and clausal subordination.
 - **Cross-Romance documentation comparison:** [1.3. Syntax](/ud-structure/03-syntax)
-- **Empirical Grew query results (51 treebanks):** [15. MWEs & inconsistently used relations (fixed, flat, compound, appos, list, dislocated)](/grew-results/q15-mwe-and-divergent-relations), [14. Subordination: xcomp vs. advcl, advcl:pred, and acl:inf](/grew-results/q14-xcomp-vs-advcl)
+- **Empirical Grew query results (51 treebanks):** [15. MWEs & inconsistently used relations (fixed, flat, compound, appos, list, dislocated)](/ud-structure/14-syntactic-relations?id=q15-mwe-and-divergent-relations), [14. Subordination: xcomp vs. advcl, advcl:pred, and acl:inf](/ud-structure/08-complex-clauses?id=q14-xcomp-vs-advcl)
 - **Typological background (*Oxford Guide*):** [04. Clause structure, word order & discourse](/oxford-romance/phenomena/04-clause-structure-word-order-discourse)
 
 ## 2. Open Harmonization Issues & Draft Proposals

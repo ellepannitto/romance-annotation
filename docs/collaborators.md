@@ -73,7 +73,7 @@ Everything runs on **Python 3 (standard library only)** and **Docsify** — no N
 │   ├── treebanks_catalog.csv          # Metadata, dimensions & notes for all 51 treebanks
 │   ├── treebank_statistics.csv        # Transposed feature × 51-treebank statistics table
 │   ├── ud-structure/                  # 16 UD Guidelines comparison CSV matrices (+ coverage CSV)
-│   ├── grew-results/                  # 18 per-phenomenon Grew query result CSVs
+│   ├── grew-results/                  # 18 per-phenomenon Grew query CSVs & embeddable fragments/
 │   ├── grew-suite/                    # 18 exported standard .grew query files
 │   ├── treebanks_stats.json           # Cached CoNLL-U statistics (v2.19)
 │   └── ud_universal_defs.json         # Cached official UD General definitions
@@ -85,8 +85,7 @@ Everything runs on **Python 3 (standard library only)** and **Docsify** — no N
 │   ├── comparison.md                  # Concise cross-Romance phenomena summary tables
 │   ├── treebanks/                     # Rendered UD v2.19 catalog page (from data/)
 │   ├── comparisons/                   # Rendered unified statistics table (from data/)
-│   ├── grew-results/                  # 18 local Grew query result pages (from data/)
-│   ├── ud-structure/                  # 16 UD section pages, editable texts/, and 158 recap/ pages
+│   ├── ud-structure/                  # 16 UD section pages (with embedded Grew results), texts/, and 158 recap/ pages
 │   ├── incubator/                     # Romance unified guidelines drafts (16 UD sections, manual MD)
 │   ├── oxford-romance/                # Structured summary of the Oxford Guide (47 chapters)
 │   ├── languages/                     # Cleaned per-language UD documentation (15 varieties)
@@ -98,7 +97,7 @@ Everything runs on **Python 3 (standard library only)** and **Docsify** — no N
 │   ├── build_treebank_catalog.py      # Refreshes docs/treebanks/ from data/treebanks_catalog.csv
 │   ├── build_ud_structure.py          # Refreshes docs/ud-structure/ from data/ & texts/
 │   ├── build_specific_recap.py        # Refreshes docs/ud-structure/recap/ (158 POS/Feat/Dep pages)
-│   ├── run_grew_queries.py            # Runs all 18 Grew suites locally & updates docs/grew-results/
+│   ├── run_grew_queries.py            # Runs all 18 Grew suites locally & updates data/grew-results/fragments/
 │   ├── build_docs.py                  # Refreshes rendered catalog & statistics tables from data/
 │   └── run_all.py                     # Runs the full audit + Grew + Docsify refresh pipeline
 ├── romance-docs/                      # Local sync of UniversalDependencies/docs (v2.19)
@@ -115,5 +114,5 @@ Everything runs on **Python 3 (standard library only)** and **Docsify** — no N
 | Add/edit notes or rows in Catalog or Statistics | [`data/treebanks_catalog.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/treebanks_catalog.csv) or [`data/treebank_statistics.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/treebank_statistics.csv) | `python3 scripts/build_docs.py` |
 | Edit UD section comparison tables or inline guideline notes | [`data/ud-structure/`](https://github.com/ellepannitto/romance-annotation/tree/main/data/ud-structure) or [`docs/ud-structure/texts/`](https://github.com/ellepannitto/romance-annotation/tree/main/docs/ud-structure/texts) | `python3 scripts/build_ud_structure.py` |
 | Edit specific POS / Feature / Relation recap notes | [`docs/ud-structure/recap/`](https://github.com/ellepannitto/romance-annotation/tree/main/docs/ud-structure/recap) (`*/texts/*.md`) | `python3 scripts/build_specific_recap.py` |
-| Add notes to Grew query tables or re-run queries locally | [`data/grew-results/`](https://github.com/ellepannitto/romance-annotation/tree/main/data/grew-results) | `python3 scripts/run_grew_queries.py` |
+| Add notes to Grew query tables or re-run queries locally | [`data/grew-results/`](https://github.com/ellepannitto/romance-annotation/tree/main/data/grew-results) | `python3 scripts/run_grew_queries.py && python3 scripts/build_ud_structure.py` |
 | Edit meeting minutes | [`docs/meetings/`](https://github.com/ellepannitto/romance-annotation/tree/main/docs/meetings) | *None* (rendered live by Docsify) |

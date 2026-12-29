@@ -24,7 +24,7 @@
 > the usual determiner, such as [en] _all_ in _<b>all</b> the children survived_.
 > In such cases, both _all_ and _the_ are given the POS `DET`.)
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q08-possessives-det">08. Possessives (Poss=Yes, det:poss, det:predet, multiple det)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/06-nominals?id=q08-possessives-det">08. Possessives (Poss=Yes, det:poss, det:predet, multiple det)</a> <em>(2.1 Nominals)</em></li></ul></div>
 
 **Documented in 6/14 curated varieties**: [`es`](/languages/es/pos/DET), [`fr`](/languages/fr/pos/DET), [`it`](/languages/it/pos/DET), [`pt`](/languages/pt/pos/DET), [`lij`](/languages/lij/pos/DET), [`fro`](/languages/fro/pos/DET)
 

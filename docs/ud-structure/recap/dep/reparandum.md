@@ -9,7 +9,7 @@
 > We use `reparandum` to indicate disfluencies overridden in a speech
 > repair. The disfluency is the dependent of the repair.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q16-foreign-and-typos">16. Foreign expressions, typos &amp; spoken disfluencies</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/05-typos?id=q16-foreign-and-typos">16. Foreign expressions, typos &amp; spoken disfluencies</a> <em>(1.5 Typos &amp; errors)</em></li></ul></div>
 
 **Documented in 3/14 curated varieties**: [`es`](/languages/es/dep/reparandum), [`fr`](/languages/fr/dep/reparandum), [`pt`](/languages/pt/dep/reparandum)
 

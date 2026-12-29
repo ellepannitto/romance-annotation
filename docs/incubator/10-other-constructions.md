@@ -8,7 +8,7 @@
 
 - **UD General baseline:** UD's `specific-syntax.html` covers cross-linguistic constructions not fitting basic clause templates: cleft sentences, causatives, ellipsis (`orphan`), multiword expressions (`fixed`, `flat`, `compound`), dislocation (`dislocated`), light-verb constructions (`obj:lvc`), interrogatives, lists (`list`), and vocatives.
 - **Cross-Romance documentation comparison:** [2.5. Other constructions](/ud-structure/10-other-constructions)
-- **Empirical Grew query results (51 treebanks):** [13. Cleft sentences & reported speech (advcl:cleft, ccomp:reported vs. ccomp:speech)](/grew-results/q13-clefts-and-reported-speech)
+- **Empirical Grew query results (51 treebanks):** [13. Cleft sentences & reported speech (advcl:cleft, ccomp:reported vs. ccomp:speech)](/ud-structure/10-other-constructions?id=q13-clefts-and-reported-speech)
 - **Typological background (*Oxford Guide*):** [04. Clause structure, word order & discourse](/oxford-romance/phenomena/04-clause-structure-word-order-discourse)
 
 ## 2. Open Harmonization Issues & Draft Proposals

@@ -350,6 +350,9 @@
     details.ud-texts-box details > summary {
       cursor: pointer;
     }
+    details.grew-query-box {
+      scroll-margin-top: 1rem;
+    }
     /* Grew Query Results cross-link callout box on UD documentation pages */
     .grew-link-box {
       margin: 0.75rem 0 1.25rem;
@@ -438,10 +441,12 @@
                   var cls = author ? ' note-' + author.toLowerCase() : '';
                   var tag = author ? '@Note' + author : '@Note';
                   out.push(
+                    '',
                     '<div class="ud-author-note' + cls + '">' +
                     '<span class="ud-note-tag">' + escapeHtml(tag) + '</span> ' +
                     formatNoteBody(m[2].trim()) +
-                    '</div>'
+                    '</div>',
+                    ''
                   );
                   continue;
                 }
@@ -476,6 +481,35 @@
               '</span>' +
               '</div>';
             return banner + html;
+          });
+
+          function openAndScrollToHashId() {
+            var m = window.location.hash.match(/[?&]id=([^&]+)/);
+            if (!m) return;
+            var targetId = decodeURIComponent(m[1]);
+            var el = document.getElementById(targetId);
+            if (!el) return;
+            if (el.tagName === 'DETAILS') {
+              el.open = true;
+            }
+            var parent = el.parentElement;
+            while (parent) {
+              if (parent.tagName === 'DETAILS') {
+                parent.open = true;
+              }
+              parent = parent.parentElement;
+            }
+            setTimeout(function () {
+              el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 60);
+          }
+
+          hook.doneEach(function () {
+            openAndScrollToHashId();
+          });
+
+          window.addEventListener('hashchange', function () {
+            setTimeout(openAndScrollToHashId, 60);
           });
         }
       ]

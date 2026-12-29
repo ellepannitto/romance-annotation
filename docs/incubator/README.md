@@ -5,7 +5,7 @@ Collaborative drafting space for **pan-Romance Universal Dependencies (UD) guide
 All pages in this section are **pure manually-edited Markdown** (never overwritten by scripts):
 - Click **Edit this page on GitHub ↗** on any section page to propose unified rules, add CoNLL-U examples, or record consensus in the **Decision Log**.
 - Leave color-coded comments anywhere using `@NoteLudovica:`, `@NoteSylvain:`, `@NoteBruno:`, `@NoteNatasha:`, `@NoteMadalina:`, `@NoteSantiago:`, or `@NoteAntoni:` (see [Collaborators' Guide](/collaborators)).
-- Each section is pre-seeded with the concrete cross-Romance divergence items from `/ud-structure/` and cross-linked to the corresponding `/grew-results/` and `/oxford-romance/` pages.
+- Each section is pre-seeded with the concrete cross-Romance divergence items from `/ud-structure/` (including their embedded Grew query suites) and cross-linked to `/oxford-romance/`.
 
 **Status legend:** `Open` (awaiting proposal) · `Draft` (proposal written) · `In Discussion` (under team review) · `Agreed` (consensus reached).
 

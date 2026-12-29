@@ -8,7 +8,7 @@
 
 - **UD General baseline:** UD recommends tagging unassimilated multi-word foreign phrases as `X` with `Foreign=Yes` linked via `flat:foreign`, while embedded code-switched clauses with full internal syntax retain their native POS/relations and mark language switches (`Lang=...` in `MISC`).
 - **Cross-Romance documentation comparison:** [3.6. Foreign expressions and code-switching](/ud-structure/16-foreign-expressions)
-- **Empirical Grew query results (51 treebanks):** [16. Foreign expressions, typos & spoken disfluencies](/grew-results/q16-foreign-and-typos)
+- **Empirical Grew query results (51 treebanks):** [16. Foreign expressions, typos & spoken disfluencies](/ud-structure/05-typos?id=q16-foreign-and-typos)
 
 ## 2. Open Harmonization Issues & Draft Proposals
 

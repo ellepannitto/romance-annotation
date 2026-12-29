@@ -17,7 +17,7 @@
 > context. In both cases `VerbForm=Part` may be used to separate them
 > from other verb forms or other types of adjectives.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q10-participles-and-gerunds">10. Participles &amp; gerunds (VERB vs. ADJ vs. NOUN)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/02-morphology?id=q10-participles-and-gerunds">10. Participles &amp; gerunds (VERB vs. ADJ vs. NOUN)</a> <em>(1.2 Morphology)</em></li></ul></div>
 
 **Documented in 3/14 curated varieties**: [`es`](/languages/es/feat/VerbForm), [`fr`](/languages/fr/feat/VerbForm), [`it`](/languages/it/feat/VerbForm)
 

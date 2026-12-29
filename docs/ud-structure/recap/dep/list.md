@@ -14,7 +14,7 @@
 > but are parsed as single sentences. For example, email signatures often contain these structures,
 > in the form of contact information: the different contact information items are labeled as `list`.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q15-mwe-and-divergent-relations">15. MWEs &amp; inconsistently used relations (fixed, flat, compound, appos, list, dislocated)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/14-syntactic-relations?id=q15-mwe-and-divergent-relations">15. MWEs &amp; inconsistently used relations (fixed, flat, compound, appos, list, dislocated)</a> <em>(3.4 Syntactic relations)</em></li></ul></div>
 
 **Documented in 2/14 curated varieties**: [`it`](/languages/it/dep/list), [`pt`](/languages/pt/dep/list)
 

@@ -8,7 +8,7 @@
 
 - **UD General baseline:** UD preserves original surface text without silently correcting it: spelling/orthographic errors are marked with `Typo=Yes` (and optional `CorrectForm` in `MISC`), erroneously split words use `goeswith`, and spoken speech disfluencies/repairs use `reparandum`.
 - **Cross-Romance documentation comparison:** [1.5. Typos and other errors in underlying text](/ud-structure/05-typos)
-- **Empirical Grew query results (51 treebanks):** [16. Foreign expressions, typos & spoken disfluencies](/grew-results/q16-foreign-and-typos)
+- **Empirical Grew query results (51 treebanks):** [16. Foreign expressions, typos & spoken disfluencies](/ud-structure/05-typos?id=q16-foreign-and-typos)
 
 ## 2. Open Harmonization Issues & Draft Proposals
 

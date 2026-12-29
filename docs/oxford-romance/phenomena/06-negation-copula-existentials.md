@@ -122,15 +122,15 @@ The structures described in Chs. 51 and 52 give rise to some of the most well-kn
 
 1. **Sentential negation, bipartite negation, and *n-words* (`ADV` vs. `PART`, `Polarity=Neg`, `advmod` vs. `advmod:neg`)**:
    - In UD v2, preverbal (`non`, `no`, `nu`, `não`, `ne`) and postverbal (`pas`, `mica`, `nen`) Romance negation has historically oscillated between UPOS `ADV` and `PART`, between the generic relation `advmod` and the subtype `advmod:neg`, and in the consistency of `Polarity=Neg` (which must be distinguished from `PronType=Neg` on argumental *n-words* like `nessuno`, `personne`, `nadie`). Bipartite negation (Fr. `ne ... pas`, BrPt. `não ... não`) and expletive or presuppositional negation require uniform rules for attachment to the predicate head and polarity marking.
-   - Empirical results: [06. Negation & polarity](/grew-results/q06-negation-polarity), [18. Regional & hist. extensions](/grew-results/q18-regional-and-historical-extensions).
+   - Empirical results: [06. Negation & polarity](/ud-structure/07-simple-clauses?id=q06-negation-polarity), [18. Regional & hist. extensions](/ud-structure/14-syntactic-relations?id=q18-regional-and-historical-extensions).
    - UD guidelines: [2.2 Simple clauses](/ud-structure/07-simple-clauses), [3.1 POS tags](/ud-structure/11-pos-tags), [3.2 Features](/ud-structure/12-features).
 
 2. **Copular constructions (`AUX` + `cop` vs. `VERB` + `xcomp`/`obl`)**:
    - The UD criterion reserves `AUX` + `cop` strictly for the pure copula (`ESSE` and, in systems with a lexico-aspectual split, `STARE` in attributives), while requiring `VERB` + `xcomp` for semantically rich copulas (inchoatives/resultatives/continuatives: *diventare*, *ficar*, *quedar*, *rimanere*, *seguire*) and `VERB` + `obl` for pure locative constructions when the verb retains locative valency (or `cop` when the locative PP acts as a non-verbal predicate, an area of considerable oscillation across Ibero-, Gallo-, and Italo-Romance treebanks). Inverse copulars also pose the issue of identifying the predicate head versus `nsubj`.
-   - Empirical results: [05. Copula constructions](/grew-results/q05-copula-constructions).
+   - Empirical results: [05. Copula constructions](/ud-structure/07-simple-clauses?id=q05-copula-constructions).
    - UD guidelines: [2.2 Simple clauses](/ud-structure/07-simple-clauses), [3.4 Syntactic relations](/ud-structure/14-syntactic-relations).
 
 3. **Existential constructions and clitic proforms (existential `VERB`, `expl` vs. `advmod`, `nsubj` vs. `obj`)**:
    - In UD, existential verbs (`c'è`, `il y a`, `hay`, `hi ha`, `há`, `tem`) must be annotated as **`VERB`** (not `AUX` + `cop`). Yet Romance treebanks diverge sharply on two dimensions directly mirrored in Ch. 52: (i) the grammatical function of the post-copular *pivot* (`nsubj` in agreeing `ESSE` systems such as Italian/Romanian vs. `obj` in invariant `HABERE`/`TENERE` systems such as French/Spanish/Portuguese/Catalan); (ii) the relation of the clitic proform (`ci`, `y`, `hi`, `ghe`), alternating between `expl` (consistent with the loss of locative force described by Bentley & Ciconte) and `advmod`/`iobj` (a holdover of the locative analysis), alongside the expletive subject `il` (`expl:subj`) in French.
-   - Empirical results: [05. Copula constructions](/grew-results/q05-copula-constructions), [07. Expletives & se](/grew-results/q07-expletives-se).
+   - Empirical results: [05. Copula constructions](/ud-structure/07-simple-clauses?id=q05-copula-constructions), [07. Expletives & se](/ud-structure/07-simple-clauses?id=q07-expletives-se).
    - UD guidelines: [2.2 Simple clauses](/ud-structure/07-simple-clauses), [3.4 Syntactic relations](/ud-structure/14-syntactic-relations).

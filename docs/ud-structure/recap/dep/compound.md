@@ -12,7 +12,7 @@
 > - Particle verbs where the particle is realized as a separate word (which may alternate with affixed particles), for example Swedish _<b>byta ut</b>_ ('exchange'; cf. _<b>utbytt</b>_, 'exchanged'). The subtype `compound:prt` is commonly used in this case.
 > - Serial verbs, for which the subtype `compound:svc` is commonly used, as in this Nupe example [(Tallerman 2014)](https://doi.org/10.4324/9780429243592):
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q15-mwe-and-divergent-relations">15. MWEs &amp; inconsistently used relations (fixed, flat, compound, appos, list, dislocated)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/14-syntactic-relations?id=q15-mwe-and-divergent-relations">15. MWEs &amp; inconsistently used relations (fixed, flat, compound, appos, list, dislocated)</a> <em>(3.4 Syntactic relations)</em></li></ul></div>
 
 **Documented in 4/14 curated varieties**: [`fr`](/languages/fr/dep/compound), [`it`](/languages/it/dep/compound), [`pt`](/languages/pt/dep/compound), [`ro`](/languages/ro/dep/compound)
 

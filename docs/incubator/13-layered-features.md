@@ -8,7 +8,7 @@
 
 - **UD General baseline:** Layered features (`Feature[layer]=Value`, `u/overview/feat-layers.html`) allow a single token to carry two values of the same feature — most commonly possessor vs. possessee agreement (`Number[psor]`, `Gender[psor]`, `Person[psor]`) on possessive determiners/pronouns.
 - **Cross-Romance documentation comparison:** [3.3. Layered features](/ud-structure/13-layered-features)
-- **Empirical Grew query results (51 treebanks):** [09. Layered features ([psor], [lex], [cxtx])](/grew-results/q09-layered-features)
+- **Empirical Grew query results (51 treebanks):** [09. Layered features ([psor], [lex], [cxtx])](/ud-structure/13-layered-features?id=q09-layered-features)
 - **Typological background (*Oxford Guide*):** [02. Nominal group, case, gender & deixis](/oxford-romance/phenomena/02-nominal-group-case-gender)
 
 ## 2. Open Harmonization Issues & Draft Proposals

@@ -1,12 +1,13 @@
-# 08. Possessives (`Poss=Yes`, `det:poss`, `det:predet`, multiple `det`)
+<details id="q08-possessives-det" class="ud-texts-box grew-query-box">
+<summary><strong>08. Possessives (<code>Poss=Yes</code>, <code>det:poss</code>, <code>det:predet</code>, multiple <code>det</code>)</strong> — 4 patterns · 50,766 matches in 13/14 languages</summary>
 
-[← Back to All Grew Query Results](/grew-results/) · [Related UD Section: 2.1 Nominals](/ud-structure/06-nominals) · [Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q08-possessives-det.grew)
+[Raw `.grew` file on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-suite/q08-possessives-det.grew) · [Editable 51-treebank CSV on GitHub ↗](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q08-possessives-det.csv)
 
 Compares possessive tagging (`DET` vs. `PRON` vs. `ADJ`), Italian/Sicilian `det:poss` & `det:predet` subtypes, and co-occurring multiple `det` dependents on the same noun.
 
-## 1. Grew Queries
+### Grew Queries
 
-### 1. `Poss=Yes` (all)
+#### 1. `Poss=Yes` (all)
 
 ```text
 pattern { X [Poss=Yes] }
@@ -14,7 +15,7 @@ pattern { X [Poss=Yes] }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20X%20%5BPoss%3DYes%5D%20%7D&clust1_key=X.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 2. `det:poss`
+#### 2. `det:poss`
 
 ```text
 pattern { N -[det:poss]-> D }
@@ -22,7 +23,7 @@ pattern { N -[det:poss]-> D }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20N%20-%5Bdet%3Aposs%5D-%3E%20D%20%7D&clust1_key=D.upos" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 3. `det:predet`
+#### 3. `det:predet`
 
 ```text
 pattern { N -[det:predet]-> D }
@@ -30,7 +31,7 @@ pattern { N -[det:predet]-> D }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20N%20-%5Bdet%3Apredet%5D-%3E%20D%20%7D&clust1_key=D.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-### 4. Multiple `det` on same noun
+#### 4. Multiple `det` on same noun
 
 ```text
 pattern { N -[det]-> D1; N -[det]-> D2; D1 < D2 }
@@ -38,7 +39,7 @@ pattern { N -[det]-> D1; N -[det]-> D2; D1 < D2 }
 
 <a class="grew-btn" href="https://universal.grew.fr/?request=pattern%20%7B%20N%20-%5Bdet%5D-%3E%20D1%3B%20N%20-%5Bdet%5D-%3E%20D2%3B%20D1%20%3C%20D2%20%7D&clust1_key=D1.lemma" target="_blank" rel="noopener">Run on universal.grew.fr ↗</a>
 
-## 2. Summary by Language (14 Curated Varieties, UD v2.19)
+### Summary by Language (14 Curated Varieties, UD v2.19)
 
 | Language | TBs | Words | `Poss=Yes` (all) | `det:poss` | `det:predet` | Multiple `det` on same noun | Top `X.upos` (`Poss=Yes` (all)) |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -58,7 +59,7 @@ pattern { N -[det]-> D1; N -[det]-> D2; D1 < D2 }
 | [**Old Occitan**](/languages/pro/) (`pro`) | 2 | 110,225 | **485** | 0 | 0 | **368** | `DET` (349), `PRON` (80), `ADJ` (56) |
 | **Total (51 treebanks)** | **51** | **6,696,323** | **50,766** | **9,852** | **1,211** | **20,186** | — |
 
-## 3. Results Across All 51 Treebanks
+### Results Across All 51 Treebanks
 
 Editable CSV on GitHub: [`data/grew-results/q08-possessives-det.csv`](https://github.com/ellepannitto/romance-annotation/blob/main/data/grew-results/q08-possessives-det.csv) *(add team notes in the `notes` column using `@NoteYourName: ...`; preserved on re-runs)*.
 
@@ -587,9 +588,9 @@ Editable CSV on GitHub: [`data/grew-results/q08-possessives-det.csv`](https://gi
 </tr>
 </tbody></table></div>
 
-## 4. Sample Matched Sentences (Primary Pattern)
+### Sample Matched Sentences (Primary Pattern)
 
-<details class="ud-texts-box">
+<details>
 <summary>Show sample matches across languages (13 examples)</summary>
 
 - **`ca-AnCora`** (`3LB-CAT-06010100-17-s10`): … prova l' escenari que fa servir Alejandro Sanz en la **seva** gira .
@@ -605,5 +606,7 @@ Editable CSV on GitHub: [`data/grew-results/q08-possessives-det.csv`](https://gi
 - **`fro-ALTM`** (`1314_Atir_1_1_1_1_1`): … an et le jor que il l' a achatée comme **son** meuble , sans ce que l' en le puist rapeler par don desavenant mes , …
 - **`frm-ALTM`** (`1425_Style_1_2_1_1_1`): Commenchement de plaidier est semondre et adjourner **son** adversaire .
 - **`pro-CronOc`** (`13th_Lagrasse_1231`): E , si Matran **mo** marit se volia bateiar , Narbona e tota l' autra terra li rendria ,
+
+</details>
 
 </details>

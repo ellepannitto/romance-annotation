@@ -22,7 +22,7 @@
 > non-finite clauses may not exist or may not be used as a criterion for relative
 > clauses.
 
-<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance (<a href="#/grew-results/">all 18 suites</a>):<ul><li><a href="#/grew-results/q11-relative-clauses">11. Relative clauses (acl:relcl &amp; *:relcl extensions)</a></li></ul></div>
+<div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>See empirical corpus counts and matched sentences across Romance:<ul><li><a href="#/ud-structure/08-complex-clauses?id=q11-relative-clauses">11. Relative clauses (acl:relcl &amp; *:relcl extensions)</a> <em>(2.3 Complex clauses)</em></li></ul></div>
 
 **Documented in 7/14 curated varieties**: [`fr`](/languages/fr/dep/acl-relcl), [`it`](/languages/it/dep/acl-relcl), [`pt`](/languages/pt/dep/acl-relcl), [`lij`](/languages/lij/dep/acl-relcl), [`oc`](/languages/oc/dep/acl-relcl), [`scn`](/languages/scn/dep/acl-relcl), [`pro`](/languages/pro/dep/acl-relcl)
 

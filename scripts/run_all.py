@@ -16,9 +16,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STEPS = [
     ["scripts/audit_treebanks.py"],
     ["scripts/build_treebank_catalog.py", "--refresh-stats"],
+    ["scripts/run_grew_queries.py"],
     ["scripts/build_ud_structure.py"],
     ["scripts/build_specific_recap.py"],
-    ["scripts/run_grew_queries.py"],
     ["scripts/build_docs.py", "--refresh-stats"],
 ]
 
