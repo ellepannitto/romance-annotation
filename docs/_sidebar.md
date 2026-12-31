@@ -9,7 +9,6 @@
   - [By UD Guidelines Section](/ud-structure/)
     - [1.1 Tokenization](/ud-structure/01-tokenization)
       - [↳ Empirical Audit (51 TBs)](/ud-structure/audits/01-tokenization)
-      - [↳ MWT Action Plan & Literature](/ud-structure/audits/01-tokenization-mwt-plan)
     - [1.2 Morphology](/ud-structure/02-morphology)
     - [1.3 Syntax](/ud-structure/03-syntax)
     - [1.4 Enhanced deps](/ud-structure/04-enhanced-dependencies)
@@ -59,6 +58,7 @@
 
 - **4. Romance Guidelines Incubator**
   - [Incubator Overview](/incubator/)
+  - [Treebank & Docs Issue Tracker](/incubator/treebank-issues)
   - [1.1 Tokenization](/incubator/01-tokenization)
   - [1.2 Morphology](/incubator/02-morphology)
   - [1.3 Syntax](/incubator/03-syntax)

@@ -1,7 +1,7 @@
 # 1.1. Tokenization and word segmentation
 
 [← Back to Official UD Structure Index](/ud-structure/) · **UD Group:** Basic principles · [UD General Guideline ↗](https://universaldependencies.org/u/overview/tokenization.html)
-> **Empirical 51-treebank audit & issue draft:** [Open 1.1 Tokenization and word segmentation Empirical Audit →](/ud-structure/audits/01-tokenization) · [MWT Action Plan & Literature →](/ud-structure/audits/01-tokenization-mwt-plan)
+> **Empirical 51-treebank audit:** [Open 1.1 Tokenization and word segmentation Empirical Audit →](/ud-structure/audits/01-tokenization)
 
 
 <div class="grew-link-box"><div class="grew-box-title">Grew Query Results on 51 Curated Treebanks (UD v2.19)</div>Inspect local corpus counts, language breakdowns, and matched sentences for the traits in this section:<ul><li><a href="#/ud-structure/05-typos?id=q16-foreign-and-typos">16. Foreign expressions, typos &amp; spoken disfluencies</a> <em>(in 1.5 Typos &amp; errors)</em></li><li><a href="#/ud-structure/14-syntactic-relations?id=q18-regional-and-historical-extensions">18. Regional, historical &amp; morphological extensions (case:det, cc:nc, discourse:enunc, obl:pmod, Aspect, Voice, Polite)</a> <em>(in 3.4 Syntactic relations)</em></li></ul></div>

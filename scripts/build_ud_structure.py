@@ -1617,14 +1617,8 @@ def render_page(spec, all_data, inv, reset_texts=False, reset_tables=False):
         else ""
     )
     audit_path = os.path.join(UD_STRUCT_DIR, "audits", f"{spec['slug']}.md")
-    mwt_plan_path = os.path.join(UD_STRUCT_DIR, "audits", f"{spec['slug']}-mwt-plan.md")
-    mwt_plan_suffix = (
-        f" · [MWT Action Plan & Literature →](/ud-structure/audits/{spec['slug']}-mwt-plan)"
-        if os.path.exists(mwt_plan_path)
-        else ""
-    )
     audit_banner = (
-        f"\n> **Empirical 51-treebank audit & issue draft:** [Open {spec['ud_num']} {spec['title']} Empirical Audit →](/ud-structure/audits/{spec['slug']}){mwt_plan_suffix}\n"
+        f"\n> **Empirical 51-treebank audit:** [Open {spec['ud_num']} {spec['title']} Empirical Audit →](/ud-structure/audits/{spec['slug']})\n"
         if os.path.exists(audit_path)
         else ""
     )

@@ -309,6 +309,13 @@
       line-height: 1.35;
       white-space: normal;
     }
+    .ud-note-li {
+      list-style: none;
+      margin-left: -1.1rem;
+    }
+    .ud-note-li > .ud-author-note {
+      margin: 0.35rem 0 0.45rem;
+    }
     /* Collaborator colors are defined in docs/collaborator-colors.css */
     .wip-banner {
       display: flex;
@@ -457,6 +464,13 @@
           });
 
           hook.afterEach(function (html) {
+            // Style @NoteAuthor: written inside Markdown list items (e.g. `- @NoteLudovica: ...`)
+            html = html.replace(/<li>\s*(?:<p>)?@Note([A-Za-z\u00C0-\u024F0-9_-]*):\s*([\s\S]*?)(?:<\/p>)?\s*<\/li>/g, function (_all, author, body) {
+              var cls = author ? ' note-' + author.toLowerCase() : '';
+              var tag = author ? '@Note' + author : '@Note';
+              return '<li class="ud-note-li"><div class="ud-author-note' + cls + '"><span class="ud-note-tag">' + tag + '</span> ' + body.trim() + '</div></li>';
+            });
+
             // Also style @NoteAuthor: inside table cells (e.g. CSV `notes` columns)
             html = html.replace(/(<td[^>]*>)([\s\S]*?)(<\/td>)/g, function (_all, open, inner, close) {
               if (inner.indexOf('@Note') === -1 || inner.indexOf('ud-note-tag') !== -1 || inner.indexOf('<code>@Note') !== -1) {
