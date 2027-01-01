@@ -151,3 +151,5 @@ Key comparative references from *The Oxford Guide to the Romance Languages* (Led
 ---
 
 ## 4. Discussion
+
+Team discussion for open harmonization points is tracked in [GitHub Issue #3 ↗](https://github.com/ellepannitto/romance-annotation/issues/3).

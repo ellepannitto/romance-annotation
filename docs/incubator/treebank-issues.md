@@ -15,7 +15,7 @@ Tracker of concrete **tokenization, MWT, and documentation bugs** found across t
 | 1 | [`UD_Galician-TreeGal`](https://github.com/UniversalDependencies/UD_Galician-TreeGal/issues) | External (Marcos Garcia) | `1.1` | Trailing `:` attached to `PROPN` (`Cunqueiro:`) + 22 MWTs containing `PUNCT` | 1 + 22 | `Opened` | [#3 ↗](https://github.com/UniversalDependencies/UD_Galician-TreeGal/issues/3) |
 | 2 | [`UD_Galician-CTG`](https://github.com/UniversalDependencies/UD_Galician-CTG/issues) | External (Xavier Gómez Guinovart) | `1.1` | Trailing `).` attached to URL + 15 unsplit 2nd-article forms | 1 + 15 | `Opened` | [#3 ↗](https://github.com/UniversalDependencies/UD_Galician-CTG/issues/3) |
 | 3 | [`UD_Spanish-AnCora`](https://github.com/UniversalDependencies/UD_Spanish-AnCora/issues) | External (Daniel Zeman) | `1.1` | MWT wrapping quotes (`'matarte'`) | 1 | `Fixed` | [#97 ↗](https://github.com/UniversalDependencies/UD_Spanish-AnCora/issues/97) |
-| 4 | [`UD_Portuguese-PetroGold`](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/issues) | External (Elvis de Souza / Cláudia Freitas) | `1.1` | Unsplit `e/ou`; false MWTs (`delta`/`nula`); corrupt MWTs (`Potiguar-Ceará`/`líquido-gás`); `SCONJ+DET`; `d'água` unsplit | 34 + 7 + 2 + 6 + 24 | `To open` | — |
+| 4 | [`UD_Portuguese-PetroGold`](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/issues) | External (Elvis de Souza / Cláudia Freitas) | `1.1` | Unsplit `e/ou`; false MWTs (`delta`/`nula`); corrupt MWTs (`Potiguar-Ceará`/`líquido-gás`); `SCONJ+DET`; `d'água` unsplit | 34 + 7 + 2 + 6 + 24 | `Opened` | [#5 ↗](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/issues/5) |
 | 5 | [`UD_Portuguese-CINTIL`](https://github.com/UniversalDependencies/UD_Portuguese-CINTIL/issues) | External (João Silva / António Branco) | `1.1` | Trailing `_` on `ADP` MWT subtokens; residual `-` on enclitics; `noutros` `ADP+ADJ` | 32,116 + 1,752 + 41 | `To open` | — |
 | 6 | [`UD_Portuguese-GSD`](https://github.com/UniversalDependencies/UD_Portuguese-GSD/issues) | External (Alexandre Rademaker) | `1.1` | `VERB+PART` `se`; `ADP+NUM` `dum`/`num`; `SCONJ+DET`; `d'água` split without MWT | 125 + 45 + 22 + 4 | `To open` | — |
 | 7 | [`UD_Portuguese-Bosque`](https://github.com/UniversalDependencies/UD_Portuguese-Bosque/issues) | External (Alexandre Rademaker) | `1.1` | `SCONJ+DET`; `ADP+NUM` `dum`/`num`; unsplit `e/ou`; `d'Água` unsplit | 93 + 7 + 3 + 1 | `To open` | — |
@@ -40,107 +40,9 @@ Tracker of concrete **tokenization, MWT, and documentation bugs** found across t
 
 ## External Issues to Open (Copyable GitHub Drafts)
 
-*(Already-opened and fixed issues — **#1 `UD_Galician-TreeGal`**, **#2 `UD_Galician-CTG`**, **#3 `UD_Spanish-AnCora`** — have been removed from this list and remain tracked in the Summary Checklist above.)*
+*(Already-opened and fixed issues — **#1 `UD_Galician-TreeGal`**, **#2 `UD_Galician-CTG`**, **#3 `UD_Spanish-AnCora`**, **#4 `UD_Portuguese-PetroGold`** — have been removed from this list and remain tracked in the Summary Checklist above.)*
 
 ### Portuguese (`pt`)
-
-#### 4. `UD_Portuguese-PetroGold` — [Open new issue ↗](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/issues/new)
-
-**Suggested title:** `Tokenization & MWTs: false/corrupt MWTs, unsplit e/ou (34), SCONJ+DET (6), and d'água (24)`
-
-```markdown
-Hi! While conducting a cross-Romance tokenization and MWT harmonization audit across UD v2.19 treebanks, we noticed several tokenization and MWT issues in `UD_Portuguese-PetroGold`:
-
-1. **False MWTs from automatic over-splitting on `d-`/`n-` (7 occurrences):**
-     - `delta -> de[ADP] + elta[NOUN]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-125`, L5420)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L5420)
-     - `nula -> em[ADP] + ula[NOUN]` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-338`, L9582)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L9582)
-     - `nula -> em[ADP] + ula[NOUN]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 24-20150122-MONOGRAFIA_0-587`, L56915)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L56915)
-     - `nulo -> em[ADP] + ulo[NOUN]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 271-20150810-MONOGRAFIA_0-134`, L151314)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L151314)
-     - `nulo -> em[ADP] + ulo[NOUN]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 271-20150810-MONOGRAFIA_0-137`, L151405)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L151405)
-     - `densa -> de[ADP] + ensa[NOUN]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 271-20150810-MONOGRAFIA_0-406`, L158565)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L158565)
-     - `diques -> de[ADP] + iques[NOUN]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 20-20140904-TESEDSC_0-201`, L191168)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L191168)
-
-2. **Corrupt MWT expansions (2 occurrences):**
-   - `Potiguar-Ceará → Potiguar[PROPN] + lhe[PRON]` in [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-346`)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L12725-L12810)
-   - `líquido-gás → laquido[ADJ] + ís[NOUN]` in [`pt_petrogold-ud-train.conllu` (`sent_id = 241-20140227-MONOGRAFIA_0-33`)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L10755-L10803)
-
-3. **Unsplit slash conjunction `e/ou` (34 occurrences):**
-   - Tokenized as a single `CCONJ` token instead of `e` + `/` + `ou`:
-     - `e/ou` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 240-20140220-MONOGRAFIA_0-5`, L13047)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L13047)
-     - `e/ou` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 240-20140220-MONOGRAFIA_0-219`, L19575)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L19575)
-     - `e/ou` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 240-20140220-MONOGRAFIA_0-367`, L24003)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L24003)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-25`, L883)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L883)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-26`, L958)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L958)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-44`, L1390)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L1390)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-86`, L2383)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L2383)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-406`, L11272)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L11272)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-410`, L11396)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L11396)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-478`, L13587)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L13587)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-490`, L14012)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L14012)
-     - `e/ou` — [`pt_petrogold-ud-test.conllu` (`sent_id = 119-20141209-TESEMSC_0-550`, L15925)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L15925)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 247-20140910-MONOGRAFIA_0-34`, L1164)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L1164)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 247-20140910-MONOGRAFIA_0-200`, L6545)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L6545)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 247-20140910-MONOGRAFIA_0-203`, L6642)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L6642)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 247-20140910-MONOGRAFIA_0-215`, L6963)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L6963)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 241-20140227-MONOGRAFIA_0-7`, L10182)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L10182)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 241-20140227-MONOGRAFIA_0-244`, L17187)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L17187)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 284-20150917-MONOGRAFIA_0-114`, L20960)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L20960)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 284-20150917-MONOGRAFIA_0-265`, L25368)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L25368)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 24-20150122-MONOGRAFIA_0-77`, L43077)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L43077)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 161-20150810-MONOGRAFIA_0-64`, L72135)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L72135)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 161-20150810-MONOGRAFIA_0-205`, L75850)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L75850)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-89`, L99331)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L99331)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-236`, L104473)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L104473)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-273`, L105839)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L105839)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-421`, L110998)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L110998)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-452`, L112123)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L112123)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-567`, L115515)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L115515)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 271-20150810-MONOGRAFIA_0-37`, L148004)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L148004)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 391-20160914-MONOGRAFIA_0-96`, L166390)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L166390)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 25-20150123-MONOGRAFIA_0-286`, L178576)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L178576)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 20-20140904-TESEDSC_0-372`, L197850)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L197850)
-     - `e/ou` — [`pt_petrogold-ud-train.conllu` (`sent_id = 20-20140904-TESEDSC_0-1334`, L233706)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L233706)
-
-4. **`ADP+DET` contractions tagged `SCONJ+DET` (6 occurrences):**
-   - Preposition `de` inside `dos`/`da`/`do` governing noun phrases is tagged `SCONJ` instead of `ADP`:
-     - `dos -> de[SCONJ] + os[DET]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-259`, L10033)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L10033)
-     - `da -> de[SCONJ] + a[DET]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-343`, L12630)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L12630)
-     - `da -> de[SCONJ] + a[DET]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 240-20140220-MONOGRAFIA_0-408`, L25327)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L25327)
-     - `da -> de[SCONJ] + a[DET]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 398-20160721-MONOGRAFIA_0-353`, L39408)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L39408)
-     - `das -> de[SCONJ] + as[DET]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 24-20150122-MONOGRAFIA_0-267`, L49081)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L49081)
-     - `do -> de[SCONJ] + o[DET]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-324`, L107782)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L107782)
-
-5. **Cross-Portuguese harmonization note on `d’água` (24 unsplit occurrences):**
-   - Kept unsplit here, whereas `UD_Portuguese-GSD` splits it (`d' + água`) and `DANTEStocks`/`PPrincipe` use an MWT (`de + água`):
-     - `d’água [unsplit PUNCT]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-15`, L932)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L932)
-     - `d’água [unsplit NOUN]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-83`, L3856)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L3856)
-     - `d'águas [unsplit ADJ]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-103`, L4691)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L4691)
-     - `d'Água [unsplit PROPN]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-143`, L6199)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L6199)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-155`, L6660)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L6660)
-     - `d'Água [unsplit PROPN]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-218`, L8498)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L8498)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-227`, L8928)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L8928)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-331`, L12307)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L12307)
-     - `d'água [unsplit ADJ]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-335`, L12436)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L12436)
-     - `d'água [unsplit ADJ]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-335`, L12449)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L12449)
-     - `d'água [unsplit ADJ]` — [`pt_petrogold-ud-dev.conllu` (`sent_id = 411-20150702-MONOGRAFIA_0-335`, L12459)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-dev.conllu#L12459)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-test.conllu` (`sent_id = 243-20141015-MONOGRAFIA_1-6`, L25980)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-test.conllu#L25980)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 247-20140910-MONOGRAFIA_0-51`, L1557)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L1557)
-     - `d’água [unsplit NOUN]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 247-20140910-MONOGRAFIA_0-53`, L1673)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L1673)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 247-20140910-MONOGRAFIA_0-166`, L5566)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L5566)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 283-20150917-MONOGRAFIA_0-438`, L68901)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L68901)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 161-20150810-MONOGRAFIA_0-68`, L72204)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L72204)
-     - `d’águas [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 161-20150810-MONOGRAFIA_0-451`, L82669)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L82669)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-3`, L96089)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L96089)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-74`, L98834)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L98834)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-177`, L102537)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L102537)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-320`, L107658)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L107658)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 334-20150521-MONOGRAFIA_0-370`, L109378)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L109378)
-     - `d’água [unsplit ADJ]` — [`pt_petrogold-ud-train.conllu` (`sent_id = 20-20140904-TESEDSC_0-1155`, L226851)](https://github.com/UniversalDependencies/UD_Portuguese-PetroGold/blob/a26c97c05033c6164e337280671411485a1d65a5/pt_petrogold-ud-train.conllu#L226851)
-
-Thanks a lot for maintaining the treebank!
-```
-
----
 
 #### 5. `UD_Portuguese-CINTIL` — [Open new issue ↗](https://github.com/UniversalDependencies/UD_Portuguese-CINTIL/issues/new)
 
