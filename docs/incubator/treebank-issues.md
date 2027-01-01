@@ -27,7 +27,7 @@ Tracker of concrete **tokenization, MWT, and documentation bugs** found across t
 | 13 | [`UD_Old_Occitan-CronOc`](https://github.com/UniversalDependencies/UD_Old_Occitan-CronOc/issues) | **Team — Natasha** | `1.1` | Missing `SpaceAfter=No` on trailing-apostrophe proclitics | 746 | `Internal fix` | — |
 | 14 | [`UD_Italian-Old`](https://github.com/UniversalDependencies/UD_Italian-Old/issues) | External (Claudia Corbetta / Marco Passarotti) | `1.1` | Standalone `'` in MWT; plural `a'`/`de'` expanded to `il`; inverted `nei → il + in`; `sen` `PRON+ADV` | 7 + 154 + 1 + 19 | `To open` | — |
 | 15 | [`UD_Italian-ISDT`](https://github.com/UniversalDependencies/UD_Italian-ISDT/issues) | External (Maria Simi / Cristina Bosco) | `1.1` | Locative enclitic `vi` tagged `ADV` (`VERB+ADV`) inside MWTs | 15 | `To open` | — |
-| 16 | [`UD_Italian-KIParlaForest`](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/issues) | **Team — Ludovica** | `1.1` | Corrupt MWT (`dal → il + traffico`) | 1 | `Internal fix` | — |
+| 16 | [`UD_Italian-KIParlaForest`](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/issues) | **Team — Ludovica** | `1.1` | Corrupt MWT (`dal → il + traffico`) + `degli` `DET+DET` | 1 + 1 | `Fixed` | Fixed in `dev` |
 | 17 | [`UD_Italian-MarkIT`](https://github.com/UniversalDependencies/UD_Italian-MarkIT/issues) | External (Alessio Palmero Aprosio / Teresa Paccosi) | `1.1` | Missing `SpaceAfter=No` on trailing-apostrophe proclitics | 940 | `To open` | — |
 | 18 | [`UD_Sardinian-ContSar`](https://github.com/UniversalDependencies/UD_Sardinian-ContSar/issues) | External (Luigi Talamo / Nicoletta Puddu) | `1.1` | Locative enclitic `nci` tagged `ADV` (`intrendinci → intrendi + nci`) | 1 | `To open` | — |
 | 19 | [`UD_French-ALTS`](https://github.com/UniversalDependencies/UD_French-ALTS/issues) | **Team — Natasha** | `1.1` | Missing `SpaceAfter=No` on trailing-apostrophe proclitics | 779 | `Internal fix` | — |
@@ -457,8 +457,7 @@ These 6 treebanks are maintained directly by members of our working group — fi
 
 ### Ludovica
 
-- **#16 `UD_Italian-KIParlaForest`** — Corrupt MWT span (`12-13 dal → 12 il[DET] + 13 traffico[NOUN]`):
-  - [`it_kiparlaforest-ud-train.conllu` (`sent_id = PBB004_605_606`)](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/blob/d11ff16390868b32312bb43fde733abdc86a8cab/it_kiparlaforest-ud-train.conllu#L5524-L5550)
+- ~~**#16 `UD_Italian-KIParlaForest`**~~ — **Fixed in `dev`** (`PBB004_605_606` `dal` and `PBB004_816_817_PBB004_818` `alla` already fixed in `dev`; remaining `TOD1005bis_208_209_210_211_212_213` `degli` `DET+DET` fixed and pushed to `dev`).
 
 ### Natasha
 
